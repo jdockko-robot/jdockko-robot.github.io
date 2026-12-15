@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>JD · 앱 개발자</title>
-<meta name="description" content="1인 개발자 JD가 만드는 앱을 소개합니다. 한국 도로에 맞춘 내비게이션 KRNavi를 시험 중이에요.">
+<meta name="description" content="1인 개발자 JD가 만드는 앱을 소개합니다. 한국 도로에 맞춘 내비게이션 독고 드라이브, 캠핑장 찾기·예약과 등유 최저가를 한곳에 모은 캠핑 앱 텐트아래를 시험 중이에요.">
+<link rel="canonical" href="https://jdockko-robot.github.io/">
 <meta property="og:title" content="JD · 앱 개발자">
-<meta property="og:description" content="한국 도로에 맞춘 내비게이션 KRNavi와 앞으로 만들 앱들">
+<meta property="og:description" content="한국 도로에 맞춘 내비게이션 독고 드라이브, 캠핑 앱 텐트아래">
 <meta property="og:image" content="assets/krnavi-icon.png">
 <meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
@@ -70,6 +71,7 @@
   @media (min-width: 820px) { .details-body { grid-template-columns: 1.05fr 1fr; align-items: center; } }
   .badge { display: inline-block; font-size: 12px; font-weight: 600; color: var(--mint-deep); background: var(--mint-soft); padding: 2px 9px; border-radius: 999px; }
   @media (prefers-color-scheme: dark) { .badge { color: var(--mint); } }
+  .badge.muted { color: var(--sub); background: var(--bg); border: 1px solid var(--line); }
   .app p.lead { margin: 0 0 16px; font-size: 17px; }
   ul.features { list-style: none; padding: 0; margin: 0 0 24px; }
   ul.features li { padding: 7px 0 7px 28px; position: relative; color: var(--text); }
@@ -137,7 +139,7 @@
         <button class="app-head" type="button" aria-expanded="false" aria-controls="krnavi-details">
           <img src="assets/krnavi-icon.png" alt="">
           <div>
-            <h3>KRNavi <span class="badge">아이폰 · 베타</span></h3>
+            <h3>독고 드라이브 <span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 준비 중</span></h3>
             <p class="summary">한국 도로에 맞춘 가벼운 내비게이션</p>
           </div>
           <span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -157,7 +159,7 @@
                   <a class="btn primary" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">베타 테스트 참여하기</a>
                   <a class="btn ghost" href="/krnavi/privacy.html">개인정보처리방침</a>
                 </div>
-                <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요.</p>
+                <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 개발 중이에요.</p>
               </div>
               <div class="shots" aria-hidden="true">
                 <img src="assets/krnavi-route.jpg" alt="" loading="lazy">
@@ -169,12 +171,42 @@
         </div>
       </article>
 
-      <article class="card app" style="cursor: default">
-        <div class="app-head" style="cursor: default">
-          <img src="assets/undertent-icon.png" alt="">
+<article class="card app" data-app>
+        <button class="pin" type="button" aria-pressed="false" title="펼친 채로 고정">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="currentColor"/></svg>
+          <span class="pin-label">고정</span>
+        </button>
+        <button class="app-head" type="button" aria-expanded="false" aria-controls="undertent-details">
+          <img src="assets/undertent-icon.png" alt="텐트아래 캠핑 앱 아이콘">
           <div>
-            <h3>텐트아래 <span class="badge">테스트 중</span></h3>
+            <h3>텐트아래 <span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 준비 중</span></h3>
             <p class="summary">캠핑장과 등유 최저가를 한 지도에서</p>
+          </div>
+          <span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </button>
+        <div class="details" id="undertent-details">
+          <div class="details-inner">
+            <div class="details-body">
+              <div>
+                <ul class="features">
+                  <li>전국 캠핑장·휴양림·백패킹 야영지를 지도와 목록으로</li>
+                  <li>이름·지역·날짜로 찾고, 앱에서 바로 예약되는 곳은 남은 자리까지</li>
+                  <li>예약하고 다녀온 사람만 쓰는 실사용 리뷰</li>
+                  <li>가는 길 등유 최저가와 캠핑장 근처 마트·장작·정육점</li>
+                  <li>캠핑 장비를 사고파는 장터와 채팅</li>
+                </ul>
+                <div class="btns pair">
+                  <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">베타 테스트 참여하기</a>
+                  <a class="btn ghost" href="/undertent/">텐트아래 자세히 보기</a>
+                </div>
+                <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 시험판을 만들어 확인하고 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
+              </div>
+              <div class="shots" aria-hidden="true">
+                <img src="assets/undertent-home.jpg" alt="" loading="lazy">
+                <img src="assets/undertent-results.jpg" alt="" loading="lazy">
+                <img src="assets/undertent-detail.jpg" alt="" loading="lazy">
+              </div>
+            </div>
           </div>
         </div>
       </article>
@@ -202,7 +234,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 JD · <a href="/krnavi/privacy.html">KRNavi 개인정보처리방침</a></div>
+  <div class="wrap">© 2026 JD · <a href="/krnavi/privacy.html">독고 드라이브 개인정보처리방침</a> · <a href="/undertent/privacy.html">텐트아래 개인정보처리방침</a></div>
 </footer>
 <script>
   // 마우스 기기: 올리면 펼침, 벗어나면 접힘. "고정"을 누르면 펼친 채로 유지.
