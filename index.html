@@ -1,5 +1,179 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><meta charset="utf-8"><title>KRNavi</title></head>
-<body><p>KRNavi 테슬라 연동용 페이지입니다.</p></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JD · 앱 개발자</title>
+<meta name="description" content="1인 개발자 JD가 만드는 앱을 소개합니다. 한국 도로에 맞춘 내비게이션 KRNavi를 시험 중이에요.">
+<meta property="og:title" content="JD · 앱 개발자">
+<meta property="og:description" content="한국 도로에 맞춘 내비게이션 KRNavi와 앞으로 만들 앱들">
+<meta property="og:image" content="assets/krnavi-icon.png">
+<meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/krnavi-icon.png">
+<style>
+  :root {
+    --bg: #f6f8f7; --card: #ffffff; --text: #111816; --sub: #5b6763; --line: #e3e8e6;
+    --mint: #12b59a; --mint-deep: #0b8f79; --mint-soft: #e3f6f2; --toss: #3182f6;
+    --radius: 20px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1715; --card: #18221f; --text: #eef3f1; --sub: #9aa8a3; --line: #26332f; --mint-soft: #16332d; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.6; word-break: keep-all;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  header.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; }
+  .logo span { color: var(--mint); }
+  nav a { text-decoration: none; color: var(--sub); font-size: 15px; margin-left: 18px; }
+  nav a:hover { color: var(--text); }
+
+  .hero { padding: 72px 0 48px; }
+  .hero h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.25; margin: 0 0 16px; letter-spacing: -0.03em; }
+  .hero h1 em { font-style: normal; color: var(--mint); }
+  .hero p { color: var(--sub); font-size: 18px; margin: 0; max-width: 560px; }
+
+  section { padding: 40px 0; }
+  h2 { font-size: 24px; margin: 0 0 20px; letter-spacing: -0.02em; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  .app { display: grid; grid-template-columns: 1fr; gap: 28px; }
+  @media (min-width: 820px) { .app { grid-template-columns: 1.05fr 1fr; align-items: center; } }
+  .app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+  .app-head img { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  .app-head h3 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+  .badge { display: inline-block; font-size: 13px; font-weight: 600; color: var(--mint-deep); background: var(--mint-soft); padding: 2px 10px; border-radius: 999px; margin-top: 4px; }
+  @media (prefers-color-scheme: dark) { .badge { color: var(--mint); } }
+  .app p.lead { margin: 0 0 16px; font-size: 17px; }
+  ul.features { list-style: none; padding: 0; margin: 0 0 24px; }
+  ul.features li { padding: 7px 0 7px 28px; position: relative; color: var(--text); }
+  ul.features li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 10px; height: 10px; border-radius: 50%; background: var(--mint); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 14px; font-weight: 700; font-size: 16px; text-decoration: none; border: 1px solid transparent; }
+  .btns.pair { max-width: 440px; }
+  .btns.pair .btn { flex: 1 1 0; white-space: nowrap; }
+  @media (max-width: 480px) { .btns.pair { flex-direction: column; } }
+  .btn.primary { background: var(--mint); color: #fff; }
+  .btn.primary:hover { background: var(--mint-deep); }
+  .btn.ghost { border-color: var(--line); color: var(--text); background: transparent; }
+  .btn.kakao { background: #fee500; color: #191919; }
+  .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+  .note { font-size: 14px; color: var(--sub); margin-top: 12px; }
+
+  .shots { display: flex; gap: 12px; justify-content: center; }
+  .shots img { width: 31%; max-width: 200px; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 6px 24px rgba(0,0,0,.10); }
+  .shots img:nth-child(2) { transform: translateY(-14px); }
+
+  .grid2 { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  .soon { border-style: dashed; text-align: center; color: var(--sub); padding: 36px 24px; }
+  .soon .plus { font-size: 30px; color: var(--mint); line-height: 1; margin-bottom: 8px; }
+
+  .support p { margin: 0 0 18px; }
+  .account { background: var(--mint-soft); border-radius: 14px; padding: 16px 18px; }
+  .acc-row { display: flex; gap: 14px; padding: 4px 0; font-size: 17px; }
+  .acc-label { width: 56px; color: var(--sub); flex: none; }
+  .acc-no { font-weight: 700; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+  button.btn { font-family: inherit; cursor: pointer; }
+  .contact a { color: var(--mint-deep); font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .contact a { color: var(--mint); } }
+
+  footer { padding: 36px 0 48px; color: var(--sub); font-size: 14px; border-top: 1px solid var(--line); margin-top: 32px; }
+  footer a { color: var(--sub); }
+  @media (max-width: 420px) { nav a { margin-left: 12px; font-size: 14px; } .card { padding: 22px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">JD<span>.</span></a>
+    <nav>
+      <a href="#apps">앱</a>
+      <a href="#support">후원</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>매일 쓰는 앱을<br><em>직접</em> 만듭니다.</h1>
+    <p>안녕하세요, 1인 개발자 JD예요. 운전하면서 불편했던 점에서 시작해, 가볍고 빠르고 정확한 앱을 만들고 있어요.</p>
+  </div>
+
+  <section id="apps">
+    <h2>앱</h2>
+    <div class="card app">
+      <div>
+        <div class="app-head">
+          <img src="assets/krnavi-icon.png" alt="KRNavi 아이콘">
+          <div>
+            <h3>KRNavi</h3>
+            <span class="badge">아이폰 · 베타 테스트 중</span>
+          </div>
+        </div>
+        <p class="lead">한국 도로에 맞춘 가벼운 내비게이션이에요.</p>
+        <ul class="features">
+          <li>전국 단속카메라 위치와 제한속도 안내</li>
+          <li>빠른 길·추천·고속도로·무료 경로 비교</li>
+          <li>테슬라 등 차량으로 목적지 바로 보내기</li>
+          <li>말로 찾는 가는 길 주유소·충전소·휴게소</li>
+          <li>주행기록과 과속·통행료 정리</li>
+        </ul>
+        <div class="btns pair">
+          <a class="btn primary" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">베타 테스트 참여하기</a>
+          <a class="btn ghost" href="/krnavi/privacy.html">개인정보처리방침</a>
+        </div>
+        <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요.</p>
+      </div>
+      <div class="shots" aria-hidden="true">
+        <img src="assets/krnavi-route.jpg" alt="" loading="lazy">
+        <img src="assets/krnavi-guidance.jpg" alt="" loading="lazy">
+        <img src="assets/krnavi-camera.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:16px">
+      <div class="card soon">
+        <div class="plus">+</div>
+        <strong>다음 앱 준비 중</strong><br>
+        새 앱이 나오면 여기에 소개할게요.
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>후원</h2>
+    <div class="card support">
+      <p>앱이 도움이 되셨다면 커피 한 잔으로 응원해 주세요. 서버와 데이터 비용, 그리고 다음 업데이트에 쓰여요.</p>
+      <div class="btns">
+        <a class="btn kakao" href="https://qr.kakaopay.com/FcTMtIzef" target="_blank" rel="noopener">카카오페이로 후원하기</a>
+      </div>
+      <p class="note">카카오페이 송금 링크로 연결돼요. 휴대폰에서 누르면 카카오톡으로 바로 보낼 수 있어요.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>연락처</h2>
+    <div class="card">
+      앱 의견이나 제안은 메일로 보내 주세요.<br>
+      <a href="mailto:jdockko1@naver.com">jdockko1@naver.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 JD · <a href="/krnavi/privacy.html">KRNavi 개인정보처리방침</a></div>
+</footer>
+</body>
 </html>
