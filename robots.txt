@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jdockko-robot.github.io/sitemap.xml
+
+#DaumWebMasterTool:911965a5bcb23f9e9d05f8a8b517a825b7ba06d747b523ebf930f22a5966a072:q1NETlRFWibVKaVco+1Bow==
