@@ -57,6 +57,11 @@
   .app-head .summary { margin: 4px 0 0; color: var(--sub); font-size: 15px; }
   .app-head .chev { margin-left: auto; flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; color: var(--sub); background: var(--bg); transition: transform .3s; }
   .app.open .chev { transform: rotate(180deg); }
+  .app { position: relative; }
+  .pin { position: absolute; top: 38px; right: 66px; display: none; align-items: center; gap: 5px; height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--sub); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .pin:hover { color: var(--text); }
+  .pin[aria-pressed="true"] { background: var(--mint); border-color: var(--mint); color: #fff; }
+  @media (hover: hover) and (pointer: fine) { .app.open .pin { display: inline-flex; } .app { cursor: default; } }
   .details { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
   .app.open .details { grid-template-rows: 1fr; }
   .details-inner { overflow: hidden; }
@@ -125,6 +130,10 @@
     <h2>앱</h2>
     <div class="apps">
       <article class="card app" data-app>
+        <button class="pin" type="button" aria-pressed="false" title="펼친 채로 고정">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="currentColor"/></svg>
+          <span class="pin-label">고정</span>
+        </button>
         <button class="app-head" type="button" aria-expanded="false" aria-controls="krnavi-details">
           <img src="assets/krnavi-icon.png" alt="">
           <div>
@@ -192,17 +201,22 @@
   <div class="wrap">© 2026 JD · <a href="/krnavi/privacy.html">KRNavi 개인정보처리방침</a></div>
 </footer>
 <script>
-  // 마우스가 있는 기기: 올리면 펼침, 벗어나면 접힘(클릭해서 고정한 경우 제외). 터치 기기: 탭으로 펼치고 접기.
+  // 마우스 기기: 올리면 펼침, 벗어나면 접힘. "고정"을 누르면 펼친 채로 유지.
+  // 터치 기기: 카드를 탭하면 펼치고 다시 탭하면 접힘.
   const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   document.querySelectorAll('[data-app]').forEach(card => {
     const head = card.querySelector('.app-head');
+    const pin = card.querySelector('.pin');
     let pinned = false, timer;
     const set = open => { card.classList.toggle('open', open); head.setAttribute('aria-expanded', open); };
-    head.addEventListener('click', e => { e.stopPropagation(); const open = !card.classList.contains('open'); pinned = open; set(open); });
-    card.addEventListener('click', () => { if (!card.classList.contains('open')) { pinned = true; set(true); } });
+    const setPin = on => { pinned = on; pin.setAttribute('aria-pressed', on); pin.querySelector('.pin-label').textContent = on ? '고정됨' : '고정'; };
+    pin.addEventListener('click', e => { e.stopPropagation(); setPin(!pinned); });
     if (canHover) {
       card.addEventListener('mouseenter', () => { clearTimeout(timer); timer = setTimeout(() => set(true), 120); });
       card.addEventListener('mouseleave', () => { clearTimeout(timer); if (!pinned) set(false); });
+      head.addEventListener('click', () => { if (pinned) { setPin(false); } set(!card.classList.contains('open') || false); });
+    } else {
+      head.addEventListener('click', () => set(!card.classList.contains('open')));
     }
   });
 </script>
