@@ -63,8 +63,7 @@
   .pin:hover { color: var(--text); }
   .pin[aria-pressed="true"] { background: var(--mint); border-color: var(--mint); color: #fff; }
   @media (hover: hover) and (pointer: fine) { .app.open .pin { display: inline-flex; } .app { cursor: default; } }
-  .details { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
-  .app.open .details { grid-template-rows: 1fr; }
+  .details { height: 0; overflow: hidden; transition: height .35s ease; }
   .details-inner { overflow: hidden; }
   .details-body { display: grid; grid-template-columns: 1fr; gap: 28px; padding-top: 22px; margin-top: 20px; border-top: 1px solid var(--line); opacity: 0; transition: opacity .3s; }
   .app.open .details-body { opacity: 1; }
@@ -244,7 +243,22 @@
     const head = card.querySelector('.app-head');
     const pin = card.querySelector('.pin');
     let pinned = false, timer;
-    const set = open => { card.classList.toggle('open', open); head.setAttribute('aria-expanded', open); };
+    const details = card.querySelector('.details');
+    // 사파리에서도 같게 동작하도록 높이를 직접 계산해서 펼치고 접어요.
+    details.addEventListener('transitionend', e => { if (e.propertyName === 'height' && card.classList.contains('open')) details.style.height = 'auto'; });
+    const set = open => {
+      if (open === card.classList.contains('open')) return;
+      if (open) {
+        card.classList.add('open');
+        details.style.height = details.scrollHeight + 'px';
+      } else {
+        details.style.height = details.scrollHeight + 'px';
+        void details.offsetHeight;
+        details.style.height = '0px';
+        card.classList.remove('open');
+      }
+      head.setAttribute('aria-expanded', open);
+    };
     const setPin = on => { pinned = on; pin.setAttribute('aria-pressed', on); pin.querySelector('.pin-label').textContent = on ? '고정됨' : '고정'; };
     pin.addEventListener('click', e => { e.stopPropagation(); setPin(!pinned); });
     if (canHover) {
