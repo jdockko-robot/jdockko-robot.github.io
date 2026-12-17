@@ -60,6 +60,24 @@
   .contact { background:var(--green-soft); border-radius:18px; padding:20px; margin-top:44px; }
   .contact h2 { margin:0 0 6px; }
   .contact p { margin:0; color:var(--sub); font-size:15px; }
+  .cta { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 20px; margin-top:44px; text-align:center; }
+  .cta h2 { margin:0 0 6px; } .cta p { margin:0 0 16px; color:var(--sub); font-size:15px; }
+  .cta .btn { min-width:260px; }
+  .cta + .contact { margin-top:16px; }
+  .ask-row { display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:16px; }
+  .ask-row .btn { min-width:220px; }
+  .mail-link { display:inline-flex; align-items:center; min-height:50px; font-weight:600; font-size:15px; color:var(--text); text-underline-offset:3px; }
+  @media (max-width:480px) {
+    .cta .btn { min-width:0; width:100%; }
+    .ask-row { flex-direction:column; align-items:stretch; gap:4px; }
+    .ask-row .btn { min-width:0; width:100%; }
+    .mail-link { justify-content:center; min-height:44px; }
+  }
+  .soon-badge { display:inline-block; vertical-align:2px; margin-left:4px; font-size:12px; font-weight:700; color:var(--sub); background:var(--bg); border:1px solid var(--line); padding:0 8px; border-radius:999px; }
+  table.refund { border-collapse:collapse; width:100%; max-width:420px; margin:0 0 14px; font-size:14px; }
+  table.refund th, table.refund td { border-top:1px solid var(--line); padding:6px 8px; text-align:left; }
+  table.refund th { color:var(--sub); font-weight:600; }
+  details p b { color:var(--text); }
   footer { margin:48px 0 32px; color:var(--sub); font-size:14px; }
 </style>
 </head>
@@ -88,12 +106,12 @@
   <div class="hero">
     <span class="eyebrow">텐트아래 캠지기 베타 파트너 모집</span>
     <h1>캠퍼가 만든 캠핑 앱에<br>사장님 캠핑장을 올려 주세요</h1>
-    <p class="lead">텐트아래는 캠핑장 찾기부터 예약, 등유 최저가, 캠핑 장터까지 모은 캠핑 앱이에요. 지금 베타로 운영 중이고, 앱에서 바로 예약받을 캠핑장 사장님(캠지기)을 먼저 모시고 있어요.</p>
+    <p class="lead">텐트아래는 캠핑장 찾기부터 예약, 등유 최저가, 캠핑 장터까지 모은 캠핑 앱이에요. 지금 베타로 운영 중이고, 앱에서 바로 예약받을 캠핑장 사장님(캠지기)을 먼저 모시고 있어요. 등록만 해 두면 앱이 손님을 데려다 드리고, 복잡한 건 저희가 할게요.</p>
     <div class="btns">
       <a class="btn primary js-apply" href="https://161-33-179-128.sslip.io/tent/partner/">입점 신청하기</a>
       <a class="btn js-kakao-hero" href="#contact">문의하기</a>
     </div>
-    <p class="note">입점 신청은 카카오 로그인 뒤 한 화면에서 끝나요. 문의는 카카오톡 채널 1:1 채팅으로만 받아요.</p>
+    <p class="note">입점 신청은 5~10분이면 끝나요. 카카오로 로그인한 뒤 한 화면에서 해요. 궁금한 건 카카오톡 채널 1:1 채팅으로 편하게 물어보세요.</p>
   </div>
 
   <h2 id="benefits">베타 파트너 혜택</h2>
@@ -106,27 +124,42 @@
   <h2>이런 캠핑장을 찾아요</h2>
   <div class="card">
     <ul class="who">
-      <li>관광진흥법에 따른 야영장업 등록을 마친 캠핑장</li>
-      <li>전화·네이버 예약 외에 앱에서도 예약을 받아 보고 싶은 곳</li>
-      <li>캠퍼 의견을 듣고 앱을 같이 다듬어 갈 사장님</li>
+      <li>캠핑장을 운영하는 사장님이면 누구나</li>
+      <li>손 많이 안 가게 예약을 더 받고 싶은 곳</li>
+      <li>전화·네이버 예약과 함께 앱 예약도 받아 보고 싶은 곳</li>
     </ul>
-    <p class="note">오토캠핑장, 글램핑·카라반, 소규모 캠핑장 모두 괜찮아요.</p>
+    <p class="note">오토캠핑장, 글램핑·카라반, 작은 캠핑장 모두 괜찮아요.</p>
   </div>
 
-  <h2 id="todo">사장님이 하실 일</h2>
+  <h2 id="todo">사장님이 하실 일은 이게 다예요</h2>
   <div class="grid">
-    <div class="card"><h3>입점 신청</h3><p>카카오로 로그인하고 사업자 정보, 서류, 캠핑장 소개와 사진을 올려요.</p></div>
-    <div class="card"><h3>승인</h3><p>텐트아래가 서류와 내용을 확인하고 승인해요.</p></div>
-    <div class="card"><h3>사이트·요금 등록</h3><p>사이트 이름, 인원, 평일·주말 요금, 예약 오픈 일정을 정해요.</p></div>
-    <div class="card"><h3>예약 받기</h3><p>판매를 시작하면 캠퍼가 앱에서 남은 자리를 보고 바로 예약해요.</p></div>
+    <div class="card"><h3>입점 신청 (5~10분)</h3><p>카카오로 로그인하고 사업자 정보, 서류 사진, 캠핑장 소개와 사진을 올려요.</p></div>
+    <div class="card"><h3>승인은 저희가</h3><p>서류와 내용은 텐트아래가 확인해요. 사장님은 기다리시면 돼요.</p></div>
+    <div class="card"><h3>사이트·요금 한 번 등록</h3><p>사이트 이름, 인원, 평일·주말 요금, 예약 여는 날짜를 한 번 정해 두면 돼요.</p></div>
+    <div class="card"><h3>예약 받기</h3><p>판매를 시작하면 캠퍼가 앱에서 남은 자리를 보고 바로 예약하고 결제까지 해요.</p></div>
+  </div>
+
+  <h2 id="manage">예약 관리는 이렇게 편해요</h2>
+  <p class="lead" style="font-size:16px;margin:0 0 14px">사장님 웹 한 곳에서 다 돼요. 따로 설치할 것 없이 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 열려요.</p>
+  <div class="grid">
+    <div class="card"><h3>다가오는 예약 한눈에</h3><p>날짜, 사이트, 예약자 이름·연락처, 인원·차량, 요청 사항과 금액을 목록으로 봐요. 전화번호를 누르면 바로 전화가 걸려요.</p></div>
+    <div class="card"><h3>예약 달력</h3><p>사이트별로 5주씩 예약된 날, 결제 중인 자리, 막아 둔 날, 그날 요금을 한 화면에 보여 줘요.</p></div>
+    <div class="card"><h3>다른 곳에서 팔린 날 막기</h3><p>전화·현장·다른 예약 사이트에서 팔린 날은 달력에서 눌러 "막기" 한 번이면 앱에서 안 팔려요. "풀기"로 다시 열어요.</p></div>
+    <div class="card"><h3>사이트·요금 설정</h3><p>평일·주말·성수기 요금, 인원·차량 추가 요금, 사이트별 사진을 정해요. 비슷한 사이트 열 개는 "A1-A10"처럼 한 줄로 만들어요.</p></div>
+    <div class="card"><h3>예약 여는 날 자동으로</h3><p>"이 날짜까지 열기"나 "매월 1일 10시에 다음 달 말일까지" 같은 규칙을 정해 두면 날짜에 맞춰 저절로 열려요.</p></div>
+    <div class="card"><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진 10장을 언제든 고쳐요. 바로 앱에 나가요.</p></div>
+    <div class="card"><h3>월별 정산</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 계산해서 보여 줘요.</p></div>
+    <div class="card"><h3>판매 켜고 끄기</h3><p>"판매 시작하기"와 "판매 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div>
+    <div class="card"><h3>새 예약 알림 <span class="soon-badge">예정</span></h3><p>새 예약이 들어오면 바로 알려 드리는 기능을 준비하고 있어요. 지금은 사장님 웹 예약 목록에서 확인해요.</p></div>
+    <div class="card"><h3>사장님 전용 앱 <span class="soon-badge">예정</span></h3><p>휴대폰 앱으로도 관리할 수 있게 준비하고 있어요. 지금은 휴대폰 인터넷 창에서 사장님 웹을 열면 똑같이 쓸 수 있어요.</p></div>
   </div>
 
   <h2 id="steps">진행 순서</h2>
   <ol class="steps">
-    <li><b>입점 신청 (10~20분)</b><span>사업자등록증, 야영장업 등록증, 정산 통장 사본을 사진이나 PDF로 준비해 두면 빨라요. 캠핑장 사진은 10장까지 올릴 수 있어요.</span></li>
-    <li><b>검토와 승인 (보통 1~2일)</b><span>서류를 확인하고, 고칠 내용이 있으면 연락드려요. 반려되면 이유를 보고 고쳐서 다시 신청할 수 있어요.</span></li>
-    <li><b>사이트·요금·오픈 일정 등록</b><span>사장님 웹에서 사이트와 요금, 성수기, 예약을 여는 날짜를 정해요. 다른 곳에서 팔린 날은 달력에서 막아 두면 돼요.</span></li>
-    <li><b>판매 시작, 예약 받기</b><span>"판매 시작하기"를 누르면 앱에 예약 버튼이 생겨요. 예약과 정산은 사장님 웹에서 확인해요.</span></li>
+    <li><b>입점 신청 (5~10분이면 끝나요)</b><span>사업자등록증, 야영장 등록증, 정산 받을 통장 사본을 휴대폰으로 찍어 두면 빨라요. 캠핑장 사진은 10장까지 올릴 수 있어요.</span></li>
+    <li><b>검토와 승인 (보통 1~2일)</b><span>서류는 저희가 확인해요. 빠진 게 있으면 무엇을 고치면 되는지 알려 드려요.</span></li>
+    <li><b>사이트·요금·오픈 일정 등록</b><span>사장님 웹에서 사이트와 요금, 예약 여는 날짜를 한 번 정해 두면 돼요. 다른 곳에서 팔린 날은 달력에서 막아 두면 돼요.</span></li>
+    <li><b>판매 시작, 예약 받기</b><span>"판매 시작하기"를 누르면 앱에 예약 버튼이 생겨요. 결제와 환불은 앱이 알아서 하고, 예약과 정산은 사장님 웹에서 보기만 하시면 돼요.</span></li>
   </ol>
 
   <h2 id="faq">자주 묻는 질문</h2>
@@ -135,21 +168,38 @@
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
     <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 팔린 날은 사장님 웹 달력에서 막으면 앱에서 팔리지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
-    <p>앱 예약은 결제 대행사(PG)를 거쳐 결제되고, 퇴실일 기준으로 달마다 매출·환불·수수료를 계산해 사장님 웹 정산 탭에서 보여 드려요. 실제 지급은 입점 신청 때 적은 정산 계좌로 결제 대행사 지급대행을 통해 들어가요. 지급 날짜 같은 세부 일정은 정식 출시 전에 확정해서 따로 안내드릴게요.</p></details>
-  <details><summary>취소와 환불은 누가 처리하나요?</summary>
-    <p>취소 규정은 소비자분쟁해결기준을 기본으로 하고, 더 너그럽게 정할 수도 있어요. 캠퍼가 앱에서 취소하면 규정대로 자동 환불돼요. 텐트아래는 통신판매중개자이고, 예약 이용 계약의 당사자는 캠핑장이에요.</p></details>
+    <p>캠퍼는 앱에서 카드로 결제하고, 퇴실일 기준으로 달마다 매출·환불·수수료를 계산해 사장님 웹 정산 탭에서 보여 드려요. 돈은 입점 신청 때 적은 정산 계좌로 결제 회사를 통해 들어가요. 지급 날짜는 정식 출시 전에 정해서 따로 알려 드릴게요.</p></details>
+  <details><summary>취소와 환불은 어떻게 되나요?</summary>
+    <p>캠퍼가 앱에서 취소하면 아래 규정대로 앱이 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요.</p>
+    <p><b>비성수기</b></p>
+    <table class="refund"><tr><th>취소한 날</th><th>평일</th><th>주말</th></tr>
+      <tr><td>2일 전까지</td><td>전액</td><td>전액</td></tr>
+      <tr><td>1일 전</td><td>90% 환불</td><td>80% 환불</td></tr>
+      <tr><td>당일</td><td>80% 환불</td><td>70% 환불</td></tr></table>
+    <p><b>성수기</b> (기본 7월 15일~8월 24일, 12월 20일~2월 20일)</p>
+    <table class="refund"><tr><th>취소한 날</th><th>평일</th><th>주말</th></tr>
+      <tr><td>10일 전까지</td><td>전액</td><td>전액</td></tr>
+      <tr><td>7~9일 전</td><td>90% 환불</td><td>80% 환불</td></tr>
+      <tr><td>5~6일 전</td><td>70% 환불</td><td>60% 환불</td></tr>
+      <tr><td>2~4일 전</td><td>50% 환불</td><td>40% 환불</td></tr>
+      <tr><td>1일 전·당일</td><td>20% 환불</td><td>10% 환불</td></tr></table>
+    <p>사장님이 바꿀 수 있는 건 두 가지예요. 사장님 웹 <b>캠핑장·오픈</b> 탭의 <b>취소 규정</b>에서 "이용 3일 전까지 전액 환불"을 고르면 3일 전까지는 성수기라도 전액 돌려드리고, 그 뒤는 위 표와 같아요. 같은 탭의 <b>성수기</b> 칸에서 우리 캠핑장 성수기 날짜를 바꿀 수 있어요.</p>
+    <p>사장님 사정으로 취소하거나 기상 특보로 취소되면 전액 환불돼요. 예약 계약은 캠핑장과 캠퍼 사이에 맺어지고, 텐트아래는 예약과 결제를 이어 드려요.</p></details>
   <details><summary>문의는 어디로 하나요?</summary>
-    <p>카카오톡 채널 1:1 채팅으로만 받아요. 다른 사장님과 같은 방에 들어가는 단톡방이나 오픈채팅방은 따로 만들지 않아요. 채널이 열리기 전에는 메일로 보내 주세요.</p></details>
+    <p>카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 다른 사장님과 같이 들어가는 단톡방은 없어서 알림이 쌓일 일도 없어요. 채널이 열리기 전에는 메일로 보내 주세요.</p></details>
+
+  <div class="cta" id="apply">
+    <h2>준비되셨으면 입점 신청하기</h2>
+    <p>5~10분이면 끝나요. 카카오로 로그인한 뒤 한 화면에서 해요.</p>
+    <a class="btn primary js-apply" href="https://161-33-179-128.sslip.io/tent/partner/">입점 신청하기</a>
+  </div>
 
   <div class="contact" id="contact">
     <h2>문의하기</h2>
     <p class="js-contact-text">카카오톡 채널은 곧 열려요. 그 전에는 메일로 편하게 물어봐 주세요.</p>
-    <div class="btns">
+    <div class="ask-row">
       <a class="btn kakao js-kakao" href="#contact">카카오톡으로 문의하기</a>
-      <a class="btn js-mail" href="mailto:taketime.jd@gmail.com?subject=%5B%ED%85%90%ED%8A%B8%EC%95%84%EB%9E%98%20%EC%BA%A0%EC%A7%80%EA%B8%B0%5D%20%EB%AC%B8%EC%9D%98">메일 보내기</a>
-    </div>
-    <div class="btns" style="margin-top:4px">
-      <a class="btn primary js-apply" href="https://161-33-179-128.sslip.io/tent/partner/">입점 신청하기</a>
+      <a class="mail-link js-mail" href="mailto:taketime.jd@gmail.com?subject=%5B%ED%85%90%ED%8A%B8%EC%95%84%EB%9E%98%20%EC%BA%A0%EC%A7%80%EA%B8%B0%5D%20%EB%AC%B8%EC%9D%98">메일 보내기</a>
     </div>
   </div>
 
@@ -171,7 +221,7 @@
     document.querySelectorAll(".js-kakao-hero").forEach(function (a) {
       if (c.KAKAO_CHANNEL_URL) { a.href = c.KAKAO_CHANNEL_URL; a.target = "_blank"; a.rel = "noopener"; a.classList.add("kakao"); a.textContent = "카카오톡으로 문의하기"; }
     });
-    if (c.KAKAO_CHANNEL_URL) { var t = document.querySelector(".js-contact-text"); if (t) t.textContent = "카카오톡 채널 1:1 채팅으로 물어봐 주세요. 메일도 괜찮아요."; }
+    if (c.KAKAO_CHANNEL_URL) { var t = document.querySelector(".js-contact-text"); if (t) t.textContent = "카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 메일도 괜찮아요."; }
   })();
 </script>
 </body>
