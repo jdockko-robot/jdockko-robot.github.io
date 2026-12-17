@@ -66,7 +66,7 @@
   .fact { padding:16px 10px; text-align:center; border-left:1px solid var(--line); }
   .fact:first-child { border-left:0; }
   .fact b { display:block; font-size:24px; font-weight:900; letter-spacing:-0.02em; color:var(--c); line-height:1.3; }
-  .fact span { font-size:13px; color:var(--sub); font-weight:600; }
+  .fact > span { font-size:13px; color:var(--sub); font-weight:600; }
   @media (max-width:600px) { .facts { grid-template-columns:repeat(2,1fr); } .fact:nth-child(3) { border-left:0; } .fact:nth-child(n+3) { border-top:1px solid var(--line); } }
 
   h2 { font-size:clamp(22px,5vw,27px); margin:56px 0 6px; letter-spacing:-0.02em; line-height:1.35; }
@@ -114,9 +114,6 @@
   .soon-badge { display:inline-block; vertical-align:2px; margin-left:4px; font-size:12px; font-weight:800; color:var(--plum); background:color-mix(in srgb, var(--plum) 14%, var(--card)); padding:0 8px; border-radius:999px; }
 
   /* 관리 화면 강조 띠 */
-  .manage-band { margin-top:18px; border-radius:22px; padding:20px 22px; background:linear-gradient(120deg, color-mix(in srgb, var(--lake) 16%, var(--card)), color-mix(in srgb, var(--mint) 14%, var(--card))); border:1px solid var(--line); display:flex; gap:16px; align-items:center; }
-  .manage-band p { margin:0; font-size:16px; }
-  .manage-band b { color:var(--lake); }
 
 
   details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:0 18px; margin-bottom:10px; }
@@ -147,9 +144,65 @@
     .ask-row { flex-direction:column; align-items:stretch; gap:4px; }
     .ask-row .btn { min-width:0; width:100%; }
     .mail-link { justify-content:center; min-height:44px; }
-    .manage-band { flex-direction:column; align-items:flex-start; }
-  }
+    }
   footer { margin:48px 0 32px; color:var(--sub); font-size:14px; }
+  /* 하나씩 집중해서 보는 칸 */
+  .focus { margin-top:22px; display:flex; flex-direction:column; gap:18px; }
+  .fi { display:grid; grid-template-columns:1fr; gap:18px; align-items:center; padding:24px 22px; border-radius:26px; background:var(--card); border:1px solid var(--line); }
+  @media (min-width:780px) { .fi { grid-template-columns:1fr 1fr; padding:34px 36px; gap:36px; } .fi:nth-child(even) .fi-text { order:2; } }
+  .fi-no { display:inline-block; font-size:14px; font-weight:900; color:#fff; background:var(--c); padding:2px 12px; border-radius:999px; }
+  .fi h3 { font-size:clamp(24px,5.4vw,32px); line-height:1.3; letter-spacing:-0.025em; margin:12px 0 10px; }
+  .fi p { margin:0; color:var(--sub); font-size:16px; }
+  .fi-vis { position:relative; border-radius:20px; padding:18px; min-height:190px; background:color-mix(in srgb, var(--c) 10%, var(--bg)); border:1px solid color-mix(in srgb, var(--c) 22%, var(--line)); overflow:hidden; }
+  .cal-head { font-size:13px; font-weight:800; color:var(--sub); margin-bottom:10px; display:flex; justify-content:space-between; gap:8px; }
+  .ex { font-weight:700; font-size:11px; padding:1px 8px; border-radius:999px; border:1px solid var(--line); }
+  .tip { margin-top:12px; font-size:14px; font-weight:800; color:var(--c); }
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; }
+  .cal i { font-style:normal; font-size:13px; font-weight:700; text-align:center; padding:8px 0; border-radius:9px; background:var(--card); border:1px solid var(--line); color:var(--text); }
+  .vis-login .bar { display:flex; align-items:center; gap:6px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 12px; font-size:13px; color:var(--sub); }
+  .vis-login .bar i { width:9px; height:9px; border-radius:50%; background:var(--line); }
+  .vis-login .bar span { margin-left:8px; font-weight:700; }
+  .vis-login .body { padding:28px 0 6px; text-align:center; }
+  .kbtn { display:inline-block; background:#fee500; color:#191919; font-weight:800; padding:12px 28px; border-radius:12px; }
+  .ok { margin-top:16px; font-weight:800; color:var(--c); }
+
+  /* 움직임: 스크립트가 켜졌을 때만 (없으면 다 보인다) */
+  @media (prefers-reduced-motion: no-preference) {
+    .js .rv { opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay:calc(var(--d,0) * 90ms); }
+    .js .rv.in { opacity:1; transform:none; }
+    .js .fi { opacity:.35; transform:scale(.97); transition:opacity .5s, transform .5s, box-shadow .5s, border-color .5s; }
+    .js .fi.on { opacity:1; transform:none; box-shadow:0 18px 44px rgba(20,40,30,.12); border-color:color-mix(in srgb, var(--c) 45%, var(--line)); }
+    .js .kbtn { transition:transform .25s .5s; }
+    .js .fi.on .kbtn { animation:press 1.6s .4s both; }
+    @keyframes press { 0%,40% { transform:scale(1); } 50% { transform:scale(.92); } 60%,100% { transform:scale(1); } }
+    .js .ok { opacity:0; transform:translateY(8px); transition:all .5s 1.3s; }
+    .js .fi.on .ok { opacity:1; transform:none; }
+    .js .vis-block .cal i:nth-child(10) { transition:background .4s .7s, color .4s .7s, transform .4s .7s; }
+    .js .vis-block .tip, .js .vis-open .tip { opacity:0; transition:opacity .5s 1.2s; }
+    .js .fi.on .tip { opacity:1; }
+    .js .vis-open .cal i { transition:background .35s, color .35s, border-color .35s; transition-delay:calc(var(--i) * 45ms + .3s); }
+    .js .vis-refund .prog i { width:0; transition:width 1.2s .4s cubic-bezier(.3,.7,.2,1); }
+    .js .vis-refund .done { opacity:0; transition:opacity .5s 1.4s; }
+    .js .fi.on .vis-refund .done { opacity:1; }
+    .js .vis-settle .bars i { height:4% !important; transition:height .9s cubic-bezier(.2,.8,.2,1); transition-delay:calc(var(--i) * 110ms + .2s); }
+    .js .fi.on .vis-settle .bars i { height:var(--h) !important; }
+  }
+  .fi.on .vis-block .cal i:nth-child(10), html:not(.js) .vis-block .cal i:nth-child(10) { background:var(--c); color:#fff; border-color:var(--c); transform:scale(1.08); }
+  .fi.on .vis-open .cal i, html:not(.js) .vis-open .cal i { background:color-mix(in srgb, var(--c) 22%, var(--card)); border-color:color-mix(in srgb, var(--c) 45%, var(--line)); color:var(--c); }
+  .vis-refund { display:flex; flex-direction:column; justify-content:center; gap:14px; }
+  .vis-refund .row { display:flex; justify-content:space-between; gap:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:15px; }
+  .vis-refund .row > span { color:var(--sub); } .vis-refund .done b { color:var(--c); }
+  .vis-refund .prog { height:10px; border-radius:99px; background:var(--card); border:1px solid var(--line); overflow:hidden; }
+  .vis-refund .prog i { display:block; height:100%; width:90%; background:linear-gradient(90deg, var(--c), #f28a4e); border-radius:99px; }
+  .fi.on .vis-refund .prog i { width:90%; }
+  .vis-settle .bars { display:flex; align-items:flex-end; gap:10px; height:120px; padding:0 4px; border-bottom:2px solid var(--line); }
+  .vis-settle .bars i { position:relative; flex:1; height:var(--h); border-radius:8px 8px 0 0; background:linear-gradient(180deg, #4fae7c, #1c4232); }
+  .vis-settle .bars i:last-child { background:linear-gradient(180deg, #f59660, #d9512a); }
+  .vis-settle .bars em { position:absolute; bottom:-22px; left:50%; transform:translateX(-50%); font-style:normal; font-size:11px; color:var(--sub); white-space:nowrap; }
+  .vis-settle .sum { margin-top:30px; display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .vis-settle .sum > span { color:var(--sub); font-size:14px; } .vis-settle .sum b { font-size:24px; font-weight:900; letter-spacing:-0.02em; }
+  .more-h { margin:34px 0 12px; font-size:18px; }
+  [data-count] { font-variant-numeric:tabular-nums; }
 </style>
 </head>
 <body>
@@ -197,10 +250,10 @@
   </section>
 
   <div class="facts">
-    <div class="fact c-mint"><b>0원</b><span>입점비</span></div>
-    <div class="fact c-ember"><b>0원</b><span>월 이용료</span></div>
+    <div class="fact c-mint"><b><span data-count="3000">3,000</span>+곳</b><span>앱에 담긴 전국 캠핑장</span></div>
+    <div class="fact c-ember"><b><span data-count="0" data-from="100000">0</span>원</b><span>입점비·월 이용료</span></div>
     <div class="fact c-lake"><b>없음</b><span>독점 계약</span></div>
-    <div class="fact c-sun"><b>5~10분</b><span>입점 신청</span></div>
+    <div class="fact c-sun"><b><span data-count="10">10</span>분</b><span>입점 신청</span></div>
   </div>
 
   <span class="kicker" id="benefits">BETA PARTNER</span>
@@ -249,13 +302,59 @@
     <div class="card c-mint"><span class="time">바로</span><h3>판매 시작, 예약 받기</h3><p>"판매 시작하기"를 누르면 앱에 예약 버튼이 생겨요. 결제와 환불은 앱이 알아서 하고, 예약과 정산은 사장님 웹에서 보기만 하시면 돼요.</p></div>
   </div>
 
-  <span class="kicker" id="manage">PARTNER WEB</span>
-  <h2>예약 관리는 이렇게 편해요</h2>
-  <div class="manage-band">
-    <div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
-    <p><b>설치할 것 없어요.</b> 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 사장님 웹이 열리고, 아래 일을 한 곳에서 다 해요.</p>
+  <span class="kicker" id="manage">SO EASY</span>
+  <h2>예약 관리, 정말 편해요</h2>
+  <p class="sec-lead">컴퓨터를 잘 몰라도 괜찮아요. 사장님이 실제로 누르는 건 이 정도예요.</p>
+  <div class="focus">
+
+    <div class="fi c-lake">
+      <div class="fi-text"><span class="fi-no">01</span><h3>설치 없이,<br>카카오 로그인 한 번</h3><p>프로그램을 깔 필요가 없어요. 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 사장님 웹이 바로 열려요.</p></div>
+      <div class="fi-vis vis-login" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>텐트아래 사장님 웹</span></div>
+        <div class="body"><div class="kbtn">카카오로 시작하기</div><div class="ok">✓ 로그인 완료 · 오늘 예약 3건</div></div>
+      </div>
+    </div>
+
+    <div class="fi c-ember">
+      <div class="fi-text"><span class="fi-no">02</span><h3>다른 곳에서 팔린 날,<br>누르면 끝</h3><p>전화나 다른 사이트로 팔린 날은 달력에서 날짜를 누르고 "막기" 한 번. 그 날은 앱에서 바로 안 팔려요.</p></div>
+      <div class="fi-vis vis-block" aria-hidden="true">
+        <div class="cal-head">1월 · A3 사이트</div>
+        <div class="cal"><i style="--i:0">12</i><i style="--i:1">13</i><i style="--i:2">14</i><i style="--i:3">15</i><i style="--i:4">16</i><i style="--i:5">17</i><i style="--i:6">18</i><i style="--i:7">19</i><i style="--i:8">20</i><i style="--i:9">21</i><i style="--i:10">22</i><i style="--i:11">23</i><i style="--i:12">24</i><i style="--i:13">25</i></div>
+        <div class="tip">"막기" 한 번이면 앱에서 안 팔려요</div>
+      </div>
+    </div>
+
+    <div class="fi c-mint">
+      <div class="fi-text"><span class="fi-no">03</span><h3>예약 여는 날은<br>알아서 열려요</h3><p>"매월 1일 10시에 다음 달 말일까지"처럼 한 번 정해 두면, 날짜에 맞춰 저절로 열려요. 매달 들어와서 열 필요가 없어요.</p></div>
+      <div class="fi-vis vis-open" aria-hidden="true">
+        <div class="cal-head">2월 예약 · 매월 1일 10:00 자동 오픈</div>
+        <div class="cal"><i style="--i:0">1</i><i style="--i:1">2</i><i style="--i:2">3</i><i style="--i:3">4</i><i style="--i:4">5</i><i style="--i:5">6</i><i style="--i:6">7</i><i style="--i:7">8</i><i style="--i:8">9</i><i style="--i:9">10</i><i style="--i:10">11</i><i style="--i:11">12</i><i style="--i:12">13</i><i style="--i:13">14</i><i style="--i:14">15</i><i style="--i:15">16</i><i style="--i:16">17</i><i style="--i:17">18</i><i style="--i:18">19</i><i style="--i:19">20</i><i style="--i:20">21</i></div>
+        <div class="tip">⏰ 10:00 자동으로 열렸어요</div>
+      </div>
+    </div>
+
+    <div class="fi c-sun">
+      <div class="fi-text"><span class="fi-no">04</span><h3>결제·취소·환불은<br>앱이 알아서</h3><p>캠퍼가 앱에서 카드로 결제하고, 취소하면 규정대로 앱이 환불해요. 사장님이 계산하거나 돌려줄 일이 없어요.</p></div>
+      <div class="fi-vis vis-refund" aria-hidden="true">
+        <div class="row"><span>취소 요청</span><b>평일 · 1일 전</b></div>
+        <div class="prog"><i></i></div>
+        <div class="row done"><span>자동 환불</span><b><span data-count="90">90</span>% 완료 ✓</b></div>
+      </div>
+    </div>
+
+    <div class="fi c-forest">
+      <div class="fi-text"><span class="fi-no">05</span><h3>정산은<br>숫자로 딱</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 자동으로 계산해 보여 줘요. 엑셀로 따로 정리할 필요가 없어요.</p></div>
+      <div class="fi-vis vis-settle" aria-hidden="true">
+        <div class="cal-head">월별 정산 <span class="ex">그림 예시</span></div>
+        <div class="bars"><i style="--h:38%;--i:0"><em>9월</em></i><i style="--h:52%;--i:1"><em>10월</em></i><i style="--h:47%;--i:2"><em>11월</em></i><i style="--h:68%;--i:3"><em>12월</em></i><i style="--h:84%;--i:4"><em>1월</em></i><i style="--h:100%;--i:5"><em>2월</em></i></div>
+        <div class="sum"><span>이번 달 받을 돈</span><b><span data-count="1284000">1,284,000</span>원</b></div>
+      </div>
+    </div>
+
   </div>
-  <div class="grid" style="margin-top:12px">
+
+  <h3 class="more-h">사장님 웹으로 할 수 있는 일 전체</h3>
+  <div class="grid">
     <div class="card feat"><div class="ic c-forest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></div><div><h3>다가오는 예약 한눈에</h3><p>날짜, 사이트, 예약자 이름·연락처, 인원·차량, 요청 사항과 금액을 목록으로 봐요. 전화번호를 누르면 바로 전화가 걸려요.</p></div></div>
     <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><h3>예약 달력</h3><p>사이트별로 5주씩 예약된 날, 결제 중인 자리, 막아 둔 날, 그날 요금을 한 화면에 보여 줘요.</p></div></div>
     <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div><div><h3>다른 곳에서 팔린 날 막기</h3><p>전화·현장·다른 예약 사이트에서 팔린 날은 달력에서 눌러 "막기" 한 번이면 앱에서 안 팔려요. "풀기"로 다시 열어요.</p></div></div>
@@ -330,6 +429,59 @@
       if (c.KAKAO_CHANNEL_URL) { a.href = c.KAKAO_CHANNEL_URL; a.target = "_blank"; a.rel = "noopener"; a.classList.add("kakao"); a.textContent = "카카오톡으로 문의하기"; }
     });
     if (c.KAKAO_CHANNEL_URL) { var t = document.querySelector(".js-contact-text"); if (t) t.textContent = "카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 메일도 괜찮아요."; }
+  })();
+</script>
+<script>
+  // 내리면서 하나씩 보이기, 숫자 세기, 집중 칸 켜기
+  (function () {
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!("IntersectionObserver" in window) || still) return;
+    document.documentElement.classList.add("js");
+    var groups = [".kicker", "h2", ".sec-lead", ".perk", ".who li", ".types span", ".todo .card", ".grid .feat", "details", ".more-h"];
+    var seen = new Set();
+    groups.forEach(function (sel) {
+      var i = 0, last = null;
+      document.querySelectorAll(sel).forEach(function (el) {
+        if (seen.has(el) || el.closest(".hero") || el.closest(".cta") || el.closest(".contact")) return;
+        seen.add(el);
+        if (last && el.parentNode !== last) i = 0;
+        last = el.parentNode;
+        el.classList.add("rv"); el.style.setProperty("--d", Math.min(i++, 6));
+      });
+    });
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+
+    function count(el) {
+      var to = +el.dataset.count, from = +(el.dataset.from || 0), t0 = null, dur = to > 1000 || from > 1000 ? 1600 : 1100;
+      function step(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        el.textContent = Math.round(from + (to - from) * e).toLocaleString("ko-KR");
+        if (k < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    var cio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        cio.unobserve(e.target);
+        var fi = e.target.closest(".fi");
+        setTimeout(function () { count(e.target); }, fi ? 900 : 150);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll("[data-count]").forEach(function (el) {
+      el.textContent = (+(el.dataset.from || 0)).toLocaleString("ko-KR");
+      cio.observe(el);
+    });
+
+    // 화면 가운데 들어온 칸에 집중
+    var fio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.target.classList.toggle("on", e.isIntersecting); });
+    }, { rootMargin: "-30% 0px -30% 0px" });
+    document.querySelectorAll(".fi").forEach(function (el) { fio.observe(el); });
   })();
 </script>
 </body>
