@@ -14,6 +14,7 @@
 <meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="icon" href="assets/krnavi-icon.png">
+<link rel="stylesheet" href="/assets/site-nav.css">
 <style>
   :root {
     --bg: #f6f8f7; --card: #ffffff; --text: #111816; --sub: #5b6763; --line: #e3e8e6;
@@ -33,68 +34,43 @@
   a { color: inherit; }
   .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
-  header.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-  .logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; }
-  .logo span { color: var(--mint); }
-  nav a { text-decoration: none; color: var(--sub); font-size: 15px; margin-left: 18px; }
-  nav a:hover { color: var(--text); }
-
   .hero { padding: 72px 0 48px; }
   .hero h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.25; margin: 0 0 16px; letter-spacing: -0.03em; }
   .hero h1 em { font-style: normal; color: var(--mint); }
   .hero p { color: var(--sub); font-size: 18px; margin: 0; max-width: 720px; }
 
-  section { padding: 40px 0; }
+  section { padding: 40px 0; scroll-margin-top: 56px; }
   h2 { font-size: 24px; margin: 0 0 20px; letter-spacing: -0.02em; }
 
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
-  .apps { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
-  @media (min-width: 640px) { .apps { grid-template-columns: 1fr 1fr; } }
-  .app { cursor: pointer; transition: box-shadow .25s, border-color .25s; padding: 22px 24px; }
-  .app.open { grid-column: 1 / -1; cursor: default; border-color: color-mix(in srgb, var(--mint) 45%, var(--line)); box-shadow: 0 10px 34px rgba(0,0,0,.08); }
-  .app-head { display: flex; align-items: center; gap: 16px; width: 100%; background: none; border: 0; padding: 0; text-align: left; color: inherit; font: inherit; cursor: pointer; }
+  .apps { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+  @media (min-width: 760px) { .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .app { display: flex; flex-direction: column; padding: 24px; scroll-margin-top: 72px; }
+  .app-head { display: flex; align-items: center; gap: 16px; }
   .app-head img { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 2px 10px rgba(0,0,0,.12); flex: none; }
-  .app-head h3 { margin: 0; font-size: 22px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .app-head .summary { margin: 4px 0 0; color: var(--sub); font-size: 15px; }
-  .app-head .chev { margin-left: auto; flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; color: var(--sub); background: var(--bg); transition: transform .3s; }
-  .app.open .chev { transform: rotate(180deg); }
-  .app { position: relative; }
-  .pin { position: absolute; top: 38px; right: 66px; display: none; align-items: center; gap: 5px; height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--sub); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
-  .pin:hover { color: var(--text); }
-  .pin[aria-pressed="true"] { background: var(--mint); border-color: var(--mint); color: #fff; }
-  @media (hover: hover) and (pointer: fine) { .app.open .pin { display: inline-flex; } .app { cursor: default; } }
-  .details { height: 0; overflow: hidden; transition: height .35s ease; }
-  .details-inner { overflow: hidden; }
-  .details-body { display: grid; grid-template-columns: 1fr; gap: 28px; padding-top: 22px; margin-top: 20px; border-top: 1px solid var(--line); opacity: 0; transition: opacity .3s; }
-  .app.open .details-body { opacity: 1; }
-  @media (min-width: 820px) { .details-body { grid-template-columns: 1.05fr 1fr; align-items: center; } }
+  .app-head h3 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+  .app-head .summary { margin: 2px 0 0; color: var(--sub); font-size: 15px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
   .badge { display: inline-block; font-size: 12px; font-weight: 600; color: var(--mint-deep); background: var(--mint-soft); padding: 2px 9px; border-radius: 999px; }
   @media (prefers-color-scheme: dark) { .badge { color: var(--mint); } }
   .badge.muted { color: var(--sub); background: var(--bg); border: 1px solid var(--line); }
-  .app p.lead { margin: 0 0 16px; font-size: 17px; }
-  ul.features { list-style: none; padding: 0; margin: 0 0 24px; }
-  ul.features li { padding: 7px 0 7px 28px; position: relative; color: var(--text); }
-  ul.features li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 10px; height: 10px; border-radius: 50%; background: var(--mint); }
-  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  ul.features { list-style: none; padding: 0; margin: 16px 0 18px; font-size: 15px; }
+  ul.features li { padding: 4px 0 4px 22px; position: relative; color: var(--text); }
+  ul.features li::before { content: ""; position: absolute; left: 3px; top: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); }
+  .app-actions { margin-top: auto; }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 14px; font-weight: 700; font-size: 16px; text-decoration: none; border: 1px solid transparent; }
-  .btns.pair { max-width: 440px; }
-  .btns.pair .btn { flex: 1 1 0; white-space: nowrap; }
-  @media (max-width: 480px) { .btns.pair { flex-direction: column; } }
+  .app-actions .btn.primary { width: 100%; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .links a { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; font-size: 15px; font-weight: 600; color: var(--text); background: var(--card); white-space: nowrap; }
+  .links a:hover { border-color: var(--mint); }
   .btn.primary { background: var(--mint); color: #fff; }
   .btn.primary:hover { background: var(--mint-deep); }
-  .btn.ghost { border-color: var(--line); color: var(--text); background: transparent; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
   .btn.kakao { background: #fee500; color: #191919; }
-  .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
   .note { font-size: 14px; color: var(--sub); margin-top: 12px; }
+  .shots { display: flex; gap: 8px; margin: 0 0 18px; max-width: 360px; }
+  .shots img { width: calc((100% - 16px) / 3); height: auto; min-width: 0; aspect-ratio: 9 / 19.5; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--line); }
 
-  .shots { display: flex; gap: 12px; justify-content: center; }
-  .shots img { width: 31%; max-width: 200px; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 6px 24px rgba(0,0,0,.10); }
-  .shots img:nth-child(2) { transform: translateY(-14px); }
-
-  .soon { border-style: dashed; text-align: center; color: var(--sub); padding: 22px 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-  .soon .plus { font-size: 26px; color: var(--mint); line-height: 1; margin-bottom: 4px; }
-  .soon { min-height: 110px; }
 
   .support p { margin: 0 0 18px; }
   .account { background: var(--mint-soft); border-radius: 14px; padding: 16px 18px; }
@@ -107,17 +83,18 @@
 
   footer { padding: 36px 0 48px; color: var(--sub); font-size: 14px; border-top: 1px solid var(--line); margin-top: 32px; }
   footer a { color: var(--sub); }
-  @media (max-width: 420px) { nav a { margin-left: 12px; font-size: 14px; } .card { padding: 22px; } }
+  @media (max-width: 420px) { .card, .app { padding: 20px; } }
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#">JD<span>.</span></a>
-    <nav>
-      <a href="#apps">앱</a>
-      <a href="#support">후원</a>
-      <a href="#contact">연락처</a>
+<header class="site-nav">
+  <div class="site-nav-in">
+    <a class="site-nav-logo" href="/">JD<span>.</span></a>
+    <nav class="site-nav-links" aria-label="사이트 메뉴">
+      <a href="/#krnavi">독고 드라이브</a>
+      <a href="/#undertent">텐트아래</a>
+      <a href="/#support">후원</a>
+      <a href="/#contact">연락처</a>
     </nav>
   </div>
 </header>
@@ -131,85 +108,67 @@
   <section id="apps">
     <h2>앱</h2>
     <div class="apps">
-      <article class="card app" data-app>
-        <button class="pin" type="button" aria-pressed="false" title="펼친 채로 고정">
-          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="currentColor"/></svg>
-          <span class="pin-label">고정</span>
-        </button>
-        <button class="app-head" type="button" aria-expanded="false" aria-controls="krnavi-details">
-          <img src="assets/krnavi-icon.png" alt="">
+      <article class="card app" id="krnavi">
+        <div class="app-head">
+          <img src="assets/krnavi-icon.png" alt="독고 드라이브 앱 아이콘">
           <div>
-            <h3>독고 드라이브 <span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 테스트 중</span></h3>
+            <h3>독고 드라이브</h3>
             <p class="summary">한국 도로에 맞춘 가벼운 내비게이션</p>
           </div>
-          <span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </button>
-        <div class="details" id="krnavi-details">
-          <div class="details-inner">
-            <div class="details-body">
-              <div>
-                <ul class="features">
-                  <li>전국 단속카메라 위치와 제한속도 안내</li>
-                  <li>빠른 길·추천·고속도로·무료 경로 비교, 경유지 추가</li>
-                  <li>과속방지턱·어린이보호구역 미리 알림</li>
-                  <li>테슬라 등 차량으로 목적지 바로 보내기</li>
-                  <li>말로 찾는 가는 길 주유소·충전소·휴게소</li>
-                  <li>주행기록과 운전점수, 과속·급가속·급제동 정리</li>
-                </ul>
-                <div class="btns pair">
-                  <a class="btn primary" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">베타 테스트 참여하기</a>
-                  <a class="btn ghost" href="/krnavi/privacy.html">개인정보처리방침</a>
-                </div>
-                <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 같은 기능으로 시험하고 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
-              </div>
-              <div class="shots" aria-hidden="true">
-                <img src="assets/krnavi-route.jpg" alt="" loading="lazy">
-                <img src="assets/krnavi-guidance.jpg" alt="" loading="lazy">
-                <img src="assets/krnavi-camera.jpg" alt="" loading="lazy">
-              </div>
-            </div>
+        </div>
+        <div class="badges"><span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 테스트 중</span></div>
+        <ul class="features">
+          <li>전국 단속카메라 위치와 제한속도 안내</li>
+          <li>빠른 길·추천·고속도로·무료 경로 비교, 경유지 추가</li>
+          <li>과속방지턱·어린이보호구역 미리 알림</li>
+          <li>테슬라 등 차량으로 목적지 바로 보내기</li>
+          <li>말로 찾는 가는 길 주유소·충전소·휴게소</li>
+          <li>주행기록과 운전점수, 과속·급가속·급제동 정리</li>
+        </ul>
+        <div class="shots" aria-hidden="true">
+          <img src="assets/krnavi-route.jpg" alt="" loading="lazy">
+          <img src="assets/krnavi-guidance.jpg" alt="" loading="lazy">
+          <img src="assets/krnavi-camera.jpg" alt="" loading="lazy">
+        </div>
+        <div class="app-actions">
+          <a class="btn primary" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">아이폰 베타 참여하기</a>
+          <div class="links">
+            <a href="/krnavi/privacy.html">개인정보처리방침</a>
           </div>
+          <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
         </div>
       </article>
 
-<article class="card app" data-app>
-        <button class="pin" type="button" aria-pressed="false" title="펼친 채로 고정">
-          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="currentColor"/></svg>
-          <span class="pin-label">고정</span>
-        </button>
-        <button class="app-head" type="button" aria-expanded="false" aria-controls="undertent-details">
+      <article class="card app" id="undertent">
+        <div class="app-head">
           <img src="assets/undertent-icon.png" alt="텐트아래 캠핑 앱 아이콘">
           <div>
-            <h3>텐트아래 <span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 준비 중</span></h3>
+            <h3>텐트아래</h3>
             <p class="summary">캠핑장과 등유 최저가를 한 지도에서</p>
           </div>
-          <span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </button>
-        <div class="details" id="undertent-details">
-          <div class="details-inner">
-            <div class="details-body">
-              <div>
-                <ul class="features">
-                  <li>전국 캠핑장·휴양림·백패킹 야영지를 지도와 목록으로</li>
-                  <li>이름·지역·날짜로 찾고, 앱에서 바로 예약되는 곳은 남은 자리까지</li>
-                  <li>예약하고 다녀온 사람만 쓰는 실사용 리뷰</li>
-                  <li>가는 길 등유 최저가와 캠핑장 근처 마트·장작·정육점</li>
-                  <li>다녀온 곳이 쌓이는 캠핑 일지와 폰 안에서 만드는 스토리 영상</li>
-                  <li>캠핑 장비를 사고파는 장터와 채팅</li>
-                </ul>
-                <div class="btns pair">
-                  <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">베타 테스트 참여하기</a>
-                  <a class="btn ghost" href="/undertent/">텐트아래 자세히 보기</a>
-                </div>
-                <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 시험판을 만들어 확인하고 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
-              </div>
-              <div class="shots" aria-hidden="true">
-                <img src="assets/undertent-home.jpg" alt="" loading="lazy">
-                <img src="assets/undertent-results.jpg" alt="" loading="lazy">
-                <img src="assets/undertent-detail.jpg" alt="" loading="lazy">
-              </div>
-            </div>
+        </div>
+        <div class="badges"><span class="badge">아이폰 · 베타</span><span class="badge muted">안드로이드 · 준비 중</span></div>
+        <ul class="features">
+          <li>전국 캠핑장·휴양림·백패킹 야영지를 지도와 목록으로</li>
+          <li>이름·지역·날짜로 찾고, 앱에서 바로 예약되는 곳은 남은 자리까지</li>
+          <li>예약하고 다녀온 사람만 쓰는 실사용 리뷰</li>
+          <li>가는 길 등유 최저가와 캠핑장 근처 마트·장작·정육점</li>
+          <li>다녀온 곳이 쌓이는 캠핑 일지와 스토리 영상</li>
+          <li>캠핑 장비를 사고파는 장터와 채팅</li>
+        </ul>
+        <div class="shots" aria-hidden="true">
+          <img src="assets/undertent-home.jpg" alt="" loading="lazy">
+          <img src="assets/undertent-results.jpg" alt="" loading="lazy">
+          <img src="assets/undertent-detail.jpg" alt="" loading="lazy">
+        </div>
+        <div class="app-actions">
+          <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">아이폰 베타 참여하기</a>
+          <div class="links">
+            <a href="/undertent/">앱 소개</a>
+            <a href="/undertent/privacy.html">개인정보처리방침</a>
+            <a href="/undertent/terms.html">장터 이용약관</a>
           </div>
+          <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
         </div>
       </article>
     </div>
@@ -238,40 +197,5 @@
 <footer>
   <div class="wrap">© 2026 JD · <a href="/krnavi/privacy.html">독고 드라이브 개인정보처리방침</a> · <a href="/undertent/privacy.html">텐트아래 개인정보처리방침</a></div>
 </footer>
-<script>
-  // 마우스 기기: 올리면 펼침, 벗어나면 접힘. "고정"을 누르면 펼친 채로 유지.
-  // 터치 기기: 카드를 탭하면 펼치고 다시 탭하면 접힘.
-  const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  document.querySelectorAll('[data-app]').forEach(card => {
-    const head = card.querySelector('.app-head');
-    const pin = card.querySelector('.pin');
-    let pinned = false, timer;
-    const details = card.querySelector('.details');
-    // 사파리에서도 같게 동작하도록 높이를 직접 계산해서 펼치고 접어요.
-    details.addEventListener('transitionend', e => { if (e.propertyName === 'height' && card.classList.contains('open')) details.style.height = 'auto'; });
-    const set = open => {
-      if (open === card.classList.contains('open')) return;
-      if (open) {
-        card.classList.add('open');
-        details.style.height = details.scrollHeight + 'px';
-      } else {
-        details.style.height = details.scrollHeight + 'px';
-        void details.offsetHeight;
-        details.style.height = '0px';
-        card.classList.remove('open');
-      }
-      head.setAttribute('aria-expanded', open);
-    };
-    const setPin = on => { pinned = on; pin.setAttribute('aria-pressed', on); pin.querySelector('.pin-label').textContent = on ? '고정됨' : '고정'; };
-    pin.addEventListener('click', e => { e.stopPropagation(); setPin(!pinned); });
-    if (canHover) {
-      card.addEventListener('mouseenter', () => { clearTimeout(timer); timer = setTimeout(() => set(true), 120); });
-      card.addEventListener('mouseleave', () => { clearTimeout(timer); if (!pinned) set(false); });
-      head.addEventListener('click', () => { if (pinned) { setPin(false); } set(!card.classList.contains('open') || false); });
-    } else {
-      head.addEventListener('click', () => set(!card.classList.contains('open')));
-    }
-  });
-</script>
 </body>
 </html>

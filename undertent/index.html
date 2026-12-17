@@ -43,8 +43,7 @@
   body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.7; word-break:keep-all; }
   a { color:inherit; }
   .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
-  header { padding:20px 0; font-size:15px; } header a { text-decoration:none; color:var(--sub); }
-  .hero { display:flex; gap:20px; align-items:center; padding:24px 0 8px; }
+  .hero { display:flex; gap:20px; align-items:center; padding:32px 0 8px; }
   .hero img { width:96px; height:96px; border-radius:22px; }
   h1 { font-size:34px; line-height:1.25; margin:0 0 6px; letter-spacing:-0.02em; }
   .lead { color:var(--sub); margin:0; font-size:17px; }
@@ -61,10 +60,21 @@
   .note { color:var(--sub); font-size:14px; }
   footer { margin:48px 0 32px; color:var(--sub); font-size:14px; }
 </style>
+<link rel="stylesheet" href="/assets/site-nav.css">
 </head>
 <body>
+<header class="site-nav">
+  <div class="site-nav-in">
+    <a class="site-nav-logo" href="/">JD<span>.</span></a>
+    <nav class="site-nav-links" aria-label="사이트 메뉴">
+      <a href="/#krnavi">독고 드라이브</a>
+      <a href="/#undertent" aria-current="page">텐트아래</a>
+      <a href="/#support">후원</a>
+      <a href="/#contact">연락처</a>
+    </nav>
+  </div>
+</header>
 <div class="wrap">
-  <header><a href="/">← JD 앱 홈</a></header>
 
   <div class="hero">
     <img src="/assets/undertent-icon.png" alt="텐트아래 앱 아이콘">
@@ -77,6 +87,7 @@
   <div class="btns">
     <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">아이폰 무료 베타 참여하기</a>
     <a class="btn" href="/undertent/privacy.html">개인정보처리방침</a>
+    <a class="btn" href="/undertent/terms.html">장터 이용약관</a>
   </div>
   <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 준비 중이에요.</p>
 

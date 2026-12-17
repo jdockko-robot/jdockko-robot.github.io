@@ -1,0 +1,31 @@
+/* 모든 페이지 공통 상단 메뉴. 드롭다운 없이 바로 누르는 링크만 둔다(마우스·터치 모두 같게 동작). */
+html { overflow-x: clip; }
+.site-nav {
+  --sn-bg: #ffffff; --sn-text: #111816; --sn-sub: #5b6763; --sn-line: #e3e8e6; --sn-mint: #12b59a; --sn-on: #e3f6f2;
+  position: sticky; top: 0; z-index: 50;
+  /* 본문 폭이 좁은 페이지에서도 화면 끝까지 채운다 */
+  width: 100vw; margin-left: calc(50% - 50vw);
+  background: color-mix(in srgb, var(--sn-bg) 88%, transparent);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--sn-line);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.4; word-break: keep-all;
+}
+@media (prefers-color-scheme: dark) {
+  .site-nav { --sn-bg: #0f1715; --sn-text: #eef3f1; --sn-sub: #9aa8a3; --sn-line: #26332f; --sn-on: #16332d; }
+}
+.site-nav-in { max-width: 960px; margin: 0 auto; padding: 0 20px; height: 56px; display: flex; align-items: center; gap: 8px; }
+.site-nav-logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; color: var(--sn-text); margin-right: auto; flex: none; }
+.site-nav-logo span { color: var(--sn-mint); }
+.site-nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.site-nav-links::-webkit-scrollbar { display: none; }
+.site-nav-links a {
+  flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 10px; border-radius: 10px;
+  text-decoration: none; color: var(--sn-sub); font-size: 15px; font-weight: 600; white-space: nowrap;
+}
+.site-nav-links a:hover { color: var(--sn-text); background: var(--sn-on); }
+.site-nav-links a[aria-current="page"] { color: var(--sn-text); background: var(--sn-on); }
+@media (max-width: 400px) {
+  .site-nav-in { padding: 0 10px; gap: 4px; }
+  .site-nav-links a { padding: 0 8px; font-size: 14px; }
+}
