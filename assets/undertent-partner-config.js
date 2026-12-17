@@ -2,7 +2,7 @@
    카카오톡 채널을 만들면 KAKAO_CHANNEL_URL 에 1:1 채팅 주소(예: "https://pf.kakao.com/_xxxxx/chat")만 넣고 main 에 푸시하면
    두 곳 모두 "카카오톡으로 문의하기" 버튼이 켜진다. 비어 있으면 "곧 열려요"로 보이고 메일 문의만 쓴다. */
 window.UT_PARTNER_CONFIG = {
-  KAKAO_CHANNEL_URL: "",
+  KAKAO_CHANNEL_URL: "https://pf.kakao.com/_TqKDX/chat",
   CONTACT_EMAIL: "taketime.jd@gmail.com",
   APPLY_URL: "https://161-33-179-128.sslip.io/tent/partner/",
 };
