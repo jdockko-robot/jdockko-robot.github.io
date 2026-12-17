@@ -201,6 +201,9 @@
   .vis-settle .bars em { position:absolute; bottom:-22px; left:50%; transform:translateX(-50%); font-style:normal; font-size:11px; color:var(--sub); white-space:nowrap; }
   .vis-settle .sum { margin-top:30px; display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
   .vis-settle .sum > span { color:var(--sub); font-size:14px; } .vis-settle .sum b { font-size:24px; font-weight:900; letter-spacing:-0.02em; }
+  .vis-settle .up { text-align:right; margin-top:2px; font-size:18px; font-weight:900; color:#e5383b; }
+  .vis-settle .up small { font-size:13px; font-weight:700; color:var(--sub); margin-left:2px; }
+  @media (prefers-color-scheme: dark) { .vis-settle .up { color:#ff6b6e; } }
   .more-h { margin:34px 0 12px; font-size:18px; }
   [data-count] { font-variant-numeric:tabular-nums; }
 </style>
@@ -298,8 +301,8 @@
   <div class="grid todo">
     <div class="card c-ember"><span class="time">5~10분</span><h3>입점 신청</h3><p>카카오로 로그인하고 한 화면에서 끝나요. 사업자등록증, 야영장 등록증, 정산 받을 통장 사본을 휴대폰으로 찍어 두면 빨라요. 캠핑장 사진은 10장까지 올려요.</p></div>
     <div class="card c-sun"><span class="time">보통 1~2일</span><h3>승인은 저희가</h3><p>서류와 내용은 텐트아래가 확인해요. 빠진 게 있으면 무엇을 고치면 되는지 알려 드려요.</p></div>
-    <div class="card c-lake"><span class="time">한 번만</span><h3>사이트·요금 등록</h3><p>사장님 웹에서 사이트와 요금, 예약 여는 날짜를 한 번 정해 두면 돼요. 다른 곳에서 팔린 날은 달력에서 막아요.</p></div>
-    <div class="card c-mint"><span class="time">바로</span><h3>판매 시작, 예약 받기</h3><p>"판매 시작하기"를 누르면 앱에 예약 버튼이 생겨요. 결제와 환불은 앱이 알아서 하고, 예약과 정산은 사장님 웹에서 보기만 하시면 돼요.</p></div>
+    <div class="card c-lake"><span class="time">한 번만</span><h3>사이트·요금 등록</h3><p>사장님 페이지에서 사이트와 요금, 예약 오픈 일정을 한 번 정해 두면 돼요. 이미 찬 날은 달력에서 마감해 두면 돼요.</p></div>
+    <div class="card c-mint"><span class="time">바로</span><h3>판매 시작, 예약 받기</h3><p>"판매 시작하기"를 누르면 앱에 예약 버튼이 생겨요. 결제와 환불은 텐트아래가 알아서 하고, 예약과 정산은 사장님 페이지에서 보기만 하시면 돼요.</p></div>
   </div>
 
   <span class="kicker" id="manage">SO EASY</span>
@@ -308,33 +311,33 @@
   <div class="focus">
 
     <div class="fi c-lake">
-      <div class="fi-text"><span class="fi-no">01</span><h3>설치 없이,<br>카카오 로그인 한 번</h3><p>프로그램을 깔 필요가 없어요. 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 사장님 웹이 바로 열려요.</p></div>
+      <div class="fi-text"><span class="fi-no">01</span><h3>설치 없이,<br>카카오 로그인 한 번</h3><p>프로그램을 깔 필요가 없어요. 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 사장님 페이지가 바로 열려요.</p></div>
       <div class="fi-vis vis-login" aria-hidden="true">
-        <div class="bar"><i></i><i></i><i></i><span>텐트아래 사장님 웹</span></div>
+        <div class="bar"><i></i><i></i><i></i><span>텐트아래 사장님 페이지</span></div>
         <div class="body"><div class="kbtn">카카오로 시작하기</div><div class="ok">✓ 로그인 완료 · 오늘 예약 3건</div></div>
       </div>
     </div>
 
     <div class="fi c-ember">
-      <div class="fi-text"><span class="fi-no">02</span><h3>다른 곳에서 팔린 날,<br>누르면 끝</h3><p>전화나 다른 사이트로 팔린 날은 달력에서 날짜를 누르고 "막기" 한 번. 그 날은 앱에서 바로 안 팔려요.</p></div>
+      <div class="fi-text"><span class="fi-no">02</span><h3>이미 찬 날은<br>눌러서 마감</h3><p>전화나 다른 예약 사이트로 자리가 찬 날은 달력에서 날짜를 한 번 누르면 마감돼요. 텐트아래에서는 그 날 예약을 받지 않아서 겹칠 일이 없어요.</p></div>
       <div class="fi-vis vis-block" aria-hidden="true">
         <div class="cal-head">1월 · A3 사이트</div>
         <div class="cal"><i style="--i:0">12</i><i style="--i:1">13</i><i style="--i:2">14</i><i style="--i:3">15</i><i style="--i:4">16</i><i style="--i:5">17</i><i style="--i:6">18</i><i style="--i:7">19</i><i style="--i:8">20</i><i style="--i:9">21</i><i style="--i:10">22</i><i style="--i:11">23</i><i style="--i:12">24</i><i style="--i:13">25</i></div>
-        <div class="tip">"막기" 한 번이면 앱에서 안 팔려요</div>
+        <div class="tip">한 번 누르면 마감, 다시 누르면 열려요</div>
       </div>
     </div>
 
     <div class="fi c-mint">
-      <div class="fi-text"><span class="fi-no">03</span><h3>예약 여는 날은<br>알아서 열려요</h3><p>"매월 1일 10시에 다음 달 말일까지"처럼 한 번 정해 두면, 날짜에 맞춰 저절로 열려요. 매달 들어와서 열 필요가 없어요.</p></div>
+      <div class="fi-text"><span class="fi-no">03</span><h3>예약 오픈은<br>정해 둔 시간에 자동으로</h3><p>"매월 1일 10시에 다음 달 예약 오픈"처럼 한 번 정해 두면, 그 시간에 저절로 예약이 열려요. 매달 들어와서 열 필요가 없어요.</p></div>
       <div class="fi-vis vis-open" aria-hidden="true">
-        <div class="cal-head">2월 예약 · 매월 1일 10:00 자동 오픈</div>
+        <div class="cal-head">2월 예약 · 1월 1일 10:00 자동 오픈</div>
         <div class="cal"><i style="--i:0">1</i><i style="--i:1">2</i><i style="--i:2">3</i><i style="--i:3">4</i><i style="--i:4">5</i><i style="--i:5">6</i><i style="--i:6">7</i><i style="--i:7">8</i><i style="--i:8">9</i><i style="--i:9">10</i><i style="--i:10">11</i><i style="--i:11">12</i><i style="--i:12">13</i><i style="--i:13">14</i><i style="--i:14">15</i><i style="--i:15">16</i><i style="--i:16">17</i><i style="--i:17">18</i><i style="--i:18">19</i><i style="--i:19">20</i><i style="--i:20">21</i></div>
         <div class="tip">⏰ 10:00 자동으로 열렸어요</div>
       </div>
     </div>
 
     <div class="fi c-sun">
-      <div class="fi-text"><span class="fi-no">04</span><h3>결제·취소·환불은<br>앱이 알아서</h3><p>캠퍼가 앱에서 카드로 결제하고, 취소하면 규정대로 앱이 환불해요. 사장님이 계산하거나 돌려줄 일이 없어요.</p></div>
+      <div class="fi-text"><span class="fi-no">04</span><h3>결제·취소·환불은<br>텐트아래가 알아서</h3><p>캠퍼가 카드로 결제하고, 취소하면 규정대로 텐트아래가 자동으로 환불해요. 사장님이 계산하거나 돌려줄 일이 없어요.</p></div>
       <div class="fi-vis vis-refund" aria-hidden="true">
         <div class="row"><span>취소 요청</span><b>평일 · 1일 전</b></div>
         <div class="prog"><i></i></div>
@@ -346,25 +349,25 @@
       <div class="fi-text"><span class="fi-no">05</span><h3>정산은<br>숫자로 딱</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 자동으로 계산해 보여 줘요. 엑셀로 따로 정리할 필요가 없어요.</p></div>
       <div class="fi-vis vis-settle" aria-hidden="true">
         <div class="cal-head">월별 정산 <span class="ex">그림 예시</span></div>
-        <div class="bars"><i style="--h:38%;--i:0"><em>9월</em></i><i style="--h:52%;--i:1"><em>10월</em></i><i style="--h:47%;--i:2"><em>11월</em></i><i style="--h:68%;--i:3"><em>12월</em></i><i style="--h:84%;--i:4"><em>1월</em></i><i style="--h:100%;--i:5"><em>2월</em></i></div>
-        <div class="sum"><span>이번 달 받을 돈</span><b><span data-count="1284000">1,284,000</span>원</b></div>
+        <div class="bars"><i style="--h:38%;--i:0"><em>9월</em></i><i style="--h:52%;--i:1"><em>10월</em></i><i style="--h:47%;--i:2"><em>11월</em></i><i style="--h:68%;--i:3"><em>12월</em></i><i style="--h:79%;--i:4"><em>1월</em></i><i style="--h:100%;--i:5"><em>2월</em></i></div>
+        <div class="sum"><span>이번 달 받을 돈</span><b><span data-count="12640000">12,640,000</span>원</b></div>
+        <div class="up">▲ <span data-count="27">27</span>% <small>지난달보다</small></div>
       </div>
     </div>
 
   </div>
 
-  <h3 class="more-h">사장님 웹으로 할 수 있는 일 전체</h3>
+  <h3 class="more-h">사장님 페이지로 할 수 있는 일 전체</h3>
   <div class="grid">
     <div class="card feat"><div class="ic c-forest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></div><div><h3>다가오는 예약 한눈에</h3><p>날짜, 사이트, 예약자 이름·연락처, 인원·차량, 요청 사항과 금액을 목록으로 봐요. 전화번호를 누르면 바로 전화가 걸려요.</p></div></div>
     <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><h3>예약 달력</h3><p>사이트별로 5주씩 예약된 날, 결제 중인 자리, 막아 둔 날, 그날 요금을 한 화면에 보여 줘요.</p></div></div>
-    <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div><div><h3>다른 곳에서 팔린 날 막기</h3><p>전화·현장·다른 예약 사이트에서 팔린 날은 달력에서 눌러 "막기" 한 번이면 앱에서 안 팔려요. "풀기"로 다시 열어요.</p></div></div>
+    <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div><div><h3>이미 찬 날 마감</h3><p>전화·현장·다른 예약 사이트로 자리가 찬 날은 달력에서 눌러 마감해요. 다시 누르면 열려요.</p></div></div>
     <div class="card feat"><div class="ic c-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l3 10 3-8 2 0 3 8 3-10M3 11h18M3 14h18"/></svg></div><div><h3>사이트·요금 설정</h3><p>평일·주말·성수기 요금, 인원·차량 추가 요금, 사이트별 사진을 정해요. 비슷한 사이트 열 개는 "A1-A10"처럼 한 줄로 만들어요.</p></div></div>
-    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>예약 여는 날 자동으로</h3><p>"이 날짜까지 열기"나 "매월 1일 10시에 다음 달 말일까지" 같은 규칙을 정해 두면 날짜에 맞춰 저절로 열려요.</p></div></div>
+    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>예약 자동 오픈</h3><p>"이 날짜까지 오픈"이나 "매월 1일 10시에 다음 달 오픈" 같은 규칙을 정해 두면 그 시간에 저절로 열려요.</p></div></div>
     <div class="card feat"><div class="ic c-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진 10장을 언제든 고쳐요. 바로 앱에 나가요.</p></div></div>
     <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>월별 정산</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 계산해서 보여 줘요.</p></div></div>
     <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><div><h3>판매 켜고 끄기</h3><p>"판매 시작하기"와 "판매 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div></div>
-    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약 알림 <span class="soon-badge">예정</span></h3><p>새 예약이 들어오면 바로 알려 드리는 기능을 준비하고 있어요. 지금은 사장님 웹 예약 목록에서 확인해요.</p></div></div>
-    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><div><h3>사장님 전용 앱 <span class="soon-badge">예정</span></h3><p>휴대폰 앱으로도 관리할 수 있게 준비하고 있어요. 지금은 휴대폰 인터넷 창에서 사장님 웹을 열면 똑같이 쓸 수 있어요.</p></div></div>
+    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약 알림 <span class="soon-badge">예정</span></h3><p>새 예약이 들어오면 바로 알려 드리는 기능을 준비하고 있어요. 지금은 사장님 페이지 예약 목록에서 확인해요.</p></div></div>
   </div>
 
   <span class="kicker">FAQ</span>
@@ -372,11 +375,11 @@
   <details><summary>비용이 드나요?</summary>
     <p>입점비와 월 이용료는 없어요. 베타 기간에는 앱 노출이 무료이고, 정식 출시 뒤 3개월 동안은 예약 수수료도 받지 않아요. 그 뒤에는 앱에서 받은 예약 금액의 3.3%(부가세 포함)를 중개수수료로 받고, 카드 결제 수수료는 따로 들어요. 독점 계약이 없어서 언제든 그만둘 수 있어요.</p></details>
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
-    <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 팔린 날은 사장님 웹 달력에서 막으면 앱에서 팔리지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
+    <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 자리가 찬 날은 사장님 페이지 달력에서 마감해 두면 텐트아래에서는 예약을 받지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
-    <p>캠퍼는 앱에서 카드로 결제하고, 퇴실일 기준으로 달마다 매출·환불·수수료를 계산해 사장님 웹 정산 탭에서 보여 드려요. 돈은 입점 신청 때 적은 정산 계좌로 결제 회사를 통해 들어가요. 지급 날짜는 정식 출시 전에 정해서 따로 알려 드릴게요.</p></details>
+    <p>캠퍼는 앱에서 카드로 결제하고, 퇴실일 기준으로 달마다 매출·환불·수수료를 계산해 사장님 페이지 정산 탭에서 보여 드려요. 돈은 입점 신청 때 적은 정산 계좌로 결제 회사를 통해 들어가요. 지급 날짜는 정식 출시 전에 정해서 따로 알려 드릴게요.</p></details>
   <details><summary>취소와 환불은 어떻게 되나요?</summary>
-    <p>캠퍼가 앱에서 취소하면 아래 규정대로 앱이 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요.</p>
+    <p>캠퍼가 앱에서 취소하면 아래 규정대로 텐트아래가 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요.</p>
     <p><b>비성수기</b></p>
     <table class="refund"><tr><th>취소한 날</th><th>평일</th><th>주말</th></tr>
       <tr><td>2일 전까지</td><td>전액</td><td>전액</td></tr>
@@ -389,7 +392,7 @@
       <tr><td>5~6일 전</td><td>70% 환불</td><td>60% 환불</td></tr>
       <tr><td>2~4일 전</td><td>50% 환불</td><td>40% 환불</td></tr>
       <tr><td>1일 전·당일</td><td>20% 환불</td><td>10% 환불</td></tr></table>
-    <p>사장님이 바꿀 수 있는 건 두 가지예요. 사장님 웹 <b>캠핑장·오픈</b> 탭의 <b>취소 규정</b>에서 "이용 3일 전까지 전액 환불"을 고르면 3일 전까지는 성수기라도 전액 돌려드리고, 그 뒤는 위 표와 같아요. 같은 탭의 <b>성수기</b> 칸에서 우리 캠핑장 성수기 날짜를 바꿀 수 있어요.</p>
+    <p>사장님이 바꿀 수 있는 건 두 가지예요. 사장님 페이지 <b>캠핑장·오픈</b> 탭의 <b>취소 규정</b>에서 "이용 3일 전까지 전액 환불"을 고르면 3일 전까지는 성수기라도 전액 돌려드리고, 그 뒤는 위 표와 같아요. 같은 탭의 <b>성수기</b> 칸에서 우리 캠핑장 성수기 날짜를 바꿀 수 있어요.</p>
     <p>사장님 사정으로 취소하거나 기상 특보로 취소되면 전액 환불돼요. 예약 계약은 캠핑장과 캠퍼 사이에 맺어지고, 텐트아래는 예약과 결제를 이어 드려요.</p></details>
   <details><summary>문의는 어디로 하나요?</summary>
     <p>카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 다른 사장님과 같이 들어가는 단톡방은 없어서 알림이 쌓일 일도 없어요. 채널이 열리기 전에는 메일로 보내 주세요.</p></details>
