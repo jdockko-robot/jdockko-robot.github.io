@@ -36,31 +36,35 @@
   "author": { "@type": "Person", "name": "JD", "url": "https://jdockko-robot.github.io/" }
 }
 </script>
-<style>
-  :root { --bg:#f6f4ec; --card:#fff; --text:#15201b; --sub:#5d6862; --line:#e4e2d8; --green:#1c4232; --mint:#aad6b4; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0f1714; --card:#18221e; --text:#eef3f0; --sub:#9aa8a2; --line:#26332e; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.7; word-break:keep-all; }
-  a { color:inherit; }
-  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
-  .hero { display:flex; gap:20px; align-items:center; padding:32px 0 8px; }
-  .hero img { width:96px; height:96px; border-radius:22px; }
-  h1 { font-size:34px; line-height:1.25; margin:0 0 6px; letter-spacing:-0.02em; }
-  .lead { color:var(--sub); margin:0; font-size:17px; }
-  .btns { display:flex; gap:10px; flex-wrap:wrap; margin:24px 0; }
-  .btn { display:inline-block; padding:13px 20px; border-radius:14px; text-decoration:none; font-weight:700; border:1px solid var(--line); background:var(--card); }
-  .btn.primary { background:var(--green); color:#f6f1e4; border-color:var(--green); }
-  .banner { width:100%; height:auto; border-radius:20px; display:block; }
-  h2 { font-size:22px; margin:40px 0 12px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
-  .card h3 { margin:0 0 6px; font-size:17px; } .card p { margin:0; color:var(--sub); font-size:15px; }
-  .shots { display:flex; gap:12px; overflow-x:auto; padding-bottom:8px; }
-  .shots img { height:420px; width:auto; border-radius:22px; border:1px solid var(--line); }
-  .note { color:var(--sub); font-size:14px; }
-  footer { margin:48px 0 32px; color:var(--sub); font-size:14px; }
-</style>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/site-fx.css">
+<style>
+  :root {
+    --bg:#f6f4ec; --card:#fff; --text:#15201b; --sub:#5d6862; --line:#e4e2d8;
+    --accent:#f28a4e; --accent-deep:#e0662c; --accent-shadow:rgba(224,102,44,.35);
+    --hero-a:#0f2419; --hero-b:#1c4232; --hero-c:#24533d; --hero-glow:#6b3a1c; --hl:#ffb57a;
+    --eyebrow-bg:#f3b24b; --eyebrow-fg:#2a1607;
+    --p1:#3f9a68; --p2:#e8743b; --p3:#d99a1e; --p4:#3f86b0; --p5:#8a5fb0; --p6:#2a9d8f;
+  }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1714; --card:#18221e; --text:#eef3f0; --sub:#9aa8a2; --line:#26332e; --p1:#7fcf9c; --p2:#f28c55; --p3:#f3c04d; --p4:#6fb0d8; --p5:#b38bd6; --p6:#5cc8b9; } }
+  .kicker { color:var(--p2); }
+  .spot .vis-row b { color:var(--c); }
+  .kero .vis-row { flex-wrap:wrap; }
+  .kero .vis-row .meter { flex:1 1 100%; margin-top:2px; }
+  .kero .best { border-color:color-mix(in srgb, var(--c) 55%, var(--line)); }
+  .kero .best b { color:var(--c); }
+  .tag { font-size:11px; font-weight:800; color:#fff; background:var(--c); padding:1px 8px; border-radius:999px; margin-left:6px; }
+  .journal .badges { display:flex; gap:10px; margin-bottom:14px; }
+  .journal .bd { flex:1; text-align:center; padding:12px 6px; border-radius:16px; background:var(--card); border:2px solid var(--line); font-weight:900; font-size:18px; color:var(--sub); }
+  .journal .bd.done { border-color:var(--c); color:var(--c); }
+  .journal .bd small { display:block; font-size:11px; font-weight:700; }
+  .chat { display:flex; flex-direction:column; gap:8px; }
+  .bub { max-width:78%; padding:9px 14px; border-radius:16px; font-size:15px; background:var(--card); border:1px solid var(--line); }
+  .bub.me { align-self:flex-end; background:var(--c); color:#fff; border-color:var(--c); }
+  .partner-card { margin-top:16px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; justify-content:space-between; background:linear-gradient(120deg, color-mix(in srgb, var(--p2) 14%, var(--card)), color-mix(in srgb, var(--p3) 14%, var(--card))); border:1px solid var(--line); border-radius:22px; padding:22px; }
+  .partner-card h3 { margin:0 0 4px; font-size:19px; } .partner-card p { margin:0; color:var(--sub); font-size:15px; }
+  .partner-card .btn { flex:none; }
+</style>
 </head>
 <body>
 <header class="site-nav">
@@ -84,47 +88,130 @@
 <script src="/assets/site-nav.js" defer></script>
 <div class="wrap">
 
-  <div class="hero">
-    <img src="/assets/undertent-icon.png" alt="텐트아래 앱 아이콘">
-    <div>
-      <h1>텐트아래</h1>
-      <p class="lead">캠핑장 찾기·예약부터 등유 최저가, 캠핑 장터까지. 캠퍼가 직접 만든 가벼운 캠핑 앱이에요.</p>
+  <section class="hero bleed">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div>
+        <div class="app-id"><img src="/assets/undertent-icon.png" alt="" width="56" height="56"><b>텐트아래</b></div>
+        <span class="eyebrow">⛺ 아이폰 무료 베타 중</span>
+        <h1>오늘 밤은 어디에<br><em>텐트</em>를 칠까요?</h1>
+        <p class="lead">캠핑장 찾기·예약부터 백패킹 스팟, 등유 최저가, 캠핑 일지와 장터까지. 캠퍼가 직접 만든 가벼운 캠핑 앱이에요.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">아이폰 무료 베타 참여하기</a>
+          <a class="btn ghost" href="/undertent/partner.html">캠핑장 사장님이세요?</a>
+        </div>
+        <p class="note">TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 준비 중이에요.</p>
+      </div>
+      <img class="phone" src="/assets/undertent-home.jpg" alt="텐트아래 홈 화면: 지역·날짜·필터로 캠핑장 찾기" width="723" height="1568">
     </div>
+    <svg class="scene" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 90 L140 40 L260 85 L380 30 L520 88 L640 45 L780 92 L900 38 L1040 86 L1200 50 L1200 150 L0 150Z" fill="#2c5e46" opacity=".55"/>
+      <path d="M0 115 L110 78 L230 112 L350 70 L470 110 L600 82 L740 118 L860 76 L990 112 L1100 84 L1200 105 L1200 150 L0 150Z" fill="#173627"/>
+      <path d="M0 150 L0 132 Q300 118 600 130 T1200 126 L1200 150Z" fill="var(--bg)"/>
+    </svg>
+  </section>
+
+  <div class="facts">
+    <div class="fact c1"><b><span data-count="3000">3,000</span>+곳</b><span>전국 캠핑장·휴양림</span></div>
+    <div class="fact c2"><b><span data-count="0" data-from="9900">0</span>원</b><span>앱 이용료</span></div>
+    <div class="fact c4"><b><span data-count="6">6</span>가지</b><span>캠핑 준비를 한 앱에</span></div>
+    <div class="fact c3"><b>없음</b><span>회원가입 없이 시작</span></div>
   </div>
 
-  <div class="btns">
-    <a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">아이폰 무료 베타 참여하기</a>
-    <a class="btn" href="/undertent/partner.html">캠핑장 사장님이세요? 캠지기 신청하기</a>
-    <a class="btn" href="/undertent/privacy.html">개인정보처리방침</a>
-    <a class="btn" href="/undertent/terms.html">장터 이용약관</a>
-  </div>
-  <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 안드로이드 버전은 준비 중이에요.</p>
-
-  <img class="banner" src="/assets/undertent-og.jpg" width="1200" height="630" alt="텐트아래 캠핑 앱 소개 이미지: 캠핑장 찾기·예약, 등유 최저가, 캠핑 장터">
-
+  <span class="kicker">WHAT YOU CAN DO</span>
   <h2>텐트아래로 할 수 있는 것</h2>
-  <div class="grid">
-    <div class="card"><h3>캠핑장 찾기</h3><p>전국 캠핑장·자연휴양림을 지도와 목록으로 봐요. 오토캠핑, 글램핑·카라반, 차박, 노지, 반려동물·전기·와이파이 같은 조건으로 골라요.</p></div>
-    <div class="card"><h3>백패킹 스팟</h3><p>산·섬·해변 백패킹 스팟을 같은 지도에서 찾아요. 야영 가능 여부를 확인할 곳, 들머리·선착장, 난이도와 바람을 보여 주고, 다녀온 사람이 남긴 데크·물·화장실 같은 최근 자리 상태를 볼 수 있어요.</p></div>
-    <div class="card"><h3>캠핑장 예약</h3><p>제휴 캠핑장은 앱에서 남은 자리를 보고 바로 예약해요. 다녀온 사람만 쓰는 리뷰로 고를 수 있어요.</p></div>
-    <div class="card"><h3>등유 최저가</h3><p>동계 캠핑 전에 가는 길과 캠핑장 근처 주유소의 실내등유 가격을 비교하고 판매처를 지도에서 확인해요. 캠핑장 근처 마트·장작·정육점도 함께 보여 줘요.</p></div>
-    <div class="card"><h3>캠핑 일지</h3><p>'다녀왔어요'를 누르거나 후기를 쓰면 날짜, 장소, 사진, 한 줄 기록이 쌓여요. 다녀온 곳을 지도로 보고, 5곳·10곳·20곳을 채울 때와 12월에는 스토리 영상을 폰 안에서 만들어 인스타그램 스토리로 공유할 수 있어요.</p></div>
-    <div class="card"><h3>캠핑 장터</h3><p>텐트, 타프, 난로 같은 캠핑 장비를 사고팔고 1:1 채팅으로 이야기해요.</p></div>
-    <div class="card"><h3>의견 보내기</h3><p>불편한 점은 폰을 흔들거나 설정 맨 위 '의견 보내기'로 알려 주세요. 받는 대로 고쳐서 새 버전을 올려요.</p></div>
+  <p class="sec-lead">내리면서 하나씩 볼게요.</p>
+  <div class="focus">
+
+    <div class="fi c1">
+      <div class="fi-text"><span class="fi-no">01</span><h3>캠핑장 찾기,<br>지도로 한눈에</h3><p>전국 캠핑장과 자연휴양림을 지도와 목록으로 봐요. 오토캠핑, 글램핑·카라반, 차박, 노지, 반려동물·전기·와이파이 같은 조건으로 골라요.</p></div>
+      <div class="fi-vis has-shot" aria-hidden="true"><img class="shot-in" src="/assets/undertent-results.jpg" alt="" loading="lazy"></div>
+    </div>
+
+    <div class="fi c2 spot">
+      <div class="fi-text"><span class="fi-no">02</span><h3>백패킹 스팟,<br>최근 자리 상태까지</h3><p>산·섬·해변 백패킹 스팟을 같은 지도에서 찾아요. 들머리·선착장, 난이도와 바람, 다녀온 사람이 남긴 데크·물·화장실 상태를 볼 수 있어요.</p></div>
+      <div class="fi-vis" aria-hidden="true">
+        <div class="vis-head">스팟 최근 상태 <span class="ex">그림 예시</span></div>
+        <div class="vis-row pop" style="--i:0"><span>🪵 데크</span><b>있어요 ✓</b></div>
+        <div class="vis-row pop" style="--i:1"><span>💧 물</span><b>있어요 ✓</b></div>
+        <div class="vis-row pop" style="--i:2"><span>🌬 바람</span><b>약해요</b></div>
+        <div class="tip pop" style="--i:3">2일 전 다녀온 사람이 남겼어요</div>
+      </div>
+    </div>
+
+    <div class="fi c3 kero">
+      <div class="fi-text"><span class="fi-no">03</span><h3>등유 최저가,<br>가는 길에서 바로</h3><p>동계 캠핑 전에 가는 길과 캠핑장 근처 주유소의 실내등유 가격을 비교해요. 근처 마트·장작·정육점도 함께 보여 줘요.</p></div>
+      <div class="fi-vis" aria-hidden="true">
+        <div class="vis-head">실내등유 1L <span class="ex">그림 예시</span></div>
+        <div class="vis-row best"><span>가는 길 A주유소<span class="tag">최저</span></span><b><span data-count="1398">1,398</span>원</b><div class="meter"><i style="--w:62%;--i:0"></i></div></div>
+        <div class="vis-row"><span>캠핑장 근처 B주유소</span><b><span data-count="1452">1,452</span>원</b><div class="meter"><i style="--w:75%;--i:1"></i></div></div>
+        <div class="vis-row"><span>집 근처 C주유소</span><b><span data-count="1530">1,530</span>원</b><div class="meter"><i style="--w:92%;--i:2"></i></div></div>
+      </div>
+    </div>
+
+    <div class="fi c4">
+      <div class="fi-text"><span class="fi-no">04</span><h3>캠핑장 예약,<br>남은 자리 보고 바로</h3><p>제휴 캠핑장은 앱에서 남은 자리를 보고 바로 예약해요. 다녀온 사람만 쓰는 리뷰로 믿고 고를 수 있어요.</p></div>
+      <div class="fi-vis has-shot" aria-hidden="true"><img class="shot-in" src="/assets/undertent-detail.jpg" alt="" loading="lazy"></div>
+    </div>
+
+    <div class="fi c5 journal">
+      <div class="fi-text"><span class="fi-no">05</span><h3>캠핑 일지,<br>쌓일수록 즐거워요</h3><p>'다녀왔어요'를 누르거나 후기를 쓰면 날짜, 장소, 사진, 한 줄 기록이 쌓여요. 5곳·10곳·20곳을 채우면 스토리 영상을 만들어 인스타그램에 공유할 수 있어요.</p></div>
+      <div class="fi-vis" aria-hidden="true">
+        <div class="vis-head">다녀온 캠핑장 <span class="ex">그림 예시</span></div>
+        <div class="badges"><div class="bd done pop" style="--i:0">5곳<small>달성 ✓</small></div><div class="bd done pop" style="--i:1">10곳<small>달성 ✓</small></div><div class="bd pop" style="--i:2">20곳<small>도전 중</small></div></div>
+        <div class="vis-row"><span>지금까지</span><b><span data-count="14">14</span>곳 다녀왔어요</b></div>
+        <div class="meter"><i style="--w:70%;--i:3"></i></div>
+        <div class="tip pop" style="--i:4">🎬 스토리 영상은 폰 안에서 만들어요</div>
+      </div>
+    </div>
+
+    <div class="fi c6">
+      <div class="fi-text"><span class="fi-no">06</span><h3>캠핑 장터,<br>장비는 캠퍼끼리</h3><p>텐트, 타프, 난로 같은 캠핑 장비를 사고팔고 1:1 채팅으로 이야기해요.</p></div>
+      <div class="fi-vis" aria-hidden="true">
+        <div class="vis-head">장터 채팅 <span class="ex">그림 예시</span></div>
+        <div class="chat">
+          <div class="bub me pop" style="--i:0">타프 아직 있나요?</div>
+          <div class="bub pop" style="--i:1">네! 주말에 직거래 가능해요 🙂</div>
+          <div class="bub me pop" style="--i:2">토요일 오전 어떠세요?</div>
+          <div class="bub pop" style="--i:3">좋아요, 그때 봬요</div>
+        </div>
+      </div>
+    </div>
+
   </div>
 
+  <span class="kicker">AND MORE</span>
+  <h2>이런 것도 돼요</h2>
+  <div class="grid">
+    <div class="card feat"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12M3 18h14M15 9h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg></div><div><h3>가는 길에 들를 곳</h3><p>등유·마트·편의점·장작·정육점을 골라 독고 드라이브로 출발하면 순서대로 들러 가요.</p></div></div>
+    <div class="card feat"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><h3>예약 알림</h3><p>예약해 둔 캠핑장은 전날과 가는 날 아침에 알려 줘요. 예약 날짜는 휴대폰에만 저장해요.</p></div></div>
+    <div class="card feat"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M9 10h6"/></svg></div><div><h3>의견 보내기</h3><p>불편한 점은 폰을 흔들거나 설정 맨 위 '의견 보내기'로 알려 주세요. 받는 대로 고쳐서 새 버전을 올려요.</p></div></div>
+  </div>
+
+  <span class="kicker">SCREENS</span>
   <h2>화면 미리보기</h2>
   <div class="shots">
-    <img src="/assets/undertent-home.jpg" alt="텐트아래 홈 화면: 지역·날짜·필터로 캠핑장 찾기" loading="lazy">
-    <img src="/assets/undertent-results.jpg" alt="텐트아래 캠핑장 검색 결과 지도와 목록" loading="lazy">
-    <img src="/assets/undertent-detail.jpg" alt="텐트아래 캠핑장 상세 화면과 예약하기 버튼" loading="lazy">
+    <img src="/assets/undertent-home.jpg" alt="텐트아래 홈 화면: 지역·날짜·필터로 캠핑장 찾기" loading="lazy" width="723" height="1568">
+    <img src="/assets/undertent-results.jpg" alt="텐트아래 캠핑장 검색 결과 지도와 목록" loading="lazy" width="723" height="1568">
+    <img src="/assets/undertent-detail.jpg" alt="텐트아래 캠핑장 상세 화면과 예약하기 버튼" loading="lazy" width="723" height="1568">
   </div>
-  <img class="banner" style="max-width:540px;margin-top:20px" src="/assets/undertent-features.jpg" width="1080" height="1350" alt="텐트아래 캠핑 앱 기능 소개: 캠핑장·휴양림·백패킹 야영지 지도, 캠핑장 예약, 등유 최저가, 캠핑 장비 중고 장터" loading="lazy">
+
+  <div class="cta">
+    <h2>오늘 밤 텐트 칠 곳, 텐트아래에서</h2>
+    <p>아이폰에서 무료 베타로 먼저 써 보세요.</p>
+    <div class="btns"><a class="btn primary" href="https://testflight.apple.com/join/KkTCuxxK" target="_blank" rel="noopener">아이폰 무료 베타 참여하기</a></div>
+  </div>
+
+  <div class="partner-card">
+    <div><h3>캠핑장 사장님이세요?</h3><p>베타 기간 앱 노출 무료, 정식 출시 후 3개월 수수료 0%. 캠지기로 함께해 주세요.</p></div>
+    <a class="btn" href="/undertent/partner.html">캠지기 신청하기 →</a>
+  </div>
 
   <footer>
-    문의: <a href="mailto:taketime.jd@gmail.com">taketime.jd@gmail.com</a> · <a href="/undertent/terms.html">이용약관</a> · <a href="/undertent/privacy.html">개인정보처리방침</a><br>
+    문의: <a href="mailto:taketime.jd@gmail.com">taketime.jd@gmail.com</a> · <a href="/undertent/terms.html">장터 이용약관</a> · <a href="/undertent/privacy.html">개인정보처리방침</a><br>
     © 2026 JD
   </footer>
 </div>
+<script src="/assets/site-fx.js"></script>
 </body>
 </html>

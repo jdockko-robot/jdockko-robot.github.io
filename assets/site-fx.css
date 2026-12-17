@@ -1,0 +1,108 @@
+/* 앱 소개 페이지 공통 꾸밈 (텐트아래 소개, 독고 드라이브).
+   색은 페이지마다 :root 에서 --accent, --hero-*, --p1~--p6 를 정한다. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; line-height: 1.7; word-break: keep-all; }
+a { color: inherit; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.bleed { width: 100vw; margin-left: calc(50% - 50vw); }
+
+.c1 { --c: var(--p1); } .c2 { --c: var(--p2); } .c3 { --c: var(--p3); }
+.c4 { --c: var(--p4); } .c5 { --c: var(--p5); } .c6 { --c: var(--p6); }
+.ic { flex: none; width: 46px; height: 46px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: var(--c); background: color-mix(in srgb, var(--c) 15%, var(--card)); }
+.ic svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* 첫 화면 */
+.hero { position: relative; overflow: hidden; color: #f3f6f4; background: radial-gradient(120% 90% at 85% 110%, var(--hero-glow) 0%, transparent 55%), linear-gradient(180deg, var(--hero-a) 0%, var(--hero-b) 60%, var(--hero-c) 100%); }
+.hero-in { position: relative; z-index: 2; max-width: 960px; margin: 0 auto; padding: 44px 20px 120px; display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+@media (min-width: 780px) { .hero-in { grid-template-columns: 1.35fr 1fr; padding-bottom: 140px; } }
+.app-id { display: flex; align-items: center; gap: 12px; }
+.app-id img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.app-id b { font-size: 20px; letter-spacing: -0.01em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; color: var(--eyebrow-fg); background: var(--eyebrow-bg); padding: 4px 12px; border-radius: 999px; margin-top: 18px; }
+.hero h1 { font-size: clamp(30px, 7vw, 46px); line-height: 1.25; margin: 14px 0 12px; letter-spacing: -0.03em; }
+.hero h1 em { font-style: normal; color: var(--hl); }
+.hero .lead { color: rgba(235,242,238,.82); margin: 0; font-size: 17px; }
+.hero .note { color: rgba(220,230,225,.7); }
+.phone { display: none; justify-self: center; width: 236px; height: auto; border-radius: 34px; border: 7px solid #07120d; box-shadow: 0 30px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); transform: rotate(3deg); }
+@media (min-width: 780px) { .phone { display: block; } }
+.scene { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; width: 100%; height: 150px; display: block; }
+.stars { position: absolute; inset: 0 0 40% 0; z-index: 0; background-image: radial-gradient(1.5px 1.5px at 12% 22%, #fff8 50%, transparent 51%), radial-gradient(1px 1px at 28% 12%, #fff9 50%, transparent 51%), radial-gradient(1.5px 1.5px at 47% 30%, #fff6 50%, transparent 51%), radial-gradient(1px 1px at 63% 9%, #fffa 50%, transparent 51%), radial-gradient(1.5px 1.5px at 78% 26%, #fff7 50%, transparent 51%), radial-gradient(1px 1px at 91% 14%, #fff9 50%, transparent 51%), radial-gradient(1px 1px at 6% 48%, #fff5 50%, transparent 51%), radial-gradient(1px 1px at 55% 52%, #fff5 50%, transparent 51%); }
+
+.btns { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 8px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 24px; border-radius: 14px; text-decoration: none; font-weight: 800; font-size: 16px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+.btn.primary { background: linear-gradient(180deg, var(--accent), var(--accent-deep)); color: #fff; border-color: var(--accent-deep); box-shadow: 0 8px 20px var(--accent-shadow); }
+.btn.ghost { background: rgba(255,255,255,.08); color: #f3f6f4; border-color: rgba(255,255,255,.35); }
+@media (max-width: 480px) { .btns .btn { flex: 1 1 100%; } }
+.note { color: var(--sub); font-size: 14px; margin: 8px 0 0; }
+
+/* 숫자 띠 */
+.facts { position: relative; z-index: 3; margin-top: -56px; display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 14px 34px rgba(20,30,28,.12); overflow: hidden; }
+.fact { padding: 16px 10px; text-align: center; border-left: 1px solid var(--line); }
+.fact:first-child { border-left: 0; }
+.fact b { display: block; font-size: 24px; font-weight: 900; letter-spacing: -0.02em; color: var(--c); line-height: 1.3; }
+.fact > span { font-size: 13px; color: var(--sub); font-weight: 600; }
+@media (max-width: 600px) { .facts { grid-template-columns: repeat(2, 1fr); } .fact:nth-child(3) { border-left: 0; } .fact:nth-child(n+3) { border-top: 1px solid var(--line); } .facts.n3 .fact:nth-child(3) { grid-column: 1 / -1; } }
+
+.kicker { display: block; font-size: 13px; font-weight: 800; letter-spacing: .06em; color: var(--accent); margin: 60px 0 0; }
+h2 { font-size: clamp(22px, 5vw, 28px); margin: 60px 0 6px; letter-spacing: -0.02em; line-height: 1.35; }
+.kicker + h2 { margin-top: 2px; }
+.sec-lead { color: var(--sub); margin: 0 0 18px; font-size: 16px; }
+h2 + .grid, h2 + .card, h2 + .shots { margin-top: 18px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+.card h3 { margin: 0 0 4px; font-size: 17px; } .card p { margin: 0; color: var(--sub); font-size: 15px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.feat { display: flex; gap: 14px; align-items: flex-start; transition: transform .15s, box-shadow .15s; }
+.feat:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(20,30,28,.08); }
+
+/* 하나씩 집중해서 보는 칸 */
+.focus { margin-top: 22px; display: flex; flex-direction: column; gap: 18px; }
+.fi { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: center; padding: 24px 22px; border-radius: 26px; background: var(--card); border: 1px solid var(--line); }
+@media (min-width: 780px) { .fi { grid-template-columns: 1fr 1fr; padding: 34px 36px; gap: 36px; } .fi:nth-child(even) .fi-text { order: 2; } }
+.fi-no { display: inline-block; font-size: 14px; font-weight: 900; color: #fff; background: var(--c); padding: 2px 12px; border-radius: 999px; }
+.fi h3 { font-size: clamp(24px, 5.4vw, 32px); line-height: 1.3; letter-spacing: -0.025em; margin: 12px 0 10px; }
+.fi p { margin: 0; color: var(--sub); font-size: 16px; }
+.fi-vis { position: relative; border-radius: 20px; padding: 18px; min-height: 200px; background: color-mix(in srgb, var(--c) 10%, var(--bg)); border: 1px solid color-mix(in srgb, var(--c) 22%, var(--line)); overflow: hidden; }
+.vis-head { font-size: 13px; font-weight: 800; color: var(--sub); margin-bottom: 10px; display: flex; justify-content: space-between; gap: 8px; }
+.ex { font-weight: 700; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); }
+.tip { margin-top: 12px; font-size: 14px; font-weight: 800; color: var(--c); }
+.shot-in { display: block; width: 62%; max-width: 230px; margin: 0 auto -60px; border-radius: 26px 26px 0 0; border: 6px solid #07120d; border-bottom: 0; box-shadow: 0 16px 40px rgba(0,0,0,.2); }
+.fi-vis.has-shot { padding-bottom: 0; display: flex; align-items: flex-end; justify-content: center; min-height: 280px; }
+.vis-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-size: 15px; margin-bottom: 8px; }
+.vis-row > span { color: var(--sub); }
+.meter { height: 8px; border-radius: 99px; background: color-mix(in srgb, var(--c) 12%, var(--card)); overflow: hidden; margin-top: 6px; }
+.meter i { display: block; height: 100%; width: var(--w); border-radius: 99px; background: var(--c); }
+[data-count] { font-variant-numeric: tabular-nums; }
+
+/* 화면 미리보기 */
+.shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 12px; scroll-snap-type: x mandatory; }
+.shots img { height: 460px; width: auto; border-radius: 26px; border: 6px solid #07120d; scroll-snap-align: start; box-shadow: 0 14px 30px rgba(0,0,0,.14); }
+@media (max-width: 480px) { .shots img { height: 380px; } }
+@media (min-width: 780px) { .shots { justify-content: center; } }
+
+.steps3 { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.steps3 .card { position: relative; border-top: 4px solid var(--c); padding-top: 20px; }
+.steps3 .card::before { counter-increment: s; content: "0" counter(s); display: block; font-size: 28px; font-weight: 900; color: var(--c); line-height: 1; margin-bottom: 10px; }
+
+.cta { position: relative; overflow: hidden; margin-top: 60px; border-radius: 26px; padding: 36px 22px 38px; text-align: center; color: #f3f6f4; background: radial-gradient(70% 90% at 50% 120%, var(--hero-glow) 0%, transparent 70%), linear-gradient(180deg, var(--hero-a), var(--hero-c)); }
+.cta h2 { margin: 0 0 8px; color: #fff; }
+.cta p { margin: 0 0 20px; color: rgba(235,242,238,.82); font-size: 15px; }
+.cta .btns { justify-content: center; margin: 0; }
+.cta .btn { min-width: 240px; }
+@media (max-width: 480px) { .cta .btn { min-width: 0; width: 100%; } }
+footer { margin: 48px 0 32px; color: var(--sub); font-size: 14px; }
+
+/* 움직임: 스크립트가 켜졌을 때만 */
+@media (prefers-reduced-motion: no-preference) {
+  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--d, 0) * 90ms); }
+  .js .rv.in { opacity: 1; transform: none; }
+  .js .fi { opacity: .35; transform: scale(.97); transition: opacity .5s, transform .5s, box-shadow .5s, border-color .5s; }
+  .js .fi.on { opacity: 1; transform: none; box-shadow: 0 18px 44px rgba(20,30,28,.12); border-color: color-mix(in srgb, var(--c) 45%, var(--line)); }
+  .js .fi .pop { opacity: 0; transform: translateY(10px); transition: opacity .45s, transform .45s; transition-delay: calc(var(--i, 0) * 220ms + .35s); }
+  .js .fi.on .pop { opacity: 1; transform: none; }
+  .js .fi .meter i { width: 0; transition: width 1s cubic-bezier(.3,.7,.2,1); transition-delay: calc(var(--i, 0) * 150ms + .3s); }
+  .js .fi.on .meter i { width: var(--w); }
+  .js .fi .shot-in { transform: translateY(40px); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  .js .fi.on .shot-in { transform: none; }
+}
