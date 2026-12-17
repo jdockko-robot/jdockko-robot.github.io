@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>독고 드라이브 - 단속카메라·제한속도 안내, 한국 도로에 맞춘 내비게이션 앱</title>
+<meta name="description" content="독고 드라이브는 한국 도로에 맞춘 가벼운 내비게이션 앱이에요. 단속카메라와 제한속도 안내, 빠른 길·고속도로·무료 경로 비교, 과속방지턱·어린이보호구역 알림, 테슬라로 목적지 보내기, 주행기록과 운전점수까지. 아이폰 무료 베타 중이에요.">
+<meta name="keywords" content="독고 드라이브, 내비게이션 앱, 내비 앱, 단속카메라 알림, 과속카메라, 구간단속, 제한속도, 무료 경로, 통행료, 테슬라 목적지 보내기, 주행기록, 운전점수, 아이폰 내비">
+<link rel="canonical" href="https://jdockko-robot.github.io/krnavi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="독고 드라이브">
+<meta property="og:title" content="독고 드라이브 - 한국 도로에 맞춘 가벼운 내비게이션">
+<meta property="og:description" content="단속카메라·제한속도 안내, 경로 비교, 테슬라로 목적지 보내기. 아이폰 무료 베타 중이에요.">
+<meta property="og:url" content="https://jdockko-robot.github.io/krnavi/">
+<meta property="og:image" content="https://jdockko-robot.github.io/assets/krnavi-route.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/krnavi-icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "독고 드라이브",
+  "alternateName": ["KRNavi", "독고드라이브"],
+  "operatingSystem": "iOS",
+  "applicationCategory": "NavigationApplication",
+  "description": "단속카메라와 제한속도 안내, 경로 비교, 과속방지턱·어린이보호구역 알림, 테슬라로 목적지 보내기, 주행기록과 운전점수를 담은 한국 도로용 내비게이션 앱",
+  "image": "https://jdockko-robot.github.io/assets/krnavi-icon.png",
+  "url": "https://jdockko-robot.github.io/krnavi/",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "author": { "@type": "Person", "name": "JD", "url": "https://jdockko-robot.github.io/" }
+}
+</script>
+<style>
+  :root { --bg:#f6f8f7; --card:#fff; --text:#111816; --sub:#5b6763; --line:#e3e8e6; --mint:#12b59a; --mint-deep:#0b8f79; --mint-soft:#e3f6f2; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1715; --card:#18221f; --text:#eef3f1; --sub:#9aa8a3; --line:#26332f; --mint-soft:#16332d; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.7; word-break:keep-all; }
+  a { color:inherit; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  .hero { display:flex; gap:20px; align-items:center; padding:32px 0 8px; }
+  .hero img { width:96px; height:96px; border-radius:22px; box-shadow:0 2px 10px rgba(0,0,0,.12); flex:none; }
+  h1 { font-size:34px; line-height:1.25; margin:0 0 6px; letter-spacing:-0.02em; }
+  .lead { color:var(--sub); margin:0; font-size:17px; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; }
+  .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--mint-deep); background:var(--mint-soft); padding:2px 9px; border-radius:999px; }
+  @media (prefers-color-scheme: dark) { .badge { color:var(--mint); } }
+  .badge.muted { color:var(--sub); background:var(--card); border:1px solid var(--line); }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 8px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:0 20px; border-radius:14px; text-decoration:none; font-weight:700; border:1px solid var(--line); background:var(--card); }
+  .btn:hover { border-color:var(--mint); }
+  .btn.primary { background:var(--mint); color:#fff; border-color:var(--mint); }
+  .btn.primary:hover { background:var(--mint-deep); border-color:var(--mint-deep); }
+  @media (max-width:480px) { .btns .btn { flex:1 1 100%; } }
+  h2 { font-size:22px; margin:40px 0 12px; letter-spacing:-0.01em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; } .card p { margin:0; color:var(--sub); font-size:15px; }
+  .shots { display:flex; gap:12px; overflow-x:auto; padding-bottom:8px; }
+  .shots img { height:420px; width:auto; border-radius:22px; border:1px solid var(--line); }
+  @media (max-width:480px) { .shots img { height:360px; } }
+  ol.steps { margin:0; padding-left:22px; } ol.steps li { margin:6px 0; }
+  .note { color:var(--sub); font-size:14px; }
+  ul.plain { margin:0; padding-left:20px; color:var(--sub); } ul.plain li { margin:4px 0; }
+  footer { margin:48px 0 32px; color:var(--sub); font-size:14px; }
+  @media (max-width:420px) { .hero img { width:76px; height:76px; border-radius:18px; } h1 { font-size:30px; } }
+</style>
+<link rel="stylesheet" href="/assets/site-nav.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="site-nav-in">
+    <a class="site-nav-logo" href="/">JD<span>.</span></a>
+    <nav class="site-nav-links" aria-label="사이트 메뉴">
+      <a href="/">홈</a>
+      <a href="/krnavi/" aria-current="page">독고 드라이브</a>
+      <div class="sn-group">
+        <a href="/undertent/">텐트아래</a><button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-undertent" aria-label="텐트아래 하위 메뉴 열기"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="sn-sub" id="sn-undertent"><div class="sn-sub-in">
+          <a href="/undertent/">텐트아래 소개</a>
+          <a href="/undertent/partner.html">캠지기 신청하기</a>
+        </div></div>
+      </div>
+      <a href="/#support">후원</a>
+      <a href="/#contact">연락처</a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-nav.js" defer></script>
+<div class="wrap">
+
+  <div class="hero">
+    <img src="/assets/krnavi-icon.png" alt="독고 드라이브 앱 아이콘">
+    <div>
+      <h1>독고 드라이브</h1>
+      <p class="lead">한국 도로에 맞춘 가벼운 내비게이션이에요. 단속카메라와 제한속도, 빠른 길과 무료 길을 한눈에 보고 편하게 달려요.</p>
+    </div>
+  </div>
+  <div class="badges"><span class="badge">아이폰 · 무료 베타</span><span class="badge muted">안드로이드 · 테스트 중</span></div>
+
+  <div class="btns">
+    <a class="btn primary" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">아이폰 무료 베타 참여하기</a>
+    <a class="btn" href="/krnavi/privacy.html">개인정보처리방침</a>
+  </div>
+  <p class="note">아이폰에서 TestFlight 앱을 설치한 뒤 참여할 수 있어요. 구글 플레이 테스트가 열리면 여기에 참여 링크를 올릴게요.</p>
+
+  <h2>화면 미리보기</h2>
+  <div class="shots">
+    <img src="/assets/krnavi-route.jpg" width="540" height="1170" alt="독고 드라이브 경로 화면: 빠른 길·추천·고속도로·무료 경로 비교" loading="lazy">
+    <img src="/assets/krnavi-guidance.jpg" width="540" height="1170" alt="독고 드라이브 길안내 화면: 다음 회전과 남은 시간" loading="lazy">
+    <img src="/assets/krnavi-camera.jpg" width="540" height="1170" alt="독고 드라이브 단속카메라 안내 화면과 제한속도" loading="lazy">
+  </div>
+
+  <h2>독고 드라이브로 할 수 있는 것</h2>
+  <div class="grid">
+    <div class="card"><h3>단속카메라·제한속도</h3><p>경찰청 공공데이터의 고정식 과속·구간 단속 카메라를 폰에 담아 두고 시내 500m, 고속도로 1km 앞에서 알려 줘요. 제한속도를 넘으면 화면 가장자리가 빨갛게 깜박이고, 구간 단속에서는 평균 속도를 보여 줘요.</p></div>
+    <div class="card"><h3>경로 비교</h3><p>빠른 길, 추천, 고속도로, 무료 중에서 골라요. 다른 경로와 시간·통행료·카메라 수가 얼마나 다른지 한 줄로 보여 주고, 지금·30분 뒤·1시간 뒤 출발 시간도 비교해요.</p></div>
+    <div class="card"><h3>경유지와 가는 길에 찾기</h3><p>경유지를 5곳까지 넣고 끌어서 순서를 바꿔요. 경로 근처 주유소·충전소·휴게소를 찾고, 전기차는 충전소를 먼저 보여 줘요.</p></div>
+    <div class="card"><h3>보기 쉬운 길안내</h3><p>다음 회전과 그다음 회전을 크게 보여 주고, 나들목·갈림길·터널은 들어갈 차로를 칠한 그림으로 미리 알려 줘요. 남은 길의 막힘은 색 띠로 보여요.</p></div>
+    <div class="card"><h3>안전 주행 알림</h3><p>과속방지턱과 어린이보호구역을 미리 알려 주고, 서울 교차로에서는 앞 신호의 남은 시간을 보여 줘요. 목적지 없이 카메라와 과속만 알려 주는 안전 주행 모드도 있어요.</p></div>
+    <div class="card"><h3>목소리 안내</h3><p>1km, 300m, 직전에 회전을 말해 줘요. 자연스러운 구글 목소리를 고를 수 있고, 차 블루투스에 연결돼 있으면 차 스피커로 나와요. 음악은 말하는 동안만 소리를 줄여요.</p></div>
+    <div class="card"><h3>테슬라로 목적지 보내기</h3><p>테슬라 계정을 연결하면 안내를 시작할 때 차 화면 내비에도 같은 목적지가 떠요. 차가 깨어 있을 때만 배터리와 주행 가능 거리를 읽어 차를 깨우지 않아요.</p></div>
+    <div class="card"><h3>주행기록과 운전점수</h3><p>주행마다 거리·시간·속도, 지난 카메라, 통행료를 남기고 달린 길을 지도에 그려요. 과속·급가속·급제동으로 운전점수를 매기고, 차를 세운 곳도 기억해요.</p></div>
+    <div class="card"><h3>차에 타면 자동 시작</h3><p>켜 두면 앱을 열지 않아도 차가 달리기 시작할 때 안전 주행 모드가 켜져요. 내 차 블루투스를 등록하면 그 차에 탔을 때만 켜져요.</p></div>
+  </div>
+
+  <h2>베타 참여 방법</h2>
+  <div class="card">
+    <ol class="steps">
+      <li>아이폰에서 App Store의 <b>TestFlight</b> 앱을 설치해요.</li>
+      <li>위의 <b>아이폰 무료 베타 참여하기</b>를 눌러 초대를 받아요.</li>
+      <li>TestFlight에서 독고 드라이브를 설치하고, 위치 권한을 허용하면 바로 쓸 수 있어요.</li>
+    </ol>
+    <p class="note" style="margin:12px 0 0">불편한 점은 앱 설정의 '의견 보내기'로 알려 주세요. 받는 대로 고쳐서 새 버전을 올려요.</p>
+  </div>
+
+  <h2>개인정보</h2>
+  <div class="card">
+    <ul class="plain">
+      <li>회원가입이 없어요. 주행기록, 즐겨찾기, 주차 사진은 휴대폰 안에만 저장해요.</li>
+      <li>길을 찾을 때 출발지·목적지와 검색어만 지도·경로 회사(TMAP, 네이버 지도)로 보내요.</li>
+      <li>광고는 설정 화면에 배너 하나뿐이고, 주행·길안내 화면에는 광고가 없어요. 맞춤 광고와 추적은 쓰지 않아요.</li>
+    </ul>
+    <p style="margin:12px 0 0"><a href="/krnavi/privacy.html">개인정보처리방침 전체 보기</a></p>
+  </div>
+
+  <h2>앞으로 넣을 것</h2>
+  <p class="note" style="margin:0">이동식 단속카메라, 경로 전체의 제한속도, 카플레이, 현대·기아·제네시스 계정 연결을 준비하고 있어요.</p>
+
+  <footer>
+    문의: <a href="mailto:taketime.jd@gmail.com">taketime.jd@gmail.com</a> · <a href="/krnavi/privacy.html">개인정보처리방침</a><br>
+    © 2026 JD
+  </footer>
+</div>
+</body>
+</html>

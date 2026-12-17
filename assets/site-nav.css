@@ -1,7 +1,9 @@
-/* 모든 페이지 공통 상단 메뉴. 드롭다운 없이 바로 누르는 링크만 둔다(마우스·터치 모두 같게 동작). */
+/* 모든 페이지 공통 상단 메뉴.
+   텐트아래 하위 메뉴는 옆 ▾ 버튼을 누르면 열리고(마우스·터치 같음), 마우스가 있는 PC에서는 올려도 열린다.
+   하위 메뉴는 버튼 바로 아래에 틈 없이 붙어 있어서 마우스를 내리는 동안 닫히지 않는다. */
 html { overflow-x: clip; }
 .site-nav {
-  --sn-bg: #ffffff; --sn-text: #111816; --sn-sub: #5b6763; --sn-line: #e3e8e6; --sn-mint: #12b59a; --sn-on: #e3f6f2;
+  --sn-bg: #ffffff; --sn-text: #111816; --sn-sub: #5b6763; --sn-line: #e3e8e6; --sn-mint: #12b59a; --sn-on: #e3f6f2; --sn-card: #ffffff;
   position: sticky; top: 0; z-index: 50;
   /* 본문 폭이 좁은 페이지에서도 화면 끝까지 채운다 */
   width: 100vw; margin-left: calc(50% - 50vw);
@@ -12,20 +14,55 @@ html { overflow-x: clip; }
   line-height: 1.4; word-break: keep-all;
 }
 @media (prefers-color-scheme: dark) {
-  .site-nav { --sn-bg: #0f1715; --sn-text: #eef3f1; --sn-sub: #9aa8a3; --sn-line: #26332f; --sn-on: #16332d; }
+  .site-nav { --sn-bg: #0f1715; --sn-text: #eef3f1; --sn-sub: #9aa8a3; --sn-line: #26332f; --sn-on: #16332d; --sn-card: #18221f; }
 }
 .site-nav-in { max-width: 960px; margin: 0 auto; padding: 0 20px; height: 56px; display: flex; align-items: center; gap: 8px; }
 .site-nav-logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; color: var(--sn-text); margin-right: auto; flex: none; }
 .site-nav-logo span { color: var(--sn-mint); }
-.site-nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
-.site-nav-links::-webkit-scrollbar { display: none; }
-.site-nav-links a {
+.site-nav-links { display: flex; align-items: center; gap: 2px; }
+.site-nav-links a, .sn-toggle {
   flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 10px; border-radius: 10px;
   text-decoration: none; color: var(--sn-sub); font-size: 15px; font-weight: 600; white-space: nowrap;
 }
-.site-nav-links a:hover { color: var(--sn-text); background: var(--sn-on); }
+.site-nav-links a:hover, .sn-toggle:hover { color: var(--sn-text); background: var(--sn-on); }
 .site-nav-links a[aria-current="page"] { color: var(--sn-text); background: var(--sn-on); }
-@media (max-width: 400px) {
-  .site-nav-in { padding: 0 10px; gap: 4px; }
-  .site-nav-links a { padding: 0 8px; font-size: 14px; }
+
+/* 텐트아래 + ▾ 묶음 */
+.sn-group { position: relative; display: flex; align-items: center; }
+.sn-group > a { padding-right: 4px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.sn-toggle {
+  font: inherit; border: 0; background: transparent; cursor: pointer; justify-content: center;
+  padding: 0 8px 0 4px; min-width: 30px; border-top-left-radius: 0; border-bottom-left-radius: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.sn-toggle svg { width: 12px; height: 12px; transition: transform .15s; }
+.sn-group.is-open .sn-toggle { color: var(--sn-text); background: var(--sn-on); }
+.sn-group.is-open .sn-toggle svg { transform: rotate(180deg); }
+.sn-toggle:focus-visible, .site-nav-links a:focus-visible { outline: 2px solid var(--sn-mint); outline-offset: -2px; }
+
+/* top:100% 로 묶음에 딱 붙이고, 보이는 상자와의 간격은 안쪽 padding 으로 준다(마우스가 지나가는 길이 끊기지 않게). */
+.sn-sub { display: none; position: absolute; top: 100%; right: 0; padding-top: 8px; z-index: 60; }
+.sn-group.is-open .sn-sub { display: block; }
+@media (hover: hover) and (pointer: fine) {
+  .sn-group:hover:not(.is-shut) .sn-sub { display: block; }
+}
+.sn-sub-in {
+  min-width: 176px; padding: 6px; border-radius: 14px; background: var(--sn-card);
+  border: 1px solid var(--sn-line); box-shadow: 0 10px 30px rgba(0,0,0,.14);
+  display: flex; flex-direction: column; gap: 2px;
+}
+.sn-sub-in a { display: flex; min-height: 44px; padding: 0 12px; color: var(--sn-text); }
+.sn-sub-in a small { display: block; }
+
+@media (max-width: 420px) {
+  .site-nav-in { padding: 0 8px 0 12px; gap: 2px; }
+  .site-nav-logo { font-size: 18px; }
+  .site-nav-links { gap: 0; }
+  .site-nav-links a { padding: 0 7px; font-size: 14px; }
+  .sn-group > a { padding-right: 2px; }
+  .sn-toggle { padding: 0 6px 0 2px; min-width: 26px; }
+}
+@media (max-width: 350px) {
+  .site-nav-logo { display: none; }
+  .site-nav-links { margin: 0 auto; }
 }
