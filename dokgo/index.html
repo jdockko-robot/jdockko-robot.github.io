@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>독고 드라이브 아이폰 베타 설치</title>
+<!-- 짧은 주소: https://jdockko-robot.github.io/dokgo  →  독고 드라이브 TestFlight 공개 링크로 바로 넘긴다(초대 코드 필요 없음).
+     링크가 바뀌면 아래 meta refresh 와 링크(TARGET) 두 곳만 고친다. 자바스크립트는 meta refresh 에서 주소를 읽는다. -->
+<meta http-equiv="refresh" content="0; url=https://testflight.apple.com/join/8meCASGn">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="독고 드라이브 아이폰 베타 설치">
+<meta property="og:description" content="초대 코드는 필요 없어요. TestFlight 앱을 받고, 이 링크를 눌러 ‘테스트 수락’ → ‘설치’.">
+<meta property="og:image" content="https://jdockko-robot.github.io/assets/krnavi-icon.png">
+<link rel="icon" href="/assets/krnavi-icon.png">
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:#f6f8f7;
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color:#111816; word-break:keep-all; }
+  main { text-align:center; padding:24px; max-width:420px; }
+  a { display:inline-block; margin-top:12px; padding:14px 22px; border-radius:14px; background:#0b8f79; color:#fff; font-weight:800; text-decoration:none; }
+  small { display:block; margin-top:18px; color:#5b6763; }
+  small a { display:inline; padding:0; margin:0; background:none; color:inherit; font-weight:700; text-decoration:underline; }
+</style>
+</head>
+<body>
+<main>
+  <p>독고 드라이브 설치 화면(TestFlight)으로 넘어가고 있어요.<br><b>초대 코드는 필요 없어요.</b></p>
+  <!-- TARGET -->
+  <a id="go" href="https://testflight.apple.com/join/8meCASGn">바로 가기</a>
+  <small>TestFlight 앱이 없으면 <a href="https://apps.apple.com/app/testflight/id899247664">App Store에서 먼저 받아</a> 주세요.<br>안드로이드는 준비 중이에요.</small>
+</main>
+<script>
+  (function () {
+    var m = document.querySelector('meta[http-equiv="refresh"]');
+    var to = ((m && m.getAttribute("content")) || "").replace(/^[^=]*url=/i, "") || document.getElementById("go").href;
+    document.getElementById("go").href = to;
+    location.replace(to);
+  })();
+</script>
+</body>
+</html>

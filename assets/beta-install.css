@@ -1,0 +1,56 @@
+/* 아이폰 베타 설치 묶음 (홈, 독고 드라이브, 텐트아래 소개에서 같이 쓴다).
+   색은 페이지의 --card, --line, --text, --sub 를 따르고, 앱 버튼 색은 .bi-app 의 --bk, --bk-deep 으로 정한다.
+   어느 기기인지는 beta-install.js 가 <html> 에 bi-dev-ios / bi-dev-android / bi-dev-desktop 을 붙여 정한다.
+   스크립트가 없으면 마우스 쓰는 화면(컴퓨터)에서만 QR 을 보여 준다. */
+.bi { margin: 28px 0 0; padding: 26px 22px; border-radius: 26px; background: var(--card); border: 2px solid var(--line); box-shadow: 0 14px 34px rgba(20,30,28,.08); scroll-margin-top: 72px; }
+.bi-eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; color: #fff; background: #111816; padding: 4px 12px; border-radius: 999px; }
+.bi-eyebrow svg { width: 14px; height: 14px; fill: currentColor; }
+.bi .bi-title { font-size: clamp(26px, 6.4vw, 36px); line-height: 1.25; letter-spacing: -0.03em; margin: 12px 0 6px; }
+.bi .bi-title mark { background: linear-gradient(transparent 58%, #ffe066 58%); color: inherit; padding: 0 2px; }
+.bi-lead { margin: 0 0 18px; color: var(--sub); font-size: 16px; }
+.bi-apps { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .bi-apps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.bi-app { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 20px; background: color-mix(in srgb, var(--bk) 9%, var(--card)); border: 1px solid color-mix(in srgb, var(--bk) 30%, var(--line)); }
+.bi-app-id { display: flex; align-items: center; gap: 12px; }
+.bi-app-id img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.15); flex: none; }
+.bi-app-id b { display: block; font-size: 19px; letter-spacing: -0.02em; line-height: 1.3; }
+.bi-app-id small { display: block; font-size: 13px; color: var(--sub); }
+.bi-go { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 18px; border-radius: 16px; text-decoration: none; font-weight: 900; font-size: 18px; letter-spacing: -0.01em; color: #fff !important; background: linear-gradient(180deg, var(--bk), var(--bk-deep)); box-shadow: 0 8px 20px color-mix(in srgb, var(--bk-deep) 40%, transparent); text-align: center; line-height: 1.3; }
+.bi-go:hover { filter: brightness(1.05); }
+.bi-go:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.bi-go svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.bi-go-note { margin: -4px 0 0; font-size: 13px; color: var(--sub); text-align: center; }
+.bi-qr { display: none; align-items: center; gap: 16px; padding: 14px; border-radius: 16px; background: #fff; border: 1px solid #e3e8e6; color: #111816; }
+.bi-qr img { flex: none; width: 132px; height: 132px; display: block; }
+.bi-qr b { display: block; font-size: 17px; line-height: 1.35; margin-bottom: 4px; }
+.bi-qr p { margin: 0; font-size: 14px; color: #4b5653; }
+.bi-short { margin: 0; font-size: 13px; color: var(--sub); text-align: center; }
+.bi-short code { font-family: inherit; font-weight: 800; color: var(--text); }
+@media (hover: hover) and (pointer: fine) { .bi-qr { display: flex; } }
+html.bi-dev-ios .bi-qr, html.bi-dev-android .bi-qr { display: none; }
+html.bi-dev-desktop .bi-qr { display: flex; }
+html.bi-dev-desktop .bi-go-note::before { content: "컴퓨터에서는 설치가 안 돼요. "; font-weight: 800; color: var(--text); }
+
+.bi-android { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--sub) 9%, var(--card)); border: 1px dashed var(--line); font-size: 15px; color: var(--sub); }
+.bi-android svg { width: 22px; height: 22px; flex: none; fill: currentColor; }
+.bi-android b { color: var(--text); }
+html.bi-dev-android .bi-android { border: 2px solid #e39a12; background: color-mix(in srgb, #e39a12 12%, var(--card)); font-size: 16px; }
+
+.bi-steps { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .bi-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.bi-steps li { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 18px; background: var(--bg); border: 1px solid var(--line); }
+.bi-pic { flex: none; width: 64px; height: 64px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+.bi-pic svg { width: 48px; height: 48px; }
+.bi-steps b { display: block; font-size: 17px; line-height: 1.35; margin-bottom: 2px; }
+.bi-steps p { margin: 0; font-size: 15px; color: var(--sub); line-height: 1.55; }
+.bi-steps .say { font-weight: 800; color: var(--text); white-space: nowrap; }
+.bi-store { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 8px 14px; border-radius: 12px; background: #111816; color: #fff !important; text-decoration: none; font-weight: 800; font-size: 14px; }
+.bi-store svg { width: 16px; height: 16px; fill: currentColor; }
+@media (prefers-color-scheme: dark) { .bi-eyebrow, .bi-store { background: #eef3f1; color: #111816 !important; } .bi .bi-title mark { background: linear-gradient(transparent 62%, rgba(255,214,64,.42) 62%); } }
+
+.bi-faq { margin: 16px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--sub); }
+.bi-faq li { position: relative; padding-left: 18px; margin: 4px 0; }
+.bi-faq li::before { content: "✓"; position: absolute; left: 0; font-weight: 900; color: var(--text); }
+.bi-faq .kakao { display: none; }
+html.bi-dev-inapp .bi-faq .kakao { display: list-item; color: var(--text); font-weight: 700; }
+@media (max-width: 420px) { .bi { padding: 20px 16px; border-radius: 22px; } .bi-app { padding: 14px; } .bi-go { font-size: 17px; } .bi-steps li { padding: 14px; gap: 12px; } .bi-pic { width: 54px; height: 54px; } .bi-pic svg { width: 40px; height: 40px; } }
