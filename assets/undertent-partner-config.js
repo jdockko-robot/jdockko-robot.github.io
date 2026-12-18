@@ -4,5 +4,5 @@
 window.UT_PARTNER_CONFIG = {
   KAKAO_CHANNEL_URL: "https://pf.kakao.com/_TqKDX/chat",
   CONTACT_EMAIL: "taketime.jd@gmail.com",
-  APPLY_URL: "https://161-33-179-128.sslip.io/tent/partner/apply",
+  APPLY_URL: "https://jdockko-robot.github.io/partner/",   // 사장님 페이지 쉬운 주소 (/partner/ 가 서버 신청·관리 화면으로 넘긴다)
 };

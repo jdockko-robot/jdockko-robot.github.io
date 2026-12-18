@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>텐트아래 사장님 페이지</title>
+<!-- 텐트아래 사장님 페이지(입점 신청·로그인·관리)로 바로 넘긴다. 쉬운 주소: https://jdockko-robot.github.io/partner
+     서버 주소가 바뀌면 아래 TARGET 두 줄(meta refresh 와 링크)만 고친다. 자바스크립트는 meta refresh 에서 주소를 읽는다. -->
+<meta http-equiv="refresh" content="0; url=https://161-33-179-128.sslip.io/tent/partner/apply/">
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:#f4f6f3;
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color:#1d2420; }
+  main { text-align:center; padding:24px; }
+  a { display:inline-block; margin-top:12px; padding:12px 20px; border-radius:12px; background:#2f6b45; color:#fff; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <p>텐트아래 사장님 페이지로 이동하고 있어요.</p>
+  <!-- TARGET -->
+  <a id="go" href="https://161-33-179-128.sslip.io/tent/partner/apply/">바로 가기</a>
+</main>
+<script>
+  (function () {
+    var m = document.querySelector('meta[http-equiv="refresh"]');
+    var base = ((m && m.getAttribute("content")) || "").replace(/^[^=]*url=/i, "") || document.getElementById("go").href;
+    var to = base + location.search + location.hash;   // 쿼리·해시는 그대로 넘긴다
+    document.getElementById("go").href = to;
+    location.replace(to);
+  })();
+</script>
+</body>
+</html>
