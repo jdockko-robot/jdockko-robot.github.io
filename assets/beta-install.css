@@ -1,4 +1,4 @@
-/* 아이폰 베타 설치 묶음 (홈, 독고 드라이브, 텐트아래 소개에서 같이 쓴다).
+/* 아이폰·갤럭시 베타 설치 묶음 (홈, 앱 소개, 짧은 주소 /dokgo /tent 에서 같이 쓴다).
    색은 페이지의 --card, --line, --text, --sub 를 따르고, 앱 버튼 색은 .bi-app 의 --bk, --bk-deep 으로 정한다.
    어느 기기인지는 beta-install.js 가 <html> 에 bi-dev-ios / bi-dev-android / bi-dev-desktop 을 붙여 정한다.
    스크립트가 없으면 마우스 쓰는 화면(컴퓨터)에서만 QR 을 보여 준다. */
@@ -29,12 +29,10 @@
 @media (hover: hover) and (pointer: fine) { .bi-qr { display: flex; } }
 html.bi-dev-ios .bi-qr, html.bi-dev-android .bi-qr { display: none; }
 html.bi-dev-desktop .bi-qr { display: flex; }
-html.bi-dev-desktop .bi-go-note::before { content: "컴퓨터에서는 설치가 안 돼요. "; font-weight: 800; color: var(--text); }
 
 .bi-android { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--sub) 9%, var(--card)); border: 1px dashed var(--line); font-size: 15px; color: var(--sub); }
 .bi-android svg { width: 22px; height: 22px; flex: none; fill: currentColor; }
 .bi-android b { color: var(--text); }
-html.bi-dev-android .bi-android { border: 2px solid #e39a12; background: color-mix(in srgb, #e39a12 12%, var(--card)); font-size: 16px; }
 
 .bi-steps { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 760px) { .bi-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -54,3 +52,21 @@ html.bi-dev-android .bi-android { border: 2px solid #e39a12; background: color-m
 .bi-faq .kakao { display: none; }
 html.bi-dev-inapp .bi-faq .kakao { display: list-item; color: var(--text); font-weight: 700; }
 @media (max-width: 420px) { .bi { padding: 20px 16px; border-radius: 22px; } .bi-app { padding: 14px; } .bi-go { font-size: 17px; } .bi-steps li { padding: 14px; gap: 12px; } .bi-pic { width: 54px; height: 54px; } .bi-pic svg { width: 40px; height: 40px; } }
+
+/* 기기별로 보이는 것: .bi-i 아이폰용, .bi-a 갤럭시용. 컴퓨터와 스크립트 없는 화면은 둘 다 보인다. */
+.bi-app > .bi-i, .bi-app > .bi-a { display: flex; flex-direction: column; gap: 12px; }
+.bi-app > .bi-a { padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--bk) 30%, var(--line)); }
+html.bi-dev-android .bi-app > .bi-a { padding-top: 0; border-top: 0; }
+html.bi-dev-ios .bi-a, html.bi-dev-android .bi-i { display: none !important; }
+.bi-only-ios, .bi-only-android { display: none; }
+html.bi-dev-ios .bi-only-ios, html.bi-dev-android .bi-only-android { display: flex; }
+html.bi-dev-ios .bi-lead.bi-only-ios { display: block; }
+.bi-sub { margin: 24px 0 0; font-size: 19px; letter-spacing: -0.02em; }
+.bi-sub + .bi-steps { margin-top: 12px; }
+.bi-fine { margin: 12px 0 0; font-size: 13px; color: var(--sub); }
+
+/* 카톡 같은 앱 안 브라우저(안드로이드): 받기 대신 밖에서 열기 */
+.bi-go-out, .bi-out-note { display: none; }
+html.bi-dev-android.bi-dev-inapp .bi-go-apk { display: none; }
+html.bi-dev-android.bi-dev-inapp .bi-go-out { display: flex; }
+html.bi-dev-android.bi-dev-inapp .bi-out-note { display: block; margin: 0; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, #e39a12 14%, var(--card)); border: 1px solid #e39a12; font-size: 14px; }
