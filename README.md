@@ -9,19 +9,20 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 | 한쪽에만 보낼 때 | 독고 드라이브 | 텐트아래 |
 |---|---|---|
 | 안드로이드용 (받기 + 설치 3단계, TestFlight 로 안 넘어감) | https://jdockko-robot.github.io/dockko/android | https://jdockko-robot.github.io/tent/android |
-| 아이폰용 (바로 TestFlight) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
+| 아이폰용 (버튼 두 개: ① TestFlight 설치 ② 앱 설치) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
 
 `/dockko/galaxy`, `/tent/galaxy` 는 android 주소로 넘기는 다른 이름이다. 홈(`/`)과 소개 페이지도 두 버튼을 늘 나란히 보여 준다.
 
-| 앱 | 짧은 주소 | 아이폰용 받기가 여는 곳 |
+아이폰용 받기 버튼과 QR 은 모두 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
+
+| 앱 | 짧은 주소 | 아이폰 화면의 ②가 여는 곳 |
 |---|---|---|
 | 독고 드라이브 | https://jdockko-robot.github.io/dockko | https://testflight.apple.com/join/8meCASGn |
 | 텐트아래 | https://jdockko-robot.github.io/tent | https://testflight.apple.com/join/KkTCuxxK |
 
 옛 주소 `/dokgo` 는 이미 보낸 링크가 있어 `/dockko` 로 넘기기만 한다(`dokgo/index.html`, 지우지 않는다).
 
-TestFlight 링크가 바뀌면 `dockko/index.html`, `tent/index.html` 의 버튼, `dockko/iphone/index.html`, `tent/iphone/index.html` 의 주소 세 곳씩, 그리고
-`assets/qr-testflight-*.svg`(QR 다시 만들기), 홈·소개 페이지의 설치 버튼(`#install` 묶음)을 같이 고친다.
+TestFlight 링크가 바뀌면 `dockko/iphone/index.html`, `tent/iphone/index.html` 의 ② 버튼만 고친다.
 
 설치 묶음 꾸밈은 `assets/beta-install.css`, 기기 구분(아이폰/안드로이드/컴퓨터/카톡 안 브라우저)은 `assets/beta-install.js`.
 
@@ -51,11 +52,11 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
 🚗 독고 드라이브 베타 (초대 코드 필요 없어요)
 
 [아이폰]
-① App Store에서 'TestFlight' 앱 받기
-② 아이폰에서 아래 링크 누르기 → '테스트 수락'
+아래 링크를 열고 버튼 두 개를 차례로 누르기 (카톡이면 오른쪽 아래 메뉴 → 'Safari로 열기' 먼저)
    https://jdockko-robot.github.io/dockko/iphone
-③ '설치' 누르면 끝!
-※ 카톡에서 안 넘어가면 오른쪽 아래 메뉴 → 'Safari로 열기'
+① 'TestFlight 설치하기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
+② '독고 드라이브 설치하기' → '수락', '설치'
+※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
 ① 아래 링크 열기 → '안드로이드용 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
@@ -70,11 +71,11 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
 ⛺ 텐트아래 베타 (초대 코드 필요 없어요)
 
 [아이폰]
-① App Store에서 'TestFlight' 앱 받기
-② 아이폰에서 아래 링크 누르기 → '테스트 수락'
+아래 링크를 열고 버튼 두 개를 차례로 누르기 (카톡이면 오른쪽 아래 메뉴 → 'Safari로 열기' 먼저)
    https://jdockko-robot.github.io/tent/iphone
-③ '설치' 누르면 끝!
-※ 카톡에서 안 넘어가면 오른쪽 아래 메뉴 → 'Safari로 열기'
+① 'TestFlight 설치하기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
+② '텐트아래 설치하기' → '수락', '설치'
+※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
 ① 아래 링크 열기 → '안드로이드용 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
