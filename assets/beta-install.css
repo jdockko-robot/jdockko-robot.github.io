@@ -1,4 +1,4 @@
-/* 아이폰·갤럭시 베타 설치 묶음 (홈, 앱 소개, 짧은 주소 /dokgo /tent 에서 같이 쓴다).
+/* 아이폰·갤럭시 베타 설치 묶음 (홈, 앱 소개, 짧은 주소 /dockko /tent 에서 같이 쓴다).
    색은 페이지의 --card, --line, --text, --sub 를 따르고, 앱 버튼 색은 .bi-app 의 --bk, --bk-deep 으로 정한다.
    어느 기기인지는 beta-install.js 가 <html> 에 bi-dev-ios / bi-dev-android / bi-dev-desktop 을 붙여 정한다.
    스크립트가 없으면 마우스 쓰는 화면(컴퓨터)에서만 QR 을 보여 준다. */

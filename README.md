@@ -8,10 +8,12 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 | 앱 | 짧은 주소 | 아이폰이 넘어가는 곳 |
 |---|---|---|
-| 독고 드라이브 | https://jdockko-robot.github.io/dokgo | https://testflight.apple.com/join/8meCASGn |
+| 독고 드라이브 | https://jdockko-robot.github.io/dockko | https://testflight.apple.com/join/8meCASGn |
 | 텐트아래 | https://jdockko-robot.github.io/tent | https://testflight.apple.com/join/KkTCuxxK |
 
-TestFlight 링크가 바뀌면 `dokgo/index.html`, `tent/index.html` 의 `location.replace` 와 버튼 두 곳, 그리고
+옛 주소 `/dokgo` 는 이미 보낸 링크가 있어 `/dockko` 로 넘기기만 한다(`dokgo/index.html`, 지우지 않는다).
+
+TestFlight 링크가 바뀌면 `dockko/index.html`, `tent/index.html` 의 `location.replace` 와 버튼 두 곳, 그리고
 `assets/qr-testflight-*.svg`(QR 다시 만들기), 홈·소개 페이지의 설치 버튼(`#install` 묶음)을 같이 고친다.
 
 설치 묶음 꾸밈은 `assets/beta-install.css`, 기기 구분(아이폰/안드로이드/컴퓨터/카톡 안 브라우저)은 `assets/beta-install.js`.
@@ -44,7 +46,7 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
 [아이폰]
 ① App Store에서 'TestFlight' 앱 받기
 ② 아이폰에서 아래 링크 누르기 → '테스트 수락'
-   https://jdockko-robot.github.io/dokgo
+   https://jdockko-robot.github.io/dockko
 ③ '설치' 누르면 끝!
 ※ 카톡에서 안 넘어가면 오른쪽 아래 메뉴 → 'Safari로 열기'
 
