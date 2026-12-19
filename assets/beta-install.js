@@ -1,4 +1,4 @@
-// 베타 설치 묶음: 어느 기기에서 열었는지 <html> 에 표시하고, 갤럭시용 받기 버튼을 채운다.
+// 베타 설치 묶음: 어느 기기에서 열었는지 <html> 에 표시하고, 안드로이드용 받기 버튼을 채운다.
 // bi-dev-ios: 아이폰·아이패드, bi-dev-android: 안드로이드, bi-dev-desktop: 컴퓨터(둘 다 + QR),
 // bi-dev-inapp: 카카오톡·인스타그램 같은 앱 안 브라우저(밖에서 열기 안내).
 (function () {
@@ -15,6 +15,26 @@
     document.querySelectorAll("[data-apk-info]").forEach(function (el) {
       var a = apps[el.getAttribute("data-apk-info")];
       if (a) el.textContent = "버전 " + a.version + " · " + a.size;
+    });
+    // 아이폰에서는 설치 파일을 받아도 못 쓰니 안드로이드용 주소·QR 페이지로 보낸다.
+    if (ios) document.querySelectorAll("a[data-ios-href]").forEach(function (el) { el.href = el.getAttribute("data-ios-href"); });
+    document.querySelectorAll("button[data-copy]").forEach(function (el) {
+      var label = el.textContent, url = el.getAttribute("data-copy");
+      function show(ok) {
+        el.textContent = ok ? "복사했어요" : "위 주소를 길게 눌러 복사해 주세요";
+        setTimeout(function () { el.textContent = label; }, 2500);
+      }
+      function old() {
+        var t = document.createElement("textarea"), ok = false;
+        t.value = url; t.readOnly = true; t.style.cssText = "position:fixed;opacity:0;font-size:16px";
+        document.body.appendChild(t); t.select(); t.setSelectionRange(0, url.length);
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        t.remove(); show(ok);
+      }
+      el.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { show(true); }, old);
+        else old();
+      });
     });
     // 앱 안 브라우저는 파일 받기를 막을 수 있어서, 휴대폰의 기본 브라우저로 짧은 주소를 연다.
     if (android && inapp) document.querySelectorAll("a[data-open-out]").forEach(function (el) {
