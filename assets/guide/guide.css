@@ -1,0 +1,44 @@
+/* 그림 설치 안내(/iphone /android /dockko/iphone /dockko/android /tent/iphone /tent/android).
+   기기 구분 클래스(bi-dev-*)는 beta-install.js 가 붙인다. 아이폰의 '글자 크기' 설정을 따르도록 크기는 rem 으로 쓴다. */
+:root { --bg:#f3f6f5; --card:#fff; --text:#111816; --sub:#46514d; --line:#d7dfdc; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1715; --card:#18221f; --text:#eef3f1; --sub:#b7c3be; --line:#32413c; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+@supports (font: -apple-system-body) { @media (pointer: coarse) { html { font:-apple-system-body; } } }
+body { margin:0; background:var(--bg); color:var(--text); word-break:keep-all; overflow-wrap:anywhere; line-height:1.5; font-size:1.125rem;
+  font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width:480px; margin:0 auto; padding:20px 14px 40px; }
+h1 { margin:0 4px 4px; font-size:min(1.75rem, 11vw); line-height:1.25; letter-spacing:-.03em; }
+.g-lead { margin:0 4px 16px; font-size:1.125rem; font-weight:700; color:var(--sub); }
+.g-card { margin:0 0 14px; padding:16px; border-radius:22px; background:var(--card); border:2px solid var(--line); }
+.g-card h2 { margin:0 0 10px; font-size:min(1.375rem, 10vw); line-height:1.3; letter-spacing:-.02em; }
+.g-card p { margin:12px 2px 0; }
+.g-card b { font-weight:800; }
+.g-card img.g-pic { display:block; width:100%; height:auto; margin:12px 0 0; border-radius:14px; }
+.g-card h3 { margin:18px 2px 0; font-size:1.125rem; line-height:1.35; }
+.g-num { display:inline-block; padding:2px 14px; border-radius:999px; background:var(--text); color:var(--bg); }
+.g-btn { display:flex; align-items:center; justify-content:center; gap:12px; width:100%; min-height:72px; padding:12px 14px; border:0; border-radius:18px; background:var(--b,#26332f); color:#fff;
+  font:inherit; font-size:min(1.4rem, 10vw); font-weight:900; line-height:1.25; letter-spacing:-.02em; text-align:center; text-decoration:none; cursor:pointer; box-shadow:0 4px 0 rgba(0,0,0,.25); }
+.g-btn img { flex:none; width:44px; height:44px; border-radius:11px; }
+.g-btn:focus-visible, a:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
+.g-btn.small { min-height:56px; font-size:1.125rem; margin-top:12px; }
+.g-tf { --b:#0a66d0; } .g-dockko { --b:#08705f; } .g-tent { --b:#b8470f; }
+.g-warn { border-color:#e39a12; background:color-mix(in srgb, #e39a12 13%, var(--card)); }
+.g-no { border-color:#e5271c; }
+.g-note { font-size:1rem; color:var(--sub); }
+.g-addr { font-weight:800; user-select:all; -webkit-user-select:all; }
+.g-qr { display:block; width:170px; height:170px; margin:14px auto 0; border-radius:12px; background:#fff; }
+.g-more { margin:20px 4px 0; text-align:center; font-size:1rem; }
+.g-more a, .g-card p a { color:inherit; font-weight:800; }
+ul.g-faq { margin:10px 0 0; padding-left:1.2em; font-size:1rem; color:var(--sub); }
+.g-faq li { margin:6px 0; }
+
+/* 카톡 같은 앱 안에서 열었을 때만: 밖에서 열기가 첫 단계 */
+.g-inapp, .g-out { display:none; }
+html.bi-dev-inapp .g-inapp { display:block; }
+html.bi-dev-android.bi-dev-inapp .g-apk { display:none; }
+html.bi-dev-android.bi-dev-inapp .g-out { display:flex; }
+/* 다른 기기에서 열었을 때만 */
+html.g-for-ios.bi-dev-ios .g-wrong, html.g-for-android.bi-dev-android .g-wrong { display:none; }
+html.g-for-ios:not(.bi-dev-ios) .g-inapp, html.g-for-android:not(.bi-dev-android) .g-inapp { display:none; }
+html.bi-dev-ios .g-qr, html.bi-dev-android .g-qr { display:none; }

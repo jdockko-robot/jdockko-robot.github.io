@@ -2,6 +2,16 @@
 
 JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된다.
 
+## 그림 설치 안내 (지인·가족에게 보내는 주소)
+
+| 받는 사람 | 주소 | 카톡용 안내 그림 |
+|---|---|---|
+| 아이폰 | https://jdockko-robot.github.io/iphone | `assets/guide/kakao-iphone.png` |
+| 안드로이드(갤럭시 등) | https://jdockko-robot.github.io/android | `assets/guide/kakao-android.png` |
+
+앱 2개를 한 화면에서 차례로 깐다. 앱 하나만 보낼 때는 아래 짧은 주소를 쓴다. 꾸밈과 그림은 `assets/guide/`.
+버튼은 색이나 위치로 부르지 않고 화면에 실제로 나오는 이름을 그대로 쓴다(아이폰 ‘수락’ → ‘설치’, 갤럭시 ‘열기’ → ‘설정’ → ‘이 출처 허용’ → ‘설치’). 초대 코드는 쓰지 않는다.
+
 ## 베타 설치 짧은 주소
 
 어느 기기에서 열든 '아이폰용 받기'와 '안드로이드용 받기'를 함께 보여 준다(지금 기기 것이 위). 자동으로 넘기지 않는다.
@@ -22,7 +32,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 옛 주소 `/dokgo` 는 이미 보낸 링크가 있어 `/dockko` 로 넘기기만 한다(`dokgo/index.html`, 지우지 않는다).
 
-TestFlight 링크가 바뀌면 `dockko/iphone/index.html`, `tent/iphone/index.html` 의 ② 버튼만 고친다.
+TestFlight 링크가 바뀌면 `iphone/index.html`, `dockko/iphone/index.html`, `tent/iphone/index.html` 의 앱 깔기 버튼을 같이 고친다.
 
 설치 묶음 꾸밈은 `assets/beta-install.css`, 기기 구분(아이폰/안드로이드/컴퓨터/카톡 안 브라우저)은 `assets/beta-install.js`.
 
@@ -54,14 +64,14 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
 [아이폰]
 아래 링크를 열고 버튼 두 개를 차례로 누르기 (카톡이면 오른쪽 아래 메뉴 → 'Safari로 열기' 먼저)
    https://jdockko-robot.github.io/dockko/iphone
-① 'TestFlight 설치하기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
-② '독고 드라이브 설치하기' → '수락', '설치'
+① 'TestFlight 깔기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
+② '독고 드라이브 깔기' → '수락', '설치'
 ※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
-① 아래 링크 열기 → '안드로이드용 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
+① 아래 링크 열기 → '독고 드라이브 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
    https://jdockko-robot.github.io/dockko/android
-② 경고가 뜨면 '이 출처 허용' 켜기
+② 받은 파일 '열기' → '설정' → '이 출처 허용' 켜기
 ③ '설치' 누르면 끝!
 ```
 
@@ -73,14 +83,14 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
 [아이폰]
 아래 링크를 열고 버튼 두 개를 차례로 누르기 (카톡이면 오른쪽 아래 메뉴 → 'Safari로 열기' 먼저)
    https://jdockko-robot.github.io/tent/iphone
-① 'TestFlight 설치하기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
-② '텐트아래 설치하기' → '수락', '설치'
+① 'TestFlight 깔기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
+② '텐트아래 깔기' → '수락', '설치'
 ※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
-① 아래 링크 열기 → '안드로이드용 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
+① 아래 링크 열기 → '텐트아래 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
    https://jdockko-robot.github.io/tent/android
-② 경고가 뜨면 '이 출처 허용' 켜기
+② 받은 파일 '열기' → '설정' → '이 출처 허용' 켜기
 ③ '설치' 누르면 끝!
 ```
 
