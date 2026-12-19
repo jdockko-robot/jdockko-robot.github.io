@@ -21,9 +21,12 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 | 안드로이드용 (받기 + 설치 3단계, TestFlight 로 안 넘어감) | https://jdockko-robot.github.io/dockko/android | https://jdockko-robot.github.io/tent/android |
 | 아이폰용 (버튼 두 개: ① TestFlight 설치 ② 앱 설치) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
 
-`/dockko/galaxy`, `/tent/galaxy` 는 android 주소로 넘기는 다른 이름이다. 홈(`/`)과 소개 페이지도 두 버튼을 늘 나란히 보여 준다.
+`/dockko/galaxy`, `/tent/galaxy` 는 android 주소로 넘기는 다른 이름이다.
+홈(`/`) 순서: 앱 소개(`#apps`) → 앱 하나씩 받기(`#install`) → 두 앱 한 번에 받기(`#both`, /iphone·/android) → 후원 → 연락처.
+소개 페이지(`/krnavi/`, `/undertent/`) 순서: 소개 → 설치하기(`#install`) → 문의·약관. 받기 버튼은 `#install` 에만 두고 맨 위에는 그리로 내려가는 작은 '설치하기'만 둔다.
+`#install` 은 아이폰 칸(1 TestFlight 깔기, 2 앱 깔기)과 안드로이드 칸을 나눈다. 폰에서는 다른 기기 칸이 버튼 하나로 줄어든다.
 
-아이폰용 받기 버튼과 QR 은 모두 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
+짧은 주소의 아이폰용 받기 버튼과 모든 아이폰 QR 은 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
 
 | 앱 | 짧은 주소 | 아이폰 화면의 ②가 여는 곳 |
 |---|---|---|
@@ -32,7 +35,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 옛 주소 `/dokgo` 는 이미 보낸 링크가 있어 `/dockko` 로 넘기기만 한다(`dokgo/index.html`, 지우지 않는다).
 
-TestFlight 링크가 바뀌면 `iphone/index.html`, `dockko/iphone/index.html`, `tent/iphone/index.html` 의 앱 깔기 버튼을 같이 고친다.
+TestFlight 링크가 바뀌면 `index.html`, `krnavi/index.html`, `undertent/index.html`, `iphone/index.html`, `dockko/iphone/index.html`, `tent/iphone/index.html` 의 앱 깔기 버튼을 같이 고친다.
 
 설치 묶음 꾸밈은 `assets/beta-install.css`, 기기 구분(아이폰/안드로이드/컴퓨터/카톡 안 브라우저)은 `assets/beta-install.js`.
 
