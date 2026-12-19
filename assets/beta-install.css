@@ -60,7 +60,7 @@ html.bi-dev-android .bi-app > .bi-a { padding-top: 0; border-top: 0; }
 .dl-lead mark { color: var(--text); font-weight: 800; background: linear-gradient(transparent 58%, rgba(255,214,64,.55) 58%); }
 .dl-cards, .dl-help { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 760px) { .dl-cards, .dl-help { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.dl-card { display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); scroll-margin-top: 72px; }
+.dl-card { display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); scroll-margin-top: 4.5em; }
 .dl-card h3 { margin: 0; font-size: 20px; line-height: 1.3; letter-spacing: -0.02em; }
 .dl-box { padding: 16px; border-radius: 16px; background: var(--bg); border: 1px solid var(--line); }
 .dl-box h4 { margin: 0 0 10px; font-size: 17px; line-height: 1.3; }

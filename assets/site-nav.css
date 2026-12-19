@@ -16,10 +16,11 @@ html { overflow-x: clip; }
 @media (prefers-color-scheme: dark) {
   .site-nav { --sn-bg: #0f1715; --sn-text: #eef3f1; --sn-sub: #9aa8a3; --sn-line: #26332f; --sn-on: #16332d; --sn-card: #18221f; }
 }
-.site-nav-in { max-width: 960px; margin: 0 auto; padding: 0 20px; height: 56px; display: flex; align-items: center; gap: 8px; }
+.site-nav-in { max-width: 960px; margin: 0 auto; padding: 0 20px; min-height: 56px; display: flex; align-items: center; gap: 8px; }
 .site-nav-logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; color: var(--sn-text); margin-right: auto; flex: none; }
 .site-nav-logo span { color: var(--sn-mint); }
-.site-nav-links { display: flex; align-items: center; gap: 2px; }
+/* 글자를 크게 쓰는 폰에서는 넘치는 메뉴가 다음 줄로 내려간다 */
+.site-nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 2px; min-width: 0; }
 .site-nav-links a, .sn-toggle {
   flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 10px; border-radius: 10px;
   text-decoration: none; color: var(--sn-sub); font-size: 15px; font-weight: 600; white-space: nowrap;
