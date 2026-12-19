@@ -109,3 +109,9 @@ html.bi-dev-android .bi-ask { display: none; }
 .bi-ask .bi-addr { font-weight: 800; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
 .bi-ask button { width: 100%; min-height: 52px; border: 0; font-family: inherit; cursor: pointer; }
 .bi-ask img { display: block; margin: 0 auto; border-radius: 12px; background: #fff; }
+
+/* 홈: 그림 설치 안내(/iphone /android)로 가는 큰 버튼 두 개 */
+.bi-guide { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15em), 1fr)); gap: 10px; margin: 0 0 18px; --bk: #0a66d0; --bk-deep: #0a56b0; }
+.bi-guide .bi-go { min-height: 72px; font-size: 21px; text-align: center; }
+.bi-guide .bi-go + .bi-go { --bk: #08705f; --bk-deep: #075c4e; }
+html.bi-dev-android .bi-guide .bi-go + .bi-go { order: -1; }
