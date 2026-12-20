@@ -42,7 +42,9 @@
     });
   }, { threshold: 0.6 });
   document.querySelectorAll("[data-count]").forEach(function (el) {
-    el.textContent = (+(el.dataset.from || 0)).toLocaleString("ko-KR");
+    // data-from 이 있는 칸(예: 앱 이용료 0원)은 처음부터 마지막 값을 그대로 보여 주고 세지 않는다.
+    if (el.hasAttribute("data-from")) return;
+    el.textContent = "0";
     cio.observe(el);
   });
 
