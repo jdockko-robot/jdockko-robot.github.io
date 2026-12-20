@@ -28,7 +28,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 짧은 주소의 아이폰용 받기 버튼과 모든 아이폰 QR 은 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
 
-| 앱 | 짧은 주소 | 아이폰 화면의 ②가 여는 곳 |
+| 앱 | 짧은 주소 | 아이폰 화면의 '앱 이름 깔기'가 여는 곳 |
 |---|---|---|
 | 독고 드라이브 | https://jdockko-robot.github.io/dockko | https://testflight.apple.com/join/8meCASGn |
 | 텐트아래 | https://jdockko-robot.github.io/tent | https://testflight.apple.com/join/KkTCuxxK |
@@ -69,7 +69,7 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
    https://jdockko-robot.github.io/dockko/iphone
 ① 'TestFlight 깔기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
 ② '독고 드라이브 깔기' → '수락', '설치'
-※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
+※ 코드를 넣으라는 화면이 나오면 닫고 '독고 드라이브 깔기'를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
 ① 아래 링크 열기 → '독고 드라이브 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
@@ -88,7 +88,7 @@ Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 �
    https://jdockko-robot.github.io/tent/iphone
 ① 'TestFlight 깔기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
 ② '텐트아래 깔기' → '수락', '설치'
-※ 코드를 넣으라는 화면이 나오면 닫고 ②를 다시 누르기
+※ 코드를 넣으라는 화면이 나오면 닫고 '텐트아래 깔기'를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
 ① 아래 링크 열기 → '텐트아래 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
