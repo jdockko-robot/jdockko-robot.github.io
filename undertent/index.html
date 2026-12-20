@@ -38,7 +38,7 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=5">
+<link rel="stylesheet" href="/assets/beta-install.css?v=6">
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=2"></script>
 <style>
@@ -182,7 +182,7 @@
     </div>
 
     <div class="fi c1">
-      <div class="fi-text"><span class="fi-no">07</span><h3>장박,<br>신청부터 다음 짐까지</h3><p>장박 받는 캠핑장을 찾아 앱에서 신청해요. 나올 때 떨어진 것을 눌러 두면 다음에 사 갈 것이 돼요. 장박은 수수료 0원이고, 요금은 사장님께 직접 내요.</p></div>
+      <div class="fi-text"><span class="fi-no">07</span><h3>장박,<br>신청부터 다음 짐까지</h3><p>장박 받는 캠핑장을 찾아 앱에서 신청해요. 나올 때 떨어진 것을 눌러 두면 다음에 사 갈 것이 돼요. 장박은 계속 수수료 0원이고, 요금은 사장님께 직접 내요.</p></div>
       <div class="fi-vis" aria-hidden="true">
         <div class="vis-head">다음에 들어갈 때 <span class="ex">그림 예시</span></div>
         <div class="vis-row pop" style="--i:0"><span>🛒 사 갈 것</span><b>등유, 생수</b></div>
@@ -231,6 +231,7 @@
         </div>
         <div class="dl-box dl-a">
           <h4>안드로이드 <small>갤럭시 등</small></h4>
+          <p class="no-tf">안드로이드는 TestFlight가 필요 없어요. 바로 받으세요.</p>
           <div class="dl-full">
             <a class="dl-btn bi-go-apk" href="https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk"><span>텐트아래 받기</span></a>
             <a class="dl-btn bi-go-out" data-open-out="https://jdockko-robot.github.io/tent/android/" href="https://jdockko-robot.github.io/tent/android/"><span>텐트아래 받기<small>인터넷 앱으로 열기</small></span></a>
@@ -243,27 +244,41 @@
         <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/tent/iphone</code><code>jdockko-robot.github.io/tent/android</code></p>
       </div>
     </div>
-    <div class="dl-help">
-      <div class="card dl-help-i">
-        <h3>아이폰에서 막히면</h3>
-        <ul>
-          <li>코드를 넣으라는 화면이 나오면 닫고 <b>2번 버튼</b>을 다시 누르세요.</li>
-          <li>인터넷 화면이 나오면 <b>‘TestFlight에서 보기’</b>를 누르세요.</li>
-        </ul>
-      </div>
-      <div class="card dl-help-a">
-        <h3>안드로이드에서 막히면</h3>
-        <ul>
-          <li>파일 경고가 나오면 <b>‘무시하고 다운로드’</b>나 <b>‘다운로드’</b>를 누르세요.</li>
-          <li><b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치하세요. 끝나면 꼭 다시 켜세요.</li>
-          <li>안드로이드 8 이상에서 돼요. 새 버전도 여기서 다시 받아요. 나중에 Play 스토어 버전으로 바꿀 때는 지우고 다시 깔아야 할 수 있어요.</li>
-        </ul>
+    <div class="card dl-faq">
+      <h3>자주 묻는 질문</h3>
+      <div class="dl-help">
+        <div class="dl-help-i">
+          <h4>아이폰</h4>
+          <dl>
+          <dt>초대 코드를 넣으라고 나와요</dt>
+          <dd>코드는 필요 없어요. 그 화면을 닫고 이 홈페이지로 돌아와서 <b>‘텐트아래 깔기’</b> 버튼을 다시 누르세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b>를 차례로 누르면 돼요.</dd>
+          <dt>TestFlight 대신 인터넷 화면이 나와요</dt>
+          <dd>그 화면에서 <b>‘TestFlight에서 보기’</b>를 누르세요. TestFlight가 없다면 <b>‘TestFlight 깔기’</b>부터 누르세요.</dd>
+          <dt>카카오톡에서 열었더니 안 눌려요</dt>
+          <dd>카톡 안에서는 버튼이 막힐 수 있어요. 오른쪽 아래 메뉴에서 <b>‘Safari로 열기’</b>를 누르세요.</dd>
+          </dl>
+        </div>
+        <div class="dl-help-a">
+          <h4>안드로이드</h4>
+          <dl>
+          <dt>TestFlight도 받아야 하나요?</dt>
+          <dd>아니요. 안드로이드는 TestFlight가 필요 없어요. <b>‘텐트아래 받기’</b>만 누르면 돼요.</dd>
+          <dt>파일 경고가 나와요</dt>
+          <dd><b>‘무시하고 다운로드’</b>나 <b>‘다운로드’</b>를 누르세요.</dd>
+          <dt>설치가 막혀요</dt>
+          <dd><b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치하세요. <b>끝나면 꼭 다시 켜세요.</b></dd>
+          <dt>어떤 폰에서 되나요?</dt>
+          <dd>안드로이드 8 이상에서 돼요.</dd>
+          <dt>새 버전은 어떻게 받나요?</dt>
+          <dd>여기서 <b>‘텐트아래 받기’</b>를 다시 눌러 받아 설치하세요. 나중에 Play 스토어 버전으로 바꿀 때는 지우고 다시 깔아야 할 수 있어요.</dd>
+          </dl>
+        </div>
       </div>
     </div>
   </section>
 
   <div class="partner-card">
-    <div><h3>캠핑장 사장님이세요?</h3><p><b>장박은 수수료 0원.</b> 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 0%.</p></div>
+    <div><h3>캠핑장 사장님이세요?</h3><p><b>장박은 계속 수수료 0원.</b> 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 0%. 캠지기로 함께해 주세요.</p></div>
     <a class="btn" href="/undertent/partner.html">캠지기 신청하기 →</a>
   </div>
 
