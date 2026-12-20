@@ -42,3 +42,8 @@ html.bi-dev-android.bi-dev-inapp .g-out { display:flex; }
 html.g-for-ios.bi-dev-ios .g-wrong, html.g-for-android.bi-dev-android .g-wrong { display:none; }
 html.g-for-ios:not(.bi-dev-ios) .g-inapp, html.g-for-android:not(.bi-dev-android) .g-inapp { display:none; }
 html.bi-dev-ios .g-qr, html.bi-dev-android .g-qr { display:none; }
+
+/* '안드로이드는 TestFlight가 필요 없어요' 한 줄: 글자색만 눈에 띄게. 이미 쓰는 주황색, 어두운 화면에서는 밝은 주황 */
+.no-tf { color:#b8470f; }
+.g-lead.no-tf { margin-bottom:4px; }
+@media (prefers-color-scheme: dark) { .no-tf { color:#f28c55; } }
