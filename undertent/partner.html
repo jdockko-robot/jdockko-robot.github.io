@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>캠지기 베타 파트너 모집 - 텐트아래 캠핑장 입점</title>
-<meta name="description" content="텐트아래 캠핑 앱에 함께할 캠핑장 사장님(캠지기)을 찾아요. 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 무료, 정식 출시 후 추천 노출 혜택을 드려요. 장박은 계속 무료예요.">
+<meta name="description" content="텐트아래 캠핑 앱에 함께할 캠핑장 사장님(캠지기)을 찾아요. 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 0%, 그다음 3개월 3%, 그 뒤 5%(부가세 별도). 추천 노출 혜택도 드려요. 장박은 계속 무료예요.">
 <link rel="canonical" href="https://jdockko-robot.github.io/undertent/partner.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="텐트아래">
@@ -92,6 +92,8 @@
   .perk svg.deco { position:absolute; right:-14px; top:-14px; width:120px; height:120px; opacity:.18; fill:none; stroke:currentColor; stroke-width:1.4; }
   .perk.p1 { background:linear-gradient(150deg,#ffd877 0%,#f3a93a 100%); color:#2b1a04; }
   .perk.p2 { background:linear-gradient(150deg,#f59660 0%,#d9512a 100%); color:#fff; }
+  .steps { margin:6px 0 0; } .steps div { display:flex; justify-content:space-between; gap:12px; padding:5px 0; border-top:1px solid color-mix(in srgb, currentColor 28%, transparent); font-size:15px; } .steps dt { margin:0; } .steps dd { margin:0; font-weight:800; }
+  .perk p.fine { margin-top:8px; font-size:13px; opacity:1; }
   .perk.p3 { background:linear-gradient(150deg,#2f6a4e 0%,#14301f 100%); color:#f1f7f2; }
   .perk.p3 .big { color:#a6e3b8; }
 
@@ -304,7 +306,8 @@
       <span class="tag">혜택 02</span>
       <div class="big">0%<small>3개월</small></div>
       <h3>정식 출시 후 예약 수수료</h3>
-      <p>정식 출시 뒤 3개월 동안 앱에서 받은 예약에 중개수수료를 받지 않아요.</p>
+      <dl class="steps"><div><dt>정식 출시 뒤 3개월</dt><dd>0%</dd></div><div><dt>그다음 3개월</dt><dd>3%</dd></div><div><dt>그 뒤</dt><dd>5%</dd></div></dl>
+      <p class="fine">퇴실일 기준이에요. 부가세와 카드 결제 수수료는 따로예요.</p>
     </div>
     <div class="perk p3">
       <svg class="deco" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
@@ -403,7 +406,11 @@
   <span class="kicker">FAQ</span>
   <h2 id="faq" style="margin-top:2px">자주 묻는 질문</h2>
   <details><summary>비용이 드나요?</summary>
-    <p>입점비와 월 이용료는 없어요. 베타 기간에는 앱 노출이 무료이고, 정식 출시 뒤 3개월 동안은 예약 수수료도 받지 않아요. 그 뒤에는 앱에서 결제한 예약만 금액의 3.3%(부가세 포함)를 중개수수료로 받고, 카드 결제 수수료는 따로 들어요. <b>장박은 계속 수수료 0원</b>이에요. 독점 계약이 없어서 언제든 그만둘 수 있어요.</p></details>
+    <p>입점비와 월 이용료는 없어요. 베타 기간에는 앱 노출이 무료이고, 예약 수수료도 없어요. 정식 출시 뒤에는 앱에서 받은 예약에만 이렇게 받아요.</p>
+    <table class="refund"><tr><td>정식 출시 뒤 3개월</td><td><b>0%</b></td></tr>
+      <tr><td>그다음 3개월</td><td><b>3%</b></td></tr>
+      <tr><td>그 뒤</td><td><b>5%</b></td></tr></table>
+    <p>퇴실일 기준이에요. 부가세는 따로이고, 카드 결제 수수료(3.4% + 부가세)도 따로예요. <b>장박은 계속 수수료 0원</b>이에요. 독점 계약이 없어서 언제든 그만둘 수 있어요.</p></details>
   <details><summary>장박 요금은 어떻게 받나요?</summary>
     <p>손님이 사장님 계좌로 바로 보내요. 사장님은 통장을 보고 "입금 확인했어요"만 누르면 돼요. 손님이 먼저 나가서 돌려줄 요금이 있으면 사장님이 손님에게 바로 보내요. 장박은 계속 무료예요.</p></details>
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
