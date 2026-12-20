@@ -43,9 +43,8 @@
   }, { threshold: 0.6 });
   document.querySelectorAll("[data-count]").forEach(function (el) {
     // data-from 이 있는 칸(예: 앱 이용료 0원)은 처음부터 마지막 값을 그대로 보여 주고 세지 않는다.
-    if (el.hasAttribute("data-from")) return;
-    el.textContent = "0";
-    cio.observe(el);
+    // 세는 움직임은 끝값이 아닌 숫자(360+곳 등)를 잠깐 보이게 해서, 숫자는 처음부터 마지막 값 그대로 둔다.
+    return;
   });
 
   var fio = new IntersectionObserver(function (es) {

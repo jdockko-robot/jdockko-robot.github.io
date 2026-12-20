@@ -144,3 +144,5 @@ html.bi-dev-android .bi-ask { display: none; }
 .no-tf { color:#b8470f; margin:0; font-size:15px; line-height:1.55; }
 .dl-box .no-tf { margin:0 0 10px; }
 @media (prefers-color-scheme: dark) { .no-tf { color:#f28c55; } }
+.bi-qr > div { min-width: 0; }
+@media (max-width: 400px) { .bi-qr { gap: 12px; padding: 12px; } .bi-qr img { width: 96px; height: 96px; } }
