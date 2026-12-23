@@ -34,10 +34,15 @@ window.UT_BIZ = {
     var el = document.getElementById("ut-biz");
     if (!el) return;
     var b = window.UT_BIZ;
+    // 페이지가 더 붙일 링크(data-extra='[["주소","이름"],…]')와 링크 줄 앞 말(data-prefix)은 이 줄 하나에 합친다.
+    // 이메일·카카오톡·처리방침은 여기서만 보이므로 페이지 바닥글에 따로 적지 않는다(같은 링크 두 번 금지).
+    var extra = []; try { extra = JSON.parse(el.getAttribute("data-extra") || "[]"); } catch (e) {}
+    var pre = el.getAttribute("data-prefix") || "";
     el.innerHTML = window.UT_BIZ_LINES(b).map(function (l) { return '<p class="ut-biz-l">' + l + "</p>"; }).join("") +
       "<p>" + esc(b.service) + "는 통신판매중개자이며 캠핑장 이용 계약의 당사자가 아닙니다. 예약한 캠핑장의 이용과 그에 관한 책임은 각 캠핑장(판매자)에 있습니다.</p>" +
-      '<p>' + [["booking-terms.html", "이용약관"], ["refund.html", "환불 규정"], ["partner-terms.html", "입점 약관"], ["privacy.html", "개인정보처리방침"]]
-        .map(function (x) { return '<a href="' + esc(base + x[0]) + '">' + x[1] + "</a>"; }).join(" · ") +
+      "<p>" + (pre ? esc(pre) + " " : "") + extra.concat([[base + "booking-terms.html", "이용약관"], [base + "refund.html", "환불 규정"],
+        [base + "partner-terms.html", "입점 약관"], [base + "privacy.html", "개인정보처리방침"]])
+        .map(function (x) { return '<a href="' + esc(x[0]) + '">' + esc(x[1]) + "</a>"; }).join(" · ") +
       (b.kakao ? ' · <a href="' + esc(b.kakao) + '" target="_blank" rel="noopener">카카오톡 문의</a>' : "") + "</p>";
     if (!document.getElementById("ut-biz-css")) {
       var st = document.createElement("style"); st.id = "ut-biz-css";
