@@ -212,7 +212,11 @@
   .long h2 { margin:0; font-size:clamp(26px,7vw,36px); color:#fff; }
   .long .zero { font-size:clamp(72px,21vw,112px); font-weight:900; line-height:1.1; letter-spacing:-0.04em; color:#ffd877; white-space:nowrap; } .long .zero small { font-size:.42em; letter-spacing:-0.01em; margin-left:4px; }
   .long p { margin:8px 0 0; font-size:17px; color:#e3ece5; } .long p b { color:#fff; }
-  @media (min-width:780px) { .long { grid-template-columns:auto 1fr; padding:34px 40px; } }
+  .long ul { margin:14px 0 0; padding:0; list-style:none; } .long li { position:relative; padding:4px 0 4px 26px; color:#d5e2d9; font-size:16px; } .long li::before { content:"✓"; position:absolute; left:2px; font-weight:900; color:#a6e3b8; }
+  .long { padding-bottom:0; } .long .exn { margin:20px 0 10px; text-align:center; font-size:12px; color:#b7c9be; }
+  .long .shots2 { display:flex; gap:12px; justify-content:center; align-items:flex-start; width:100%; max-width:452px; margin:0 auto; aspect-ratio:1.2; overflow:hidden; }
+  .long .shots2 img { display:block; width:calc(50% - 6px); max-width:220px; height:auto; border-radius:22px 22px 0 0; border:5px solid #0a1a12; border-bottom:0; } .long .shots2 img + img { margin-top:28px; }
+  @media (min-width:780px) { .long { grid-template-columns:1fr 1.1fr; padding:34px 40px 0; } .long .txt { padding-bottom:34px; } }
   [data-count] { font-variant-numeric:tabular-nums; }
 </style>
 </head>
@@ -268,10 +272,22 @@
   </div>
 
   <section class="long" id="long" aria-labelledby="long-title">
-    <div class="zero" aria-hidden="true">0<small>원</small></div>
-    <div>
+    <div class="txt">
+      <div class="zero" aria-hidden="true">0<small>원</small></div>
       <h2 id="long-title">장박은 계속 무료</h2>
       <p>장박 손님 안내와 연결에 수수료를 받지 않아요.<br><b>요금은 사장님이 손님에게 직접 받아요.</b></p>
+      <ul>
+        <li>기간과 자리, 요금만 적으면 앱에서 신청이 와요</li>
+        <li>승인하면 긴 기간이 달력에 한 번에 막혀요</li>
+        <li>강풍이나 눈 소식을 장박 손님 모두에게 보내요</li>
+      </ul>
+    </div>
+    <div>
+      <p class="exn">그림 예시</p>
+      <div class="shots2">
+        <img src="/assets/undertent-long-open.jpg" alt="사장님 페이지 장박 열기: 날짜와 자리를 고르는 화면" width="624" height="1168" loading="lazy">
+        <img src="/assets/undertent-long-requests.jpg" alt="사장님 페이지 장박 신청: 빈자리를 보고 승인하는 화면" width="624" height="1168" loading="lazy">
+      </div>
     </div>
   </section>
 
@@ -395,8 +411,8 @@
       <tr><td>그다음 3개월</td><td><b>3%</b></td></tr>
       <tr><td>그 뒤</td><td><b>5%</b></td></tr></table>
     <p>퇴실일 기준이에요. 부가세는 따로이고, 카드 결제 수수료(3.4% + 부가세)도 따로예요. <b>장박은 계속 수수료 0원</b>이에요. 독점 계약이 없어서 언제든 그만둘 수 있어요.</p></details>
-  <details><summary>장박은 언제부터 받나요?</summary>
-    <p>장박 신청 기능은 지금 만들고 있어요. 먼저 입점해 두시면 열리는 날 바로 쓰실 수 있어요. 장박은 계속 무료이고, 요금은 사장님이 손님에게 직접 받아요.</p></details>
+  <details><summary>장박 요금은 어떻게 받나요?</summary>
+    <p>손님이 사장님 계좌로 바로 보내요. 사장님은 통장을 보고 "입금 확인했어요"만 누르면 돼요. 손님이 먼저 나가서 돌려줄 요금이 있으면 사장님이 손님에게 바로 보내요. 장박은 계속 무료예요.</p></details>
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
     <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 이미 예약이 있는 날은 사장님 페이지 달력에서 마감해 두면 텐트아래에서는 예약을 받지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
