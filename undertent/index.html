@@ -46,6 +46,9 @@
   footer a { display:inline-block; }
   #install { scroll-margin-top:4.5em; }
   .dl-jump { --jump:#b8470f; }
+  /* 캠핑장·요금 목록(결제 심사의 상품 정보) 바로 가기. 설치하기 옆, 좁으면 아래 줄 */
+  .info-link { display:inline-flex; align-items:center; min-height:44px; margin:16px 0 0 14px; color:var(--hl); font-size:16px; font-weight:800; text-underline-offset:4px; }
+  .info-link:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
   :root {
     --bg:#f6f4ec; --card:#fff; --text:#15201b; --sub:#5d6862; --line:#e4e2d8;
     --accent:#f28a4e; --accent-deep:#e0662c; --accent-shadow:rgba(224,102,44,.35);
@@ -105,6 +108,7 @@
         <h1>오늘 밤은 어디에<br><em>텐트</em>를 칠까요?</h1>
         <p class="lead">캠핑장 찾기·예약부터 백패킹 스팟, 등유 최저가, 캠핑 일지와 장터까지. 캠퍼가 직접 만든 가벼운 캠핑 앱이에요.</p>
         <a class="dl-jump" href="#install">설치하기</a>
+        <a class="info-link" href="https://undertent.kr/tent/info/">예약할 수 있는 캠핑장·요금 보기 →</a>
       </div>
       <img class="phone" src="/assets/undertent-home.jpg" alt="텐트아래 홈 화면: 지역·날짜·필터로 캠핑장 찾기" width="723" height="1568">
     </div>
