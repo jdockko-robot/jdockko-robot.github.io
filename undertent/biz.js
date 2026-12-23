@@ -46,7 +46,7 @@ window.UT_BIZ = {
       (b.kakao ? ' · <a href="' + esc(b.kakao) + '" target="_blank" rel="noopener">카카오톡 문의</a>' : "") + "</p>";
     if (!document.getElementById("ut-biz-css")) {
       var st = document.createElement("style"); st.id = "ut-biz-css";
-      st.textContent = "#ut-biz{font-size:12px;line-height:1.6}#ut-biz p{margin:4px 0}#ut-biz .ut-biz-l{word-break:keep-all}#ut-biz .ut-biz-l a{color:inherit}";
+      st.textContent = "#ut-biz{font-size:12px;line-height:1.6}#ut-biz p{margin:4px 0}#ut-biz .ut-biz-l{word-break:keep-all}#ut-biz .ut-biz-l a{color:inherit}@media (prefers-color-scheme:dark){#ut-biz a{color:inherit;text-decoration:underline}}";
       document.head.appendChild(st);
     }
   }
