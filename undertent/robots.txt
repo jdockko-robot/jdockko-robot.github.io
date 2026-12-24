@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 텐트아래(undertent.kr) 사이트맵. 네이버(Yeti)·구글(Googlebot) 등 모든 검색 로봇을 막지 않는다.
+Sitemap: https://undertent.kr/sitemap.xml
