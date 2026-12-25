@@ -146,3 +146,29 @@ html.bi-dev-android .bi-ask { display: none; }
 @media (prefers-color-scheme: dark) { .no-tf { color:#f28c55; } }
 .bi-qr > div { min-width: 0; }
 @media (max-width: 400px) { .bi-qr { gap: 12px; padding: 12px; } .bi-qr img { width: 96px; height: 96px; } }
+
+/* 안드로이드 테스터 신청 칸 (독고 드라이브·텐트아래 페이지의 설치 칸 아래, 한 번씩). 보내기는 /assets/tester-signup.js */
+.card.tester { margin-top: 16px; padding: 20px; border: 2px solid color-mix(in srgb, var(--app, #12b59a) 45%, var(--line)); }
+.tester h3 { margin: 0 0 6px; font-size: 20px; line-height: 1.3; }
+.tester > p { margin: 0 0 14px; color: var(--sub); font-size: 15px; line-height: 1.6; }
+.tester-form { display: grid; gap: 14px; max-width: 520px; }
+.tester-form label.t-mail { display: grid; gap: 6px; font-weight: 800; font-size: 15px; }
+.tester-form input[type=email] { font: inherit; font-size: 17px; font-weight: 400; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--text); width: 100%; box-sizing: border-box; }
+.tester-form input[type=email]:focus { outline: none; border-color: var(--app, #12b59a); }
+.tester-form fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tester-form legend { font-weight: 800; font-size: 15px; margin-bottom: 6px; padding: 0; }
+.tester-form .t-app { position: relative; }
+.tester-form .t-app input { position: absolute; opacity: 0; inset: 0; margin: 0; }
+.tester-form .t-app span { display: block; padding: 10px 14px; border-radius: 999px; border: 2px solid var(--line); font-size: 15px; font-weight: 700; cursor: pointer; }
+.tester-form .t-app input:checked + span { border-color: var(--app, #12b59a); background: color-mix(in srgb, var(--app, #12b59a) 14%, var(--card)); }
+.tester-form .t-app input:focus-visible + span { outline: 2px solid var(--app, #12b59a); outline-offset: 2px; }
+.tester-form .t-agree { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--sub); }
+.tester-form .t-agree input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--app, #12b59a); }
+.tester-form .t-agree a { color: inherit; }
+.tester-form .t-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.tester-form button { min-height: 52px; border: 0; border-radius: 14px; background: var(--app, #12b59a); color: #fff; font: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
+.tester-form button:disabled { opacity: .6; cursor: default; }
+.tester-msg:empty { display: none; }
+.tester-msg { margin: 0; font-size: 15px; font-weight: 700; }
+.tester-msg.ok { color: #12a06a; }
+.tester-msg.err { color: #d9443a; }

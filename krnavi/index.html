@@ -36,7 +36,8 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=7">
+<link rel="stylesheet" href="/assets/beta-install.css?v=8">
+<script src="/assets/tester-signup.js?v=1" defer></script>
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=2"></script>
 <style>
@@ -252,6 +253,18 @@
         </div>
         <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/dockko/iphone</code><code>jdockko-robot.github.io/dockko/android</code></p>
       </div>
+    </div>
+    <div class="card tester" id="tester" style="--app:#08705f">
+      <h3>안드로이드 테스터 신청</h3>
+      <p>플레이 스토어 출시 전 테스트에 참여해 주세요. 구글 계정(Gmail)으로 초대해 드려요.</p>
+      <form class="tester-form" novalidate>
+        <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+        <fieldset><legend>앱</legend><label class="t-app"><input type="radio" name="app" value="dokgo" checked><span>독고 드라이브</span></label><label class="t-app"><input type="radio" name="app" value="tent"><span>텐트아래</span></label><label class="t-app"><input type="radio" name="app" value="both"><span>둘 다</span></label></fieldset>
+        <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
+        <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <button type="submit">신청하기</button>
+        <p class="tester-msg" role="status" aria-live="polite"></p>
+      </form>
     </div>
     <div class="card dl-faq">
       <h3>자주 묻는 질문</h3>
