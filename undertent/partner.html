@@ -113,7 +113,6 @@
   .todo .card { position:relative; padding-top:20px; border-top:4px solid var(--c); }
   .todo .card::before { counter-increment:t; content:"0" counter(t); display:block; font-size:30px; font-weight:900; color:var(--c); line-height:1; margin-bottom:10px; letter-spacing:-0.02em; }
 
-  .soon-badge { display:inline-block; vertical-align:2px; margin-left:4px; font-size:12px; font-weight:800; color:var(--plum); background:color-mix(in srgb, var(--plum) 14%, var(--card)); padding:0 8px; border-radius:999px; }
 
   /* 관리 화면 강조 띠 */
 
@@ -384,7 +383,7 @@
     <div class="card feat"><div class="ic c-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진 10장을 언제든 고쳐요. 바로 앱에 나가요.</p></div></div>
     <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>정산</h3><p>예약마다 퇴실 7일 뒤에 받을 돈을 보내 드려요. 매출, 환불, 수수료는 달마다 묶어서도 보여 줘요.</p></div></div>
     <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><div><h3>판매 켜고 끄기</h3><p>"판매 시작하기"와 "판매 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div></div>
-    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약 알림 <span class="soon-badge">예정</span></h3><p>새 예약이 들어오면 바로 알려 드리는 기능을 준비하고 있어요. 지금은 사장님 페이지 예약 목록에서 확인해요.</p></div></div>
+    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약·취소 알림</h3><p>새 예약이 들어오거나 손님이 취소하면 입점 때 적은 메일로 알려 드려요. 텐트아래 앱에 같은 계정으로 로그인해 두면 휴대폰 알림도 와요.</p></div></div>
   </div>
 
   <span class="kicker">FAQ</span>
@@ -400,7 +399,7 @@
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
     <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 이미 예약이 있는 날은 사장님 페이지 달력에서 마감해 두면 텐트아래에서는 예약을 받지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
-    <p>캠퍼는 앱에서 카드로 결제해요. 예약마다 손님이 퇴실하고 7일 뒤에(주말·공휴일이면 다음 영업일) 결제 회사 토스페이먼츠가 입점 신청 때 적은 사장님 계좌로 바로 보내 드려요. 같은 날 받을 예약은 한 번에 들어가요. 예약별 지급 예정일과 매출·환불·수수료는 사장님 페이지 정산 탭에서 보시면 돼요. 승인 뒤 토스페이먼츠가 대표자 휴대폰으로 본인 확인 문자를 보내요. 문자 링크로 확인을 마치면 정산을 받을 수 있어요. 자세한 내용은 <a href="/undertent/partner-terms.html">입점 약관</a>에 있어요.</p></details>
+    <p>캠퍼는 앱에서 카드로 결제해요. 예약마다 손님이 퇴실하고 7일 뒤에(주말·공휴일이면 다음 영업일) 결제 회사 토스페이먼츠가 입점 신청 때 적은 사장님 계좌로 직접 보내 드려요. 같은 날 받을 예약은 한 번에 들어가요. 예약별 지급 예정일과 매출·환불·수수료는 사장님 페이지 '돈' 탭에서 보시면 돼요. 승인 뒤 토스페이먼츠가 대표자 휴대폰으로 본인 확인 문자를 보내요. 문자 링크로 확인을 마치면 정산을 받을 수 있어요. 자세한 내용은 <a href="/undertent/partner-terms.html">입점 약관</a>에 있어요.</p></details>
   <details><summary>취소와 환불은 어떻게 되나요?</summary>
     <p>캠퍼가 앱에서 취소하면 아래 규정대로 텐트아래가 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요. 입실 시각이 지나면 캠퍼는 텐트아래 앱에서 취소할 수 없고 사장님께 바로 연락해요.</p>
     <p><b>비성수기</b></p>
