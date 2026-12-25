@@ -22,6 +22,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 | 아이폰용 (버튼 두 개: ① TestFlight 설치 ② 앱 설치) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
 
 `/dockko/galaxy`, `/tent/galaxy` 는 android 주소로 넘기는 다른 이름이다.
+옛 철자 `/dokgo/`, `/dokgo/iphone/`, `/dokgo/android/`, `/dokgo/galaxy/` 는 `/dockko/…` 로 넘기는 작은 페이지다(이미 보낸 링크용, 지우지 않는다).
 홈(`/`) 순서: 앱 소개(`#apps`) → 앱 하나씩 받기(`#install`) → 두 앱 한 번에 받기(`#both`, /iphone·/android) → 후원 → 연락처.
 소개 페이지(`/krnavi/`, `/undertent/`) 순서: 소개 → 설치하기(`#install`) → 문의·약관. 받기 버튼은 `#install` 에만 두고 맨 위에는 그리로 내려가는 작은 '설치하기'만 둔다.
 `#install` 은 아이폰 칸(1 TestFlight 깔기, 2 앱 깔기)과 안드로이드 칸을 나눈다. 폰에서는 다른 기기 칸이 버튼 하나로 줄어든다.

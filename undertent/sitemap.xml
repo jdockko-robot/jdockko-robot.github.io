@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://undertent.kr/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://undertent.kr/undertent/partner.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://undertent.kr/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://undertent.kr/undertent/partner.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://undertent.kr/tent/info/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://undertent.kr/undertent/terms.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://undertent.kr/undertent/booking-terms.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://undertent.kr/undertent/refund.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://undertent.kr/undertent/partner-terms.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://undertent.kr/undertent/privacy.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://undertent.kr/tent/info/terms.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://undertent.kr/tent/info/booking-terms.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://undertent.kr/tent/info/refund.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://undertent.kr/tent/info/partner-terms.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://undertent.kr/tent/info/privacy.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
