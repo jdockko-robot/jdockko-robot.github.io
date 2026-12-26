@@ -25,6 +25,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 옛 철자 `/dokgo/`, `/dokgo/iphone/`, `/dokgo/android/`, `/dokgo/galaxy/` 는 `/dockko/…` 로 넘기는 작은 페이지다(이미 보낸 링크용, 지우지 않는다).
 홈(`/`) 순서: 앱 소개(`#apps`) → 앱 하나씩 받기(`#install`) → 두 앱 한 번에 받기(`#both`, /iphone·/android) → 후원 → 연락처.
 소개 페이지(`/krnavi/`, `/undertent/`) 순서: 소개 → 설치하기(`#install`) → 문의·약관. 받기 버튼은 `#install` 에만 두고 맨 위에는 그리로 내려가는 작은 '설치하기'만 둔다.
+안드로이드 테스터 신청 칸(`#tester`, 꾸밈 `assets/beta-install.css`, 보내기 `assets/tester-signup.js`)은 세 페이지의 `#install` 안에 한 번씩 둔다(홈은 자주 묻는 질문 앞, 기본 '둘 다'). 맨 위에는 '설치하기' 밑에 그리로 내려가는 작은 글 링크(`.tester-jump`)만 둔다. 신청자는 하루 안에 Play Console 비공개 테스트 명단에 넣고, 신청자는 칸 밑의 '테스터 되기' 링크(play.google.com/apps/testing/패키지)로 참여한다. 메일은 보내지 않는다.
 `#install` 은 아이폰 칸(1 TestFlight 깔기, 2 앱 깔기)과 안드로이드 칸을 나눈다. 폰에서는 다른 기기 칸이 버튼 하나로 줄어든다.
 
 짧은 주소의 아이폰용 받기 버튼과 모든 아이폰 QR 은 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.

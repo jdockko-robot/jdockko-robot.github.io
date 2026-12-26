@@ -172,3 +172,12 @@ html.bi-dev-android .bi-ask { display: none; }
 .tester-msg { margin: 0; font-size: 15px; font-weight: 700; }
 .tester-msg.ok { color: #12a06a; }
 .tester-msg.err { color: #d9443a; }
+.tester .t-kicker { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--app, #12b59a) 14%, var(--card)); color: var(--app, #12b59a); font-size: 13px; font-weight: 800; }
+.tester .t-why { margin: 0 0 12px; padding-left: 20px; font-size: 15px; line-height: 1.6; }
+.tester .t-note { margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
+.tester .t-note > b:first-child { display: inline-block; margin-right: 6px; color: var(--app, #12b59a); }
+.tester .tester-form { margin-top: 14px; }
+.tester .t-steps { margin: 16px 0 0; padding-left: 20px; color: var(--sub); font-size: 14px; line-height: 1.6; }
+.tester .t-steps a { color: var(--app, #12b59a); font-weight: 700; }
+/* 맨 위 '설치하기' 밑 작은 글 링크 (받기 버튼이 아니라 신청 칸으로 내려가기만) */
+.tester-jump { display: block; width: fit-content; margin-top: 10px; font-size: 15px; font-weight: 700; color: inherit; text-underline-offset: 3px; }
