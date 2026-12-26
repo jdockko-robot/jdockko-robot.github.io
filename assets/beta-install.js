@@ -16,6 +16,14 @@
       var a = apps[el.getAttribute("data-apk-info")];
       if (a) el.textContent = "버전 " + a.version + " · " + a.size;
     });
+    // 지금 받을 수 있는 버전은 /android/version.json 이 기준(설치 파일을 올릴 때 같이 고친다). 못 읽으면 위 값 그대로
+    if (window.fetch) fetch("/android/version.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+      if (!v) return;
+      document.querySelectorAll("[data-apk-info]").forEach(function (el) {
+        var a = v[el.getAttribute("data-apk-info")];
+        if (a && a.versionCode) el.textContent = "버전 " + (a.versionName ? a.versionName + " (" + a.versionCode + ")" : a.versionCode) + (a.size ? " · " + a.size : "");
+      });
+    }).catch(function () {});
     // 아이폰에서는 설치 파일을 받아도 못 쓰니 안드로이드용 주소·QR 페이지로 보낸다.
     if (ios) document.querySelectorAll("a[data-ios-href]").forEach(function (el) { el.href = el.getAttribute("data-ios-href"); });
     document.querySelectorAll("button[data-copy]").forEach(function (el) {

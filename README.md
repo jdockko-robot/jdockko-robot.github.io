@@ -47,16 +47,19 @@ TestFlight 링크가 바뀌면 `index.html`, `krnavi/index.html`, `undertent/ind
 - https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk
 - https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk
 
-1. 각 앱의 `android/` 에서 업로드 키로 서명한 release APK 를 만든다. versionCode 는 지난번보다 커야 덮어 설치된다.
-   `./gradlew assembleRelease -I arm64.init.gradle -PversionCode=<번호> -PversionName=<버전>`
-   (폰용만 담아 용량을 줄이는 `arm64.init.gradle`:
-   `allprojects { plugins.withId('com.android.application') { extensions.getByName('android').defaultConfig.ndk { abiFilters 'arm64-v8a' } } }`)
-2. 공개 전에 본다: `apksigner verify --print-certs`(업로드 키 지문이 지난번과 같은지), `aapt2 dump badging`(debuggable 없음, 버전), 서버 비밀이 안 들었는지.
-3. 같은 이름으로 덮어 올린다.
-   `gh release upload android krnavi-android.apk --clobber -R jdockko-robot/jdockko-robot.github.io`
-4. `assets/android-apps.js` 의 버전·용량을 고쳐 main 에 머지한다.
+안드로이드 새 시험판(갤럭시·플레이 내부 시험)을 낼 때마다 같은 빌드로 바로 바꾼다(오너 12-26). 손으로 하지 않고 텐트아래 저장소의 스크립트로 한 번에:
 
-Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 달라서 여기서 받은 앱은 지우고 다시 설치해야 할 수 있다.
+```
+scripts/home-apk.sh undertent --note "바뀐 점 한 줄"                       # 텐트아래 저장소 작업 폴더에서
+KRNAVI_DIR=<독고 안드로이드 브랜치 폴더> scripts/home-apk.sh krnavi --note "…"
+scripts/home-apk.sh undertent --test-release apk-test-1 # 임시 release 로 시험만 (진짜 android 는 그대로)
+```
+
+스크립트가 하는 일: arm64 전용 release 빌드(서명은 앱 저장소 설정 그대로) → 검사(패키지, versionCode 가 지금 판보다 큼, arm64 전용, debuggable 아님, 서명 인증서가 지금 판과 같음) → `android` release 에 임시 이름으로 올려 받아 보고, 옛 파일을 지우고 이름을 바꿈(실패하면 옛 apk 로 되돌림) → 받기 주소에서 다시 받아 sha256·versionCode(aapt2) 확인 → 이 저장소 `android/version.json`·`assets/android-apps.js` 를 고쳐 PR.
+
+- `android/version.json`: 앱별 versionCode·versionName·apk 주소·용량·바뀐 점 한 줄. 두 안드로이드 앱이 켤 때(하루 한 번) 읽어 내 버전보다 크면 '새 버전이 나왔어요' 창을 띄운다(Play 스토어로 깐 앱은 빼고). 그래서 apk 를 올린 **뒤에** 고친다.
+- 받기 페이지의 '버전 … · …MB' 줄은 `assets/android-apps.js` 로 먼저 그리고, 열린 뒤 `version.json` 을 읽어 맞춘다(`assets/beta-install.js`).
+- Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. Play 앱 서명은 구글 키라 여기서 받은 앱과 서로 덮어 깔 수 없다(받기 안내 밑 한 줄이 그 안내).
 
 ## 단톡방·카톡에 붙이는 안내 문구
 
