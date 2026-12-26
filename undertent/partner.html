@@ -113,7 +113,6 @@
   .todo .card { position:relative; padding-top:20px; border-top:4px solid var(--c); }
   .todo .card::before { counter-increment:t; content:"0" counter(t); display:block; font-size:30px; font-weight:900; color:var(--c); line-height:1; margin-bottom:10px; letter-spacing:-0.02em; }
 
-  .soon-badge { display:inline-block; vertical-align:2px; margin-left:4px; font-size:12px; font-weight:800; color:var(--plum); background:color-mix(in srgb, var(--plum) 14%, var(--card)); padding:0 8px; border-radius:999px; }
 
   /* 관리 화면 강조 띠 */
 
@@ -363,9 +362,9 @@
     </div>
 
     <div class="fi c-forest">
-      <div class="fi-text"><span class="fi-no">05</span><h3>정산은<br>숫자로 딱</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 자동으로 계산해 보여 줘요. 엑셀로 따로 정리할 필요가 없어요.</p></div>
+      <div class="fi-text"><span class="fi-no">05</span><h3>정산은<br>숫자로 딱</h3><p>예약마다 손님이 퇴실하고 7일 뒤에 받을 돈을 보내 드려요. 매출, 환불, 수수료, 받을 돈은 자동으로 계산해 보여 줘서 엑셀로 따로 정리할 필요가 없어요.</p></div>
       <div class="fi-vis vis-settle" aria-hidden="true">
-        <div class="cal-head">월별 정산 <span class="ex">그림 예시</span></div>
+        <div class="cal-head">월별 합계 <span class="ex">그림 예시</span></div>
         <div class="bars"><i style="--h:38%;--i:0"><em>9월</em></i><i style="--h:52%;--i:1"><em>10월</em></i><i style="--h:47%;--i:2"><em>11월</em></i><i style="--h:68%;--i:3"><em>12월</em></i><i style="--h:79%;--i:4"><em>1월</em></i><i style="--h:100%;--i:5"><em>2월</em></i></div>
         <div class="sum"><span>이번 달 받을 돈</span><b><span data-count="12640000">12,640,000</span>원</b></div>
         <div class="up">▲ <span data-count="27">27</span>% <small>지난달보다</small></div>
@@ -382,9 +381,9 @@
     <div class="card feat"><div class="ic c-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l3 10 3-8 2 0 3 8 3-10M3 11h18M3 14h18"/></svg></div><div><h3>사이트·요금 설정</h3><p>평일·주말·성수기 요금, 인원·차량 추가 요금, 사이트별 사진을 정해요. 비슷한 사이트 열 개는 "A1-A10"처럼 한 줄로 만들어요.</p></div></div>
     <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>예약 자동 오픈</h3><p>"이 날짜까지 오픈"이나 "매월 1일 10시에 다음 달 오픈" 같은 규칙을 정해 두면 그 시간에 저절로 열려요.</p></div></div>
     <div class="card feat"><div class="ic c-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진 10장을 언제든 고쳐요. 바로 앱에 나가요.</p></div></div>
-    <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>월별 정산</h3><p>퇴실일 기준으로 달마다 매출, 환불, 수수료, 받을 돈을 계산해서 보여 줘요.</p></div></div>
+    <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>정산</h3><p>예약마다 퇴실 7일 뒤에 받을 돈을 보내 드려요. 매출, 환불, 수수료는 달마다 묶어서도 보여 줘요.</p></div></div>
     <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><div><h3>판매 켜고 끄기</h3><p>"판매 시작하기"와 "판매 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div></div>
-    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약 알림 <span class="soon-badge">예정</span></h3><p>새 예약이 들어오면 바로 알려 드리는 기능을 준비하고 있어요. 지금은 사장님 페이지 예약 목록에서 확인해요.</p></div></div>
+    <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약·취소 알림</h3><p>새 예약이 들어오거나 손님이 취소하면 입점 때 적은 메일로 알려 드려요. 텐트아래 앱에 같은 계정으로 로그인하고 알림을 켜 두면 휴대폰 알림도 와요.</p></div></div>
   </div>
 
   <span class="kicker">FAQ</span>
@@ -400,21 +399,21 @@
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
     <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 이미 예약이 있는 날은 사장님 페이지 달력에서 마감해 두면 텐트아래에서는 예약을 받지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
-    <p>캠퍼는 앱에서 카드로 결제하고, 퇴실일 기준으로 달마다 매출·환불·수수료를 계산해 사장님 페이지 정산 탭에서 보여 드려요. 정산 금액은 결제 회사 토스페이먼츠가 입점 신청 때 적은 사장님 계좌로 바로 보내 드려요(지급대행). 승인 뒤 토스페이먼츠가 대표자 휴대폰으로 본인 확인 문자를 보내요. 문자 링크로 확인을 마치면 정산을 받을 수 있어요. 지급 날짜는 <a href="/undertent/partner-terms.html">입점 약관</a>에 적어 둘게요.</p></details>
+    <p>캠퍼는 앱에서 카드로 결제해요. 예약마다 손님이 퇴실하고 7일 뒤에(주말·공휴일이면 다음 영업일) 결제 회사 토스페이먼츠가 입점 신청 때 적은 사장님 계좌로 직접 보내 드려요. 같은 날 받을 예약은 한 번에 들어가요. 예약별 지급 예정일과 매출·환불·수수료는 사장님 페이지 '돈' 탭에서 보시면 돼요. 승인 뒤 토스페이먼츠가 대표자 휴대폰으로 본인 확인 문자를 보내요. 문자 링크로 확인을 마치면 정산을 받을 수 있어요. 자세한 내용은 <a href="/undertent/partner-terms.html">입점 약관</a>에 있어요.</p></details>
   <details><summary>취소와 환불은 어떻게 되나요?</summary>
-    <p>캠퍼가 앱에서 취소하면 아래 규정대로 텐트아래가 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요.</p>
+    <p>캠퍼가 앱에서 취소하면 아래 규정대로 텐트아래가 알아서 환불해요. 사장님이 따로 하실 일은 없어요. 날짜는 입실일 기준이고, 주말은 금·토요일 밤과 공휴일 전날 밤이에요. 입실 시각이 지나면 캠퍼는 텐트아래 앱에서 취소할 수 없고 사장님께 바로 연락해요.</p>
     <p><b>비성수기</b></p>
     <table class="refund"><tr><th>취소한 날</th><th>평일</th><th>주말</th></tr>
       <tr><td>2일 전까지</td><td>전액</td><td>전액</td></tr>
       <tr><td>1일 전</td><td>90% 환불</td><td>80% 환불</td></tr>
-      <tr><td>당일</td><td>80% 환불</td><td>70% 환불</td></tr></table>
+      <tr><td>당일 (입실 시각 전)</td><td>80% 환불</td><td>70% 환불</td></tr></table>
     <p><b>성수기</b> (기본 7월 15일~8월 24일, 12월 20일~2월 20일)</p>
     <table class="refund"><tr><th>취소한 날</th><th>평일</th><th>주말</th></tr>
       <tr><td>10일 전까지</td><td>전액</td><td>전액</td></tr>
       <tr><td>7~9일 전</td><td>90% 환불</td><td>80% 환불</td></tr>
       <tr><td>5~6일 전</td><td>70% 환불</td><td>60% 환불</td></tr>
       <tr><td>2~4일 전</td><td>50% 환불</td><td>40% 환불</td></tr>
-      <tr><td>1일 전·당일</td><td>20% 환불</td><td>10% 환불</td></tr></table>
+      <tr><td>1일 전·당일 (입실 시각 전)</td><td>20% 환불</td><td>10% 환불</td></tr></table>
     <p>사장님이 바꿀 수 있는 건 두 가지예요. 사장님 페이지 <b>캠핑장·오픈</b> 탭의 <b>취소 규정</b>에서 "이용 3일 전까지 전액 환불"을 고르면 3일 전까지는 성수기라도 전액 돌려드리고, 그 뒤는 위 표와 같아요. 같은 탭의 <b>성수기</b> 칸에서 우리 캠핑장 성수기 날짜를 바꿀 수 있어요.</p>
     <p>사장님 사정으로 취소하거나 기상 특보로 취소되면 전액 환불돼요. 예약 계약은 캠핑장과 캠퍼 사이에 맺어지고, 텐트아래는 예약과 결제를 이어 드려요.</p></details>
   <details><summary>문의는 어디로 하나요?</summary>
