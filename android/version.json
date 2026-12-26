@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 160,
+    "versionCode": 161,
     "versionName": "0.2",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "갈림길 화살표·유턴 안내·터널 위치 고침, 원영 새 말, 펼친 폴드 화면, 새 버전 알림",
+    "note": "좁은 화면·큰 글자에서 안내 칸 문구가 한 글자로 줄던 것 고침, 안내 칸 거리 글자 크기 맞춤",
     "updated": "2026-12-26"
   },
   "undertent": {
