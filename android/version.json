@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 162,
+    "versionCode": 164,
     "versionName": "0.2",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "음성 호출 반응 빠르게, 듣기 시작·들었음·꺼짐 소리, 말하는 동안 받아쓴 글 바로 표시",
+    "note": "IC 근처 갈림길 방면 안내, 회전 바로 뒤 고가·지하차도 진입 미리 안내",
     "updated": "2026-12-27"
   },
   "undertent": {
