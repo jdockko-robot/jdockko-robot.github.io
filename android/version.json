@@ -1,0 +1,18 @@
+{
+  "krnavi": {
+    "versionCode": 150,
+    "versionName": "0.2",
+    "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
+    "size": "46MB",
+    "note": "",
+    "updated": "2026-12-21"
+  },
+  "undertent": {
+    "versionCode": 15,
+    "versionName": "0.2",
+    "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
+    "size": "30MB",
+    "note": "",
+    "updated": "2026-12-21"
+  }
+}
