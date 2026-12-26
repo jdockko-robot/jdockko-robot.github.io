@@ -1,11 +1,11 @@
 {
   "krnavi": {
-    "versionCode": 161,
+    "versionCode": 162,
     "versionName": "0.2",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "좁은 화면·큰 글자에서 안내 칸 문구가 한 글자로 줄던 것 고침, 안내 칸 거리 글자 크기 맞춤",
-    "updated": "2026-12-26"
+    "note": "음성 호출 반응 빠르게, 듣기 시작·들었음·꺼짐 소리, 말하는 동안 받아쓴 글 바로 표시",
+    "updated": "2026-12-27"
   },
   "undertent": {
     "versionCode": 28,
