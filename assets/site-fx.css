@@ -1,4 +1,4 @@
-/* 앱 소개 페이지 공통 꾸밈 (텐트아래 소개, 독고 드라이브).
+/* 앱 소개 페이지 공통 꾸밈 (텐트아래 소개, 독고드라이브).
    색은 페이지마다 :root 에서 --accent, --hero-*, --p1~--p6 를 정한다. */
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
