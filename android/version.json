@@ -8,11 +8,11 @@
     "updated": "2026-12-21"
   },
   "undertent": {
-    "versionCode": 15,
+    "versionCode": 28,
     "versionName": "0.2",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "30MB",
-    "note": "",
-    "updated": "2026-12-21"
+    "note": "안드로이드 13 이하에서 켜자마자 꺼지던 것 고침, 입실·퇴실 시간, 장박 신청, 새 버전 알림",
+    "updated": "2026-12-26"
   }
 }
