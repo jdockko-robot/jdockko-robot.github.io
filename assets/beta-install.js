@@ -21,7 +21,7 @@
       if (!v) return;
       document.querySelectorAll("[data-apk-info]").forEach(function (el) {
         var a = v[el.getAttribute("data-apk-info")];
-        if (a && a.versionCode) el.textContent = "버전 " + a.versionName + " (" + a.versionCode + ")" + (a.size ? " · " + a.size : "");
+        if (a && a.versionCode) el.textContent = "버전 " + (a.versionName ? a.versionName + " (" + a.versionCode + ")" : a.versionCode) + (a.size ? " · " + a.size : "");
       });
     }).catch(function () {});
     // 아이폰에서는 설치 파일을 받아도 못 쓰니 안드로이드용 주소·QR 페이지로 보낸다.

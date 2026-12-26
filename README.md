@@ -59,6 +59,7 @@ scripts/home-apk.sh undertent --test-release apk-test-1 # 임시 release 로 시
 
 - `android/version.json`: 앱별 versionCode·versionName·apk 주소·용량·바뀐 점 한 줄. 두 안드로이드 앱이 켤 때(하루 한 번) 읽어 내 버전보다 크면 '새 버전이 나왔어요' 창을 띄운다(Play 스토어로 깐 앱은 빼고). 그래서 apk 를 올린 **뒤에** 고친다.
 - 받기 페이지의 '버전 … · …MB' 줄은 `assets/android-apps.js` 로 먼저 그리고, 열린 뒤 `version.json` 을 읽어 맞춘다(`assets/beta-install.js`).
+- Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 달라서 여기서 받은 앱은 지우고 다시 설치해야 할 수 있다(Play 앱 서명은 구글 키, 홈페이지 apk 는 업로드 키). 반대로 Play 로 받은 앱 위에 여기 apk 를 덮어 깔 수도 없다.
 
 ## 단톡방·카톡에 붙이는 안내 문구
 
