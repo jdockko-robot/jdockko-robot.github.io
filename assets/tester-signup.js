@@ -20,7 +20,7 @@
           body: JSON.stringify({ email: email, apps: app === "both" ? ["dokgo", "tent"] : [app], agree: true, ut_hp: f.ut_hp.value }) })
           .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); })
           .then(function (r) {
-            if (r.ok) { say("신청했어요. 테스트가 열리면 이 Gmail로 참여 방법을 보내 드려요.", true); f.email.value = ""; }
+            if (r.ok) { say("신청했어요. 하루 안에 테스터 명단에 넣어 드릴게요. 그다음 아래 링크에서 ‘테스터 되기’를 눌러 주세요.", true); f.email.value = ""; }
             else say(r.status === 429 ? "잠시 뒤 다시 해 주세요." : (r.j.error || "신청하지 못했어요. 잠시 뒤 다시 해 주세요."));
           })
           .catch(function () { say("인터넷 연결을 확인하고 다시 해 주세요."); })

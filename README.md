@@ -16,7 +16,7 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 어느 기기에서 열든 '아이폰용 받기'와 '안드로이드용 받기'를 함께 보여 준다(지금 기기 것이 위). 자동으로 넘기지 않는다.
 
-| 한쪽에만 보낼 때 | 독고 드라이브 | 텐트아래 |
+| 한쪽에만 보낼 때 | 독고드라이브 | 텐트아래 |
 |---|---|---|
 | 안드로이드용 (받기 + 설치 3단계, TestFlight 로 안 넘어감) | https://jdockko-robot.github.io/dockko/android | https://jdockko-robot.github.io/tent/android |
 | 아이폰용 (버튼 두 개: ① TestFlight 설치 ② 앱 설치) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
@@ -25,13 +25,14 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 옛 철자 `/dokgo/`, `/dokgo/iphone/`, `/dokgo/android/`, `/dokgo/galaxy/` 는 `/dockko/…` 로 넘기는 작은 페이지다(이미 보낸 링크용, 지우지 않는다).
 홈(`/`) 순서: 앱 소개(`#apps`) → 앱 하나씩 받기(`#install`) → 두 앱 한 번에 받기(`#both`, /iphone·/android) → 후원 → 연락처.
 소개 페이지(`/krnavi/`, `/undertent/`) 순서: 소개 → 설치하기(`#install`) → 문의·약관. 받기 버튼은 `#install` 에만 두고 맨 위에는 그리로 내려가는 작은 '설치하기'만 둔다.
+안드로이드 테스터 신청 칸(`#tester`, 꾸밈 `assets/beta-install.css`, 보내기 `assets/tester-signup.js`)은 세 페이지의 `#install` 안에 한 번씩 둔다(홈은 자주 묻는 질문 앞, 기본 '둘 다'). 맨 위에는 '설치하기' 밑에 그리로 내려가는 작은 글 링크(`.tester-jump`)만 둔다. 신청자를 하루 안에 Play Console 비공개 테스트 명단에 넣고, 신청자는 칸 밑의 '테스터 되기' 링크(play.google.com/apps/testing/패키지)로 참여한다. 메일은 보내지 않는다.
 `#install` 은 아이폰 칸(1 TestFlight 깔기, 2 앱 깔기)과 안드로이드 칸을 나눈다. 폰에서는 다른 기기 칸이 버튼 하나로 줄어든다.
 
 짧은 주소의 아이폰용 받기 버튼과 모든 아이폰 QR 은 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
 
 | 앱 | 짧은 주소 | 아이폰 화면의 '앱 이름 깔기'가 여는 곳 |
 |---|---|---|
-| 독고 드라이브 | https://jdockko-robot.github.io/dockko | https://testflight.apple.com/join/8meCASGn |
+| 독고드라이브 | https://jdockko-robot.github.io/dockko | https://testflight.apple.com/join/8meCASGn |
 | 텐트아래 | https://jdockko-robot.github.io/tent | https://testflight.apple.com/join/KkTCuxxK |
 
 옛 주소 `/dokgo` 는 이미 보낸 링크가 있어 `/dockko` 로 넘기기만 한다(`dokgo/index.html`, 지우지 않는다).
@@ -63,20 +64,20 @@ scripts/home-apk.sh undertent --test-release apk-test-1 # 임시 release 로 시
 
 ## 단톡방·카톡에 붙이는 안내 문구
 
-독고 드라이브:
+독고드라이브:
 
 ```
-🚗 독고 드라이브 베타 (초대 코드 필요 없어요)
+🚗 독고드라이브 베타 (초대 코드 필요 없어요)
 
 [아이폰]
 아래 링크를 열고 버튼 두 개를 차례로 누르기 (카톡이면 오른쪽 아래 메뉴 → 'Safari로 열기' 먼저)
    https://jdockko-robot.github.io/dockko/iphone
 ① 'TestFlight 깔기' → 설치한 뒤 열지 말고 링크 화면으로 돌아오기
-② '독고 드라이브 깔기' → '수락', '설치'
-※ 코드를 넣으라는 화면이 나오면 닫고 '독고 드라이브 깔기'를 다시 누르기
+② '독고드라이브 깔기' → '수락', '설치'
+※ 코드를 넣으라는 화면이 나오면 닫고 '독고드라이브 깔기'를 다시 누르기
 
 [안드로이드 (갤럭시 등)]
-① 아래 링크 열기 → '독고 드라이브 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
+① 아래 링크 열기 → '독고드라이브 받기' (카톡이면 '인터넷 앱으로 열기' 먼저)
    https://jdockko-robot.github.io/dockko/android
 ② 받은 파일 '열기' → '설정' → '이 출처 허용' 켜기
 ③ '설치' 누르면 끝!

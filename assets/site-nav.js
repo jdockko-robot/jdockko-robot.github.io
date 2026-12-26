@@ -1,4 +1,4 @@
-// undertent.kr 이 텐트아래 소개를 프록시로 보여 줄 때, 홈페이지 쪽 메뉴(홈·독고 드라이브·후원·연락처, 로고)는
+// undertent.kr 이 텐트아래 소개를 프록시로 보여 줄 때, 홈페이지 쪽 메뉴(홈·독고드라이브·후원·연락처, 로고)는
 // 홈페이지 주소(github.io)로 보낸다. 텐트아래 링크(/undertent/, /tent/)는 undertent.kr 에 그대로 둔다. github.io 에서는 아무것도 바꾸지 않는다.
 (function () {
   if (!/(^|\.)undertent\.kr$/.test(location.hostname)) return;
