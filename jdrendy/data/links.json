@@ -573,7 +573,7 @@
        "coupang_price": 65300,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8509830366?itemId=24631827878",
-       "partners_url": null,
+       "partners_url": "https://www.coupang.com/vp/products/8509830366?itemId=24631827878",
        "blocked": "쿠팡 가격 급등으로 보류",
        "note": "동일 모델 CC-104. 12/21 33,900→65,300원으로 급등 상태 — 29CM 33,900원보다 비쌈",
        "evidence": "lowchart 8509830366-24631827878 (65,300원 로켓배송, 리뷰 304, 최저 33,900원·3주 평균 42,871원)"
