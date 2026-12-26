@@ -13,7 +13,7 @@ window.UT_BIZ = {
   address: "경기도 고양시 일산동구 고봉로531번길 115-9, 5동 4층 401호(성석동, 헤리티지)", // 사업장 주소 (신고증 그대로)
   phone: "010-9864-1380",             // 고객센터 전화 (대표 휴대폰). 비우면 안 보인다
   email: "taketime.jd@gmail.com",
-  kakao: "https://pf.kakao.com/_TqKDX/chat",
+  kakao: "https://pf.kakao.com/_cxlTkX/chat",
   // 공정위 사업자정보 공개 페이지 (사업자정보 확인)
   ftc: "https://www.ftc.go.kr/bizCommPop.do?wrkr_no=5870802966",
 };
