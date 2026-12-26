@@ -55,11 +55,11 @@ KRNAVI_DIR=<독고 안드로이드 브랜치 폴더> scripts/home-apk.sh krnavi 
 scripts/home-apk.sh undertent --test-release apk-test-1 # 임시 release 로 시험만 (진짜 android 는 그대로)
 ```
 
-스크립트가 하는 일: arm64 전용 release 빌드(서명은 앱 저장소 설정 그대로) → 검사(패키지, versionCode 가 지금 판보다 큼, arm64 전용, debuggable 아님, 서명 인증서가 지금 판과 같음) → `android` release 에 덮어 올림 → 올린 주소에서 다시 받아 sha256·versionCode(aapt2) 확인 → 이 저장소 `android/version.json`·`assets/android-apps.js` 를 고쳐 PR.
+스크립트가 하는 일: arm64 전용 release 빌드(서명은 앱 저장소 설정 그대로) → 검사(패키지, versionCode 가 지금 판보다 큼, arm64 전용, debuggable 아님, 서명 인증서가 지금 판과 같음) → `android` release 에 임시 이름으로 올려 받아 보고, 옛 파일을 지우고 이름을 바꿈(실패하면 옛 apk 로 되돌림) → 받기 주소에서 다시 받아 sha256·versionCode(aapt2) 확인 → 이 저장소 `android/version.json`·`assets/android-apps.js` 를 고쳐 PR.
 
 - `android/version.json`: 앱별 versionCode·versionName·apk 주소·용량·바뀐 점 한 줄. 두 안드로이드 앱이 켤 때(하루 한 번) 읽어 내 버전보다 크면 '새 버전이 나왔어요' 창을 띄운다(Play 스토어로 깐 앱은 빼고). 그래서 apk 를 올린 **뒤에** 고친다.
 - 받기 페이지의 '버전 … · …MB' 줄은 `assets/android-apps.js` 로 먼저 그리고, 열린 뒤 `version.json` 을 읽어 맞춘다(`assets/beta-install.js`).
-- Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. 서명이 달라서 여기서 받은 앱은 지우고 다시 설치해야 할 수 있다(Play 앱 서명은 구글 키, 홈페이지 apk 는 업로드 키). 반대로 Play 로 받은 앱 위에 여기 apk 를 덮어 깔 수도 없다.
+- Play 스토어에 나오면 버튼 주소를 스토어로 바꾼다. Play 앱 서명은 구글 키라 여기서 받은 앱과 서로 덮어 깔 수 없다(받기 안내 밑 한 줄이 그 안내).
 
 ## 단톡방·카톡에 붙이는 안내 문구
 
