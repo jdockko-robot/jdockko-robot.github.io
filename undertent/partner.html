@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>캠지기 베타 파트너 모집 - 텐트아래 캠핑장 입점</title>
-<meta name="description" content="텐트아래 캠핑 앱에 함께할 캠핑장 사장님(캠지기)을 찾아요. 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 0%, 그다음 3개월 3%, 그 뒤 5%(부가세 별도). 추천 노출 혜택도 드려요. 장박은 계속 무료예요.">
+<title>캠핑장 사장님 입점 모집 - 텐트아래</title>
+<meta name="description" content="텐트아래 캠핑 앱에 함께할 캠핑장 사장님을 찾아요. 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 0%, 그다음 3개월 3%, 그 뒤 5%(부가세 별도). 추천 노출 혜택도 드려요. 장박은 계속 무료예요.">
 <link rel="canonical" href="https://undertent.kr/undertent/partner.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="텐트아래">
-<meta property="og:title" content="캠지기 베타 파트너 모집 - 텐트아래">
+<meta property="og:title" content="캠핑장 사장님 입점 모집 - 텐트아래">
 <meta property="og:description" content="장박은 계속 무료. 베타 기간 앱 노출 무료, 정식 출시 후 3개월 예약 수수료 무료, 추천 노출 혜택">
 <meta property="og:url" content="https://undertent.kr/undertent/partner.html">
 <meta property="og:image" content="https://undertent.kr/assets/undertent-og.jpg">
@@ -111,6 +111,14 @@
   @media (max-width:520px) { .todo { grid-template-columns:1fr; } }
   .todo .time { position:absolute; top:18px; right:16px; font-size:12px; font-weight:800; color:var(--c); background:color-mix(in srgb, var(--c) 14%, var(--card)); padding:2px 10px; border-radius:999px; }
   .todo .card { position:relative; padding-top:20px; border-top:4px solid var(--c); }
+  #form, #faq, #contact, #apply, #todo { scroll-margin-top:80px; }   /* 위 메뉴 줄에 제목이 가리지 않게 (교차 검토 12-26) */
+  .formprev { margin-top:14px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .fp-head h3 { margin:0 0 4px; font-size:18px; } .fp-head h3 small { font-size:13px; font-weight:700; color:var(--ember); margin-left:6px; }
+  .fp-head p { margin:0; color:var(--sub); font-size:15px; }
+  .fp-list { counter-reset:f; list-style:none; margin:14px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; }
+  .fp-list li { counter-increment:f; background:var(--bg); border-radius:12px; padding:12px 14px; font-size:14px; color:var(--sub); }
+  .fp-list li b { display:block; color:var(--text); font-size:15px; } .fp-list li b::before { content:counter(f) ". "; color:var(--ember); }
+  .fp-same { margin:14px 0 0; padding:12px 14px; border-radius:12px; background:var(--green-soft); font-size:15px; color:var(--text); }
   .todo .card::before { counter-increment:t; content:"0" counter(t); display:block; font-size:30px; font-weight:900; color:var(--c); line-height:1; margin-bottom:10px; letter-spacing:-0.02em; }
 
 
@@ -164,6 +172,7 @@
   .vis-login .bar i { width:9px; height:9px; border-radius:50%; background:var(--line); }
   .vis-login .bar span { margin-left:8px; font-weight:700; }
   .vis-login .body { padding:28px 0 6px; text-align:center; }
+  .nbtn { display:block; width:max-content; margin:8px auto 0; background:#03c75a; color:#fff; font-weight:800; padding:12px 28px; border-radius:12px; }
   .kbtn { display:inline-block; background:#fee500; color:#191919; font-weight:800; padding:12px 28px; border-radius:12px; }
   .ok { margin-top:16px; font-weight:800; color:var(--c); }
 
@@ -212,7 +221,6 @@
   .long .zero { font-size:clamp(72px,21vw,112px); font-weight:900; line-height:1.1; letter-spacing:-0.04em; color:#ffd877; white-space:nowrap; } .long .zero small { font-size:.42em; letter-spacing:-0.01em; margin-left:4px; }
   .long p { margin:8px 0 0; font-size:17px; color:#e3ece5; } .long p b { color:#fff; }
   @media (min-width:780px) { .long { grid-template-columns:auto 1fr; padding:34px 40px; } }
-  [data-count] { font-variant-numeric:tabular-nums; }
 </style>
 </head>
 <body>
@@ -226,7 +234,7 @@
         <a href="/undertent/" aria-current="page">텐트아래</a><button type="button" class="sn-toggle" aria-expanded="false" aria-controls="sn-undertent" aria-label="텐트아래 하위 메뉴 열기"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="sn-sub" id="sn-undertent"><div class="sn-sub-in">
           <a href="/undertent/">텐트아래 소개</a>
-          <a href="/undertent/partner.html" aria-current="page">캠지기 신청하기</a>
+          <a href="/undertent/partner.html" aria-current="page">사장님 입점 신청</a>
         </div></div>
       </div>
       <a href="/#support">후원</a>
@@ -241,14 +249,14 @@
     <div class="stars" aria-hidden="true"></div>
     <div class="hero-in">
       <div>
-        <span class="eyebrow">🔥 캠지기 베타 파트너 모집 중</span>
+        <span class="eyebrow">🔥 사장님 입점 모집 중</span>
         <h1>캠퍼가 만든 캠핑 앱에<br><em>사장님 캠핑장</em>을 올려 주세요</h1>
-        <p class="lead">텐트아래는 캠핑장 찾기부터 예약, 등유 최저가, 캠핑 장터까지 모은 캠핑 앱이에요. 앱에서 바로 예약받을 캠핑장 사장님(캠지기)을 먼저 모시고 있어요. 등록만 해 두면 앱이 손님을 데려다 드리고, 복잡한 건 저희가 할게요.</p>
+        <p class="lead">텐트아래는 캠핑장 찾기부터 예약, 등유 최저가, 캠핑 장터까지 모은 캠핑 앱이에요. 앱에서 바로 예약받을 캠핑장 사장님을 먼저 모시고 있어요. 등록만 해 두면 앱이 손님을 데려다 드리고, 복잡한 건 저희가 할게요.</p>
         <div class="btns">
           <a class="btn primary js-apply" href="/partner/">입점 신청하기</a>
           <a class="btn ghost js-kakao-hero" href="#contact">문의하기</a>
         </div>
-        <p class="note">카카오로 로그인한 뒤 한 화면에서 5~10분이면 끝나요.</p>
+        <p class="note">카카오나 네이버로 로그인하고 5분이면 신청이 끝나요. <a href="#form">무엇을 적는지 먼저 보기</a></p>
       </div>
       <img class="phone" src="/assets/undertent-home.jpg" alt="텐트아래 앱 홈 화면" width="723" height="1568">
     </div>
@@ -260,10 +268,10 @@
   </section>
 
   <div class="facts">
-    <div class="fact c-mint"><b><span data-count="3000">3,000</span>+곳</b><span>앱에 담긴 전국 캠핑장</span></div>
-    <div class="fact c-ember"><b><span data-count="0" data-from="100000">0</span>원</b><span>입점비·월 이용료</span></div>
+    <div class="fact c-mint"><b>3,000+곳</b><span>앱에 담긴 전국 캠핑장</span></div>
+    <div class="fact c-ember"><b>0원</b><span>입점비·월 이용료</span></div>
     <div class="fact c-lake"><b>없음</b><span>독점 계약</span></div>
-    <div class="fact c-sun"><b><span data-count="10">10</span>분</b><span>입점 신청</span></div>
+    <div class="fact c-sun"><b>5분</b><span>입점 신청서 적기</span></div>
   </div>
 
   <section class="long" id="long" aria-labelledby="long-title">
@@ -274,7 +282,7 @@
     </div>
   </section>
 
-  <span class="kicker" id="benefits">BETA PARTNER</span>
+  <span class="kicker" id="benefits">BETA</span>
   <h2>지금 함께하면 받는 혜택</h2>
   <div class="perks">
     <div class="perk p1">
@@ -315,10 +323,21 @@
   <span class="kicker" id="todo">EASY</span>
   <h2>사장님이 하실 일은 이게 다예요</h2>
   <div class="grid todo">
-    <div class="card c-ember"><span class="time">5~10분</span><h3>입점 신청</h3><p>카카오로 로그인하고 한 화면에서 끝나요. 사업자등록증, 야영장 등록증, 정산 받을 통장 사본을 휴대폰으로 찍어 두면 빨라요. 캠핑장 사진은 10장까지 올려요.</p></div>
-    <div class="card c-sun"><span class="time">보통 1~2일</span><h3>승인은 저희가</h3><p>서류와 내용은 텐트아래가 확인해요. 빠진 게 있으면 무엇을 고치면 되는지 알려 드려요.</p></div>
-    <div class="card c-lake"><span class="time">한 번만</span><h3>사이트·요금 등록</h3><p>사장님 페이지에서 사이트와 요금, 예약 오픈 일정을 한 번 정해 두면 돼요. 다른 곳에서 이미 예약이 있는 날은 달력에서 마감해 두면 돼요.</p></div>
-    <div class="card c-mint"><span class="time">바로</span><h3>판매 시작, 예약 받기</h3><p>"판매 시작하기"를 누르면 텐트아래 앱에 예약 버튼이 생겨요. 결제와 환불은 텐트아래가 맡고, 예약과 정산은 사장님 페이지에서 보시면 돼요. 정산을 받으려면 토스페이먼츠 본인 확인을 한 번 해 주세요.</p></div>
+    <div class="card c-ember"><span class="time">5분</span><h3>입점 신청</h3><p>카카오나 네이버로 로그인하고 사업자 정보, 정산 계좌, 서류 사진 3장(사업자등록증·야영장 등록증·통장 사본)을 올려요. 서류는 휴대폰으로 찍으면 돼요.</p></div>
+    <div class="card c-sun"><span class="time">보통 1~2일</span><h3>검토는 저희가</h3><p>서류를 보고 캠핑장 대표번호로 확인 전화를 한 번 드려요. 빠진 게 있으면 무엇을 고치면 되는지 알려 드려요.</p></div>
+    <div class="card c-lake"><span class="time">승인 뒤 한 번</span><h3>캠핑장 꾸미기</h3><p>사장님 페이지 체크 목록을 따라 캠핑장 사진, 사이트·요금, 예약 여는 날, 입실·퇴실 시간을 하나씩 넣어요. 다른 곳에서 이미 예약이 있는 날은 달력에서 마감해 두면 돼요.</p></div>
+    <div class="card c-mint"><span class="time">바로</span><h3>예약 받기</h3><p>"텐트아래 앱에서 예약 받기 시작"을 누르면 텐트아래 앱 캠핑장 화면에 예약 버튼이 생겨요. 결제와 환불은 텐트아래가 맡고, 예약과 정산은 사장님 페이지에서 보시면 돼요. 정산을 받으려면 토스페이먼츠 본인 확인을 한 번 해 주세요.</p></div>
+  </div>
+
+  <div class="formprev" id="form">
+    <div class="fp-head"><h3>신청서에 적는 것 <small>로그인하기 전에 미리 보세요</small></h3><p>서류 사진 3장만 미리 찍어 두면 5분이면 끝나요. 적던 글은 저절로 저장돼요(사진은 다시 골라 주세요).</p></div>
+    <ol class="fp-list">
+      <li><b>캠핑장과 사업자 정보</b><span>텐트아래 앱에 있는 우리 캠핑장 고르기, 상호, 대표자 이름, 사업자등록번호, 개업일, 휴대폰, 이메일</span></li>
+      <li><b>정산 계좌</b><span>은행, 예금주, 계좌번호 (예약 금액을 받을 통장)</span></li>
+      <li><b>서류 사진 3장</b><span>사업자등록증, 야영장 등록증, 통장 사본</span></li>
+      <li><b>확인하고 보내기</b><span>적은 내용을 한 번 보고 조건에 동의하면 끝</span></li>
+    </ol>
+    <p class="fp-same"><b>텐트아래 앱에 우리 캠핑장이 벌써 있어도 괜찮아요.</b> 신청서 첫 칸에서 우리 캠핑장을 골라 주세요. 새로 하나 더 생기지 않고, 확인 전화 뒤 사장님 캠핑장으로 이어 드려요. 그동안 쌓인 후기·찜·기다리는 손님도 그대로예요.</p>
   </div>
 
   <span class="kicker" id="manage">SO EASY</span>
@@ -327,17 +346,17 @@
   <div class="focus">
 
     <div class="fi c-lake">
-      <div class="fi-text"><span class="fi-no">01</span><h3>설치 없이,<br>카카오 로그인 한 번</h3><p>프로그램을 깔 필요가 없어요. 휴대폰이나 컴퓨터 인터넷 창에서 카카오로 로그인하면 사장님 페이지가 바로 열려요.</p></div>
+      <div class="fi-text"><span class="fi-no">01</span><h3>설치 없이,<br>카카오·네이버 로그인 한 번</h3><p>프로그램을 깔 필요가 없어요. 휴대폰이나 컴퓨터 인터넷 창에서 카카오나 네이버로 로그인하면 사장님 페이지가 바로 열려요.</p></div>
       <div class="fi-vis vis-login" aria-hidden="true">
-        <div class="bar"><i></i><i></i><i></i><span>텐트아래 사장님 페이지</span></div>
-        <div class="body"><div class="kbtn">카카오로 시작하기</div><div class="ok">✓ 로그인 완료 · 오늘 예약 3건</div></div>
+        <div class="bar"><i></i><i></i><i></i><span>텐트아래 사장님 페이지</span><span class="ex" style="margin-left:auto">그림 예시</span></div>
+        <div class="body"><div class="kbtn">카카오로 시작하기</div><div class="nbtn">네이버로 시작하기</div><div class="ok">✓ 로그인 완료 · 오늘 예약 3건</div></div>
       </div>
     </div>
 
     <div class="fi c-ember">
       <div class="fi-text"><span class="fi-no">02</span><h3>이미 예약이 있는 날은<br>눌러서 마감</h3><p>전화나 다른 예약 사이트로 이미 예약이 있는 날은 달력에서 날짜를 한 번 누르면 마감돼요. 텐트아래에서는 그 날 예약을 받지 않아서 겹칠 일이 없어요.</p></div>
       <div class="fi-vis vis-block" aria-hidden="true">
-        <div class="cal-head">1월 · A3 사이트</div>
+        <div class="cal-head">1월 · A3 사이트 <span class="ex">그림 예시</span></div>
         <div class="cal"><i style="--i:0">12</i><i style="--i:1">13</i><i style="--i:2">14</i><i style="--i:3">15</i><i style="--i:4">16</i><i style="--i:5">17</i><i style="--i:6">18</i><i style="--i:7">19</i><i style="--i:8">20</i><i style="--i:9">21</i><i style="--i:10">22</i><i style="--i:11">23</i><i style="--i:12">24</i><i style="--i:13">25</i></div>
         <div class="tip">한 번 누르면 마감, 다시 누르면 열려요</div>
       </div>
@@ -346,7 +365,7 @@
     <div class="fi c-mint">
       <div class="fi-text"><span class="fi-no">03</span><h3>예약 오픈은<br>정해 둔 시간에 자동으로</h3><p>"매월 1일 10시에 다음 달 예약 오픈"처럼 한 번 정해 두면, 그 시간에 저절로 예약이 열려요. 매달 들어와서 열 필요가 없어요.</p></div>
       <div class="fi-vis vis-open" aria-hidden="true">
-        <div class="cal-head">2월 예약 · 1월 1일 10:00 자동 오픈</div>
+        <div class="cal-head">2월 예약 · 1월 1일 10:00 자동 오픈 <span class="ex">그림 예시</span></div>
         <div class="cal"><i style="--i:0">1</i><i style="--i:1">2</i><i style="--i:2">3</i><i style="--i:3">4</i><i style="--i:4">5</i><i style="--i:5">6</i><i style="--i:6">7</i><i style="--i:7">8</i><i style="--i:8">9</i><i style="--i:9">10</i><i style="--i:10">11</i><i style="--i:11">12</i><i style="--i:12">13</i><i style="--i:13">14</i><i style="--i:14">15</i><i style="--i:15">16</i><i style="--i:16">17</i><i style="--i:17">18</i><i style="--i:18">19</i><i style="--i:19">20</i><i style="--i:20">21</i></div>
         <div class="tip">⏰ 10:00 자동으로 열렸어요</div>
       </div>
@@ -355,9 +374,10 @@
     <div class="fi c-sun">
       <div class="fi-text"><span class="fi-no">04</span><h3>결제·취소·환불은<br>텐트아래가 알아서</h3><p>캠퍼가 카드로 결제하고, 취소하면 규정대로 텐트아래가 자동으로 환불해요. 사장님이 계산하거나 돌려줄 일이 없어요.</p></div>
       <div class="fi-vis vis-refund" aria-hidden="true">
+        <div class="cal-head" style="margin:0">비성수기 평일 취소 <span class="ex">그림 예시</span></div>
         <div class="row"><span>취소 요청</span><b>평일 · 1일 전</b></div>
         <div class="prog"><i></i></div>
-        <div class="row done"><span>자동 환불</span><b><span data-count="90">90</span>% 완료 ✓</b></div>
+        <div class="row done"><span>자동 환불</span><b>90% 환불 완료 ✓</b></div>
       </div>
     </div>
 
@@ -366,8 +386,8 @@
       <div class="fi-vis vis-settle" aria-hidden="true">
         <div class="cal-head">월별 합계 <span class="ex">그림 예시</span></div>
         <div class="bars"><i style="--h:38%;--i:0"><em>9월</em></i><i style="--h:52%;--i:1"><em>10월</em></i><i style="--h:47%;--i:2"><em>11월</em></i><i style="--h:68%;--i:3"><em>12월</em></i><i style="--h:79%;--i:4"><em>1월</em></i><i style="--h:100%;--i:5"><em>2월</em></i></div>
-        <div class="sum"><span>이번 달 받을 돈</span><b><span data-count="12640000">12,640,000</span>원</b></div>
-        <div class="up">▲ <span data-count="27">27</span>% <small>지난달보다</small></div>
+        <div class="sum"><span>이번 달 받을 돈</span><b>12,640,000원</b></div>
+        <div class="up">▲ 27% <small>지난달보다</small></div>
       </div>
     </div>
 
@@ -380,9 +400,9 @@
     <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div><div><h3>이미 예약이 있는 날 마감</h3><p>전화·현장·다른 예약 사이트로 이미 예약이 있는 날은 달력에서 눌러 마감해요. 다시 누르면 열려요.</p></div></div>
     <div class="card feat"><div class="ic c-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l3 10 3-8 2 0 3 8 3-10M3 11h18M3 14h18"/></svg></div><div><h3>사이트·요금 설정</h3><p>평일·주말·성수기 요금, 인원·차량 추가 요금, 사이트별 사진을 정해요. 비슷한 사이트 열 개는 "A1-A10"처럼 한 줄로 만들어요.</p></div></div>
     <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>예약 자동 오픈</h3><p>"이 날짜까지 오픈"이나 "매월 1일 10시에 다음 달 오픈" 같은 규칙을 정해 두면 그 시간에 저절로 열려요.</p></div></div>
-    <div class="card feat"><div class="ic c-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진 10장을 언제든 고쳐요. 바로 앱에 나가요.</p></div></div>
+    <div class="card feat"><div class="ic c-mint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div><h3>캠핑장 소개·사진</h3><p>소개 글, 이용 규칙, 입실·퇴실 시간, 반려동물, 사진을 언제든 고쳐요. 바로 앱에 나가요.</p></div></div>
     <div class="card feat"><div class="ic c-lake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>정산</h3><p>예약마다 퇴실 7일 뒤에 받을 돈을 보내 드려요. 매출, 환불, 수수료는 달마다 묶어서도 보여 줘요.</p></div></div>
-    <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><div><h3>판매 켜고 끄기</h3><p>"판매 시작하기"와 "판매 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div></div>
+    <div class="card feat"><div class="ic c-ember"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><div><h3>예약 받기 켜고 끄기</h3><p>"텐트아래 앱에서 예약 받기 시작"과 "예약 잠시 멈추기" 버튼 하나로 앱 예약을 열고 닫아요.</p></div></div>
     <div class="card feat"><div class="ic c-plum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><div><h3>새 예약·취소 알림</h3><p>새 예약이 들어오거나 손님이 취소하면 입점 때 적은 메일로 알려 드려요. 텐트아래 앱에 같은 계정으로 로그인하고 알림을 켜 두면 휴대폰 알림도 와요.</p></div></div>
   </div>
 
@@ -396,6 +416,8 @@
     <p>퇴실일 기준이에요. 부가세는 따로이고, 카드 결제 수수료(3.4% + 부가세)도 따로예요. <b>장박은 계속 수수료 0원</b>이에요. 독점 계약이 없어서 언제든 그만둘 수 있어요.</p></details>
   <details><summary>장박은 언제부터 받나요?</summary>
     <p>장박 신청 기능은 지금 만들고 있어요. 먼저 입점해 두시면 열리는 날 바로 쓰실 수 있어요. 장박은 계속 무료이고, 요금은 사장님이 손님에게 직접 받아요.</p></details>
+  <details><summary>텐트아래 앱에 우리 캠핑장이 벌써 있어요. 하나 더 생기나요?</summary>
+    <p>아니요, 하나 더 생기지 않아요. 신청서 첫 칸 '캠핑장 찾기'에서 우리 캠핑장 이름이나 주소로 찾아 골라 주세요. 서류를 보고 캠핑장 대표번호로 확인 전화를 한 번 드린 뒤, 그 캠핑장을 사장님 캠핑장으로 이어 드려요. 그동안 쌓인 후기·찜·기다리는 손님도 그대로 이어져요. 찾지 못하면 비워 두고 보내 주세요. 저희가 찾아서 이어 드려요.</p></details>
   <details><summary>지금 쓰는 예약 플랫폼과 같이 써도 되나요?</summary>
     <p>네, 같이 쓰셔도 돼요. 앱에 내놓을 사이트만 골라서 올릴 수 있고, 다른 곳이나 전화로 이미 예약이 있는 날은 사장님 페이지 달력에서 마감해 두면 텐트아래에서는 예약을 받지 않아요. 겹치지 않게 사이트를 나눠서 올리는 방법도 있어요.</p></details>
   <details><summary>정산은 어떻게 하나요?</summary>
@@ -417,12 +439,12 @@
     <p>사장님이 바꿀 수 있는 건 두 가지예요. 사장님 페이지 <b>캠핑장·오픈</b> 탭의 <b>취소 규정</b>에서 "이용 3일 전까지 전액 환불"을 고르면 3일 전까지는 성수기라도 전액 돌려드리고, 그 뒤는 위 표와 같아요. 같은 탭의 <b>성수기</b> 칸에서 우리 캠핑장 성수기 날짜를 바꿀 수 있어요.</p>
     <p>사장님 사정으로 취소하거나 기상 특보로 취소되면 전액 환불돼요. 예약 계약은 캠핑장과 캠퍼 사이에 맺어지고, 텐트아래는 예약과 결제를 이어 드려요.</p></details>
   <details><summary>문의는 어디로 하나요?</summary>
-    <p>카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 다른 사장님과 같이 들어가는 단톡방은 없어서 알림이 쌓일 일도 없어요. 채널이 열리기 전에는 메일로 보내 주세요.</p></details>
+    <p>카카오톡 채널 1:1 채팅으로 편하게 물어보세요. 다른 사장님과 같이 들어가는 단톡방은 없어서 알림이 쌓일 일도 없어요. 메일로 보내 주셔도 돼요.</p></details>
 
   <div class="cta" id="apply">
     <svg class="fire" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1.2 4.2 6 5.6 6 11a6 6 0 0 1-12 0c0-3.4 2.2-4.8 2.4-8 2.2 1.2 3.4 3.6 3.4 3.6S13.3 6 12 2.5z" fill="#f28a4e"/><path d="M12 11c.6 2 3 2.7 3 5.2a3 3 0 0 1-6 0c0-1.6 1-2.3 1.2-3.8 1 .6 1.7 1.8 1.7 1.8s.6-1.6.1-3.2z" fill="#ffd877"/></svg>
     <h2>준비되셨으면 입점 신청하기</h2>
-    <p>5~10분이면 끝나요. 카카오로 로그인한 뒤 한 화면에서 해요.</p>
+    <p>카카오나 네이버로 로그인하고 5분이면 끝나요. 사진과 요금은 승인된 뒤에 천천히 넣으면 돼요.</p>
     <a class="btn primary js-apply" href="/partner/">입점 신청하기</a>
   </div>
 
@@ -431,7 +453,7 @@
     <p class="js-contact-text">카카오톡 채널은 곧 열려요. 그 전에는 메일로 편하게 물어봐 주세요.</p>
     <div class="ask-row">
       <a class="btn kakao js-kakao" href="#contact">카카오톡으로 문의하기</a>
-      <a class="mail-link js-mail" href="mailto:taketime.jd@gmail.com?subject=%5B%ED%85%90%ED%8A%B8%EC%95%84%EB%9E%98%20%EC%BA%A0%EC%A7%80%EA%B8%B0%5D%20%EB%AC%B8%EC%9D%98">메일 보내기</a>
+      <a class="mail-link js-mail" href="mailto:taketime.jd@gmail.com?subject=%5B%ED%85%90%ED%8A%B8%EC%95%84%EB%9E%98%20%EC%82%AC%EC%9E%A5%EB%8B%98%5D%20%EB%AC%B8%EC%9D%98">메일 보내기</a>
     </div>
   </div>
 
@@ -459,7 +481,7 @@
   })();
 </script>
 <script>
-  // 내리면서 하나씩 보이기, 숫자 세기, 집중 칸 켜기
+  // 내리면서 하나씩 보이기, 집중 칸 켜기
   (function () {
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!("IntersectionObserver" in window) || still) return;
@@ -481,28 +503,8 @@
     }, { rootMargin: "0px 0px -8% 0px" });
     document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
 
-    function count(el) {
-      var to = +el.dataset.count, from = +(el.dataset.from || 0), t0 = null, dur = to > 1000 || from > 1000 ? 1600 : 1100;
-      function step(t) {
-        if (!t0) t0 = t;
-        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-        el.textContent = Math.round(from + (to - from) * e).toLocaleString("ko-KR");
-        if (k < 1) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    }
-    var cio = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        cio.unobserve(e.target);
-        var fi = e.target.closest(".fi");
-        setTimeout(function () { count(e.target); }, fi ? 900 : 150);
-      });
-    }, { threshold: 0.6 });
-    document.querySelectorAll("[data-count]").forEach(function (el) {
-      el.textContent = (+(el.dataset.from || 0)).toLocaleString("ko-KR");
-      cio.observe(el);
-    });
+    // 숫자는 세지 않는다: 세는 동안 0원이 큰 숫자로 보이거나, 빨리 내리면 0% 로 멈춰 보였다(오너 리포트 12-26).
+    // 숫자는 처음부터 마지막 값 그대로 두고, 막대·진행 띠 같은 그림만 움직인다. (site-fx.js 와 같은 규칙)
 
     // 화면 가운데 들어온 칸에 집중
     var fio = new IntersectionObserver(function (es) {
