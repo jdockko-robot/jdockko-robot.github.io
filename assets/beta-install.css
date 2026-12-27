@@ -169,10 +169,27 @@ html.bi-dev-android .bi-ask { display: none; }
 .tester-form .t-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .tester-form button { min-height: 52px; border: 0; border-radius: 14px; background: var(--app, #12b59a); color: #fff; font: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
 .tester-form button:disabled { opacity: .6; cursor: default; }
+/* 신청 결과: 단추 바로 아래 색 상자. 작은 글자만으로는 휴대폰에서 못 보고 지나쳤다(12-28 오너) */
 .tester-msg:empty { display: none; }
-.tester-msg { margin: 0; font-size: 15px; font-weight: 700; }
-.tester-msg.ok { color: #12a06a; }
-.tester-msg.err { color: #d9443a; }
+.tester-msg { margin: 0; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); border-left-width: 6px; background: var(--card); display: grid; gap: 4px; font-size: 15px; line-height: 1.55; scroll-margin: 90px 0; outline: none; }
+.tester-msg .t-msg-title { font-size: 17px; font-weight: 900; line-height: 1.35; }
+.tester-msg .t-msg-body { font-weight: 500; color: var(--text); }
+.tester-msg.ok { border-color: #16a06a; background: color-mix(in srgb, #16a06a 12%, var(--card)); }
+.tester-msg.ok .t-msg-title { color: #0b7a4f; }
+.tester-msg.info { border-color: #2f74d0; background: color-mix(in srgb, #2f74d0 11%, var(--card)); }
+.tester-msg.info .t-msg-title { color: #1d5bb0; }
+.tester-msg.err { border-color: #d9443a; background: color-mix(in srgb, #d9443a 10%, var(--card)); }
+.tester-msg.err .t-msg-title { color: #b8322a; }
+.tester-msg.wait { border-style: dashed; color: var(--sub); }
+.tester-msg.wait .t-msg-body { color: var(--sub); }
+.tester-msg.ok, .tester-msg.info, .tester-msg.err { animation: t-msg-in .35s ease-out; }
+@keyframes t-msg-in { from { transform: scale(.97); opacity: .4; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .tester-msg { animation: none !important; } }
+@media (prefers-color-scheme: dark) {
+  .tester-msg.ok .t-msg-title { color: #5fd8a2; }
+  .tester-msg.info .t-msg-title { color: #8cb8f2; }
+  .tester-msg.err .t-msg-title { color: #ff8a80; }
+}
 @media (prefers-color-scheme: dark) { .card.tester { --app-fg: color-mix(in srgb, var(--app, #12b59a) 55%, #fff); } }
 .tester .t-kicker { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--app, #12b59a) 14%, var(--card)); color: var(--app-fg); font-size: 13px; font-weight: 800; }
 .tester .t-why { margin: 0 0 12px; padding-left: 20px; font-size: 15px; line-height: 1.6; }
