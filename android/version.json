@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 171,
+    "versionCode": 172,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "어두운 화면 가독성 개선, 카드·바탕 색 아이폰처럼, 설정 > 화면 스타일",
+    "note": "충전 칸 완속·고속·슈퍼차저 한 줄, 슈퍼차저 가까운 10곳, 칸 바꾸면 지도 다시 맞춤, 검색창 누르면 목적지·즐겨찾기·최근",
     "updated": "2026-12-28"
   },
   "undertent": {
