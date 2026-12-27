@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 168,
+    "versionCode": 166,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "주차 지도 현 위치로·자동 다시 찾기, 요금 제보 확인·요금이 달라요, 떠 있는 작은 카드와 차 블루투스 안내 소리",
+    "note": "앱이 꺼져 있을 때 출발 감지 기능을 뺐어요(앱을 켜 두면 그대로 돼요)",
     "updated": "2026-12-27"
   },
   "undertent": {
