@@ -8,11 +8,11 @@
     "updated": "2026-12-27"
   },
   "undertent": {
-    "versionCode": 30,
+    "versionCode": 31,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "짐 챙기기: 코베아 같은 버너는 '부엌' 묶음으로, 떠날 방식·내 장비 쓰는 곳에 차박",
+    "note": "아이패드·사진 기본 그림 정리, 짐 챙기기 코베아 버너는 '부엌'으로, 차박",
     "updated": "2026-12-27"
   }
 }
