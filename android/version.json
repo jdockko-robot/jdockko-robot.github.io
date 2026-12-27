@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 165,
+    "versionCode": 166,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "정식 버전 1.0: 이름 독고드라이브, 갈림길·IC 방면 안내, 광고는 3분 넘게 멈춰 있을 때만",
+    "note": "앱이 꺼져 있을 때 출발 감지 기능을 뺐어요(앱을 켜 두면 그대로 돼요)",
     "updated": "2026-12-27"
   },
   "undertent": {
