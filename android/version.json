@@ -8,11 +8,11 @@
     "updated": "2026-12-27"
   },
   "undertent": {
-    "versionCode": 29,
+    "versionCode": 30,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "정식 1.0: 받은 알림 띠, 처음 광고 카드 빨리, 짐 챙기기 자동 묶음, 아이패드 빈 화면, 빠진 캠핑장",
+    "note": "짐 챙기기: 코베아 같은 버너는 '부엌' 묶음으로, 떠날 방식·내 장비 쓰는 곳에 차박",
     "updated": "2026-12-27"
   }
 }
