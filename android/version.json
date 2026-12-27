@@ -1,11 +1,11 @@
 {
   "krnavi": {
-    "versionCode": 170,
+    "versionCode": 171,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "안내 목소리가 기본 목소리로 바뀌는 일 줄임, 전기차 충전소 찾기",
-    "updated": "2026-12-27"
+    "note": "어두운 화면 가독성 개선, 카드·바탕 색 아이폰처럼, 설정 > 화면 스타일",
+    "updated": "2026-12-28"
   },
   "undertent": {
     "versionCode": 32,
