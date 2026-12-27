@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 164,
-    "versionName": "0.2",
+    "versionCode": 165,
+    "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "IC 근처 갈림길 방면 안내, 회전 바로 뒤 고가·지하차도 진입 미리 안내",
+    "note": "정식 버전 1.0: 이름 독고드라이브, 갈림길·IC 방면 안내, 광고는 3분 넘게 멈춰 있을 때만",
     "updated": "2026-12-27"
   },
   "undertent": {
