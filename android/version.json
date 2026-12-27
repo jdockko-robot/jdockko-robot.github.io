@@ -8,11 +8,11 @@
     "updated": "2026-12-28"
   },
   "undertent": {
-    "versionCode": 32,
+    "versionCode": 33,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "내 장비 화면: 단추 반반·종류별 카드·모두 펴기",
-    "updated": "2026-12-27"
+    "note": "캠핑장 예약 단추 글을 링크대로·죽은 링크 빼기·옛 이름 소개 글 고침·사진 못 받으면 기본 그림, 입실·퇴실 시간 출처, 화면 색을 아이폰처럼",
+    "updated": "2026-12-28"
   }
 }
