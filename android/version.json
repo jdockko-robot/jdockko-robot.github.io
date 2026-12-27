@@ -1,18 +1,18 @@
 {
   "krnavi": {
-    "versionCode": 165,
+    "versionCode": 166,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "정식 버전 1.0: 이름 독고드라이브, 갈림길·IC 방면 안내, 광고는 3분 넘게 멈춰 있을 때만",
+    "note": "앱이 꺼져 있을 때 출발 감지 기능을 뺐어요(앱을 켜 두면 그대로 돼요)",
     "updated": "2026-12-27"
   },
   "undertent": {
-    "versionCode": 28,
-    "versionName": "0.2",
+    "versionCode": 29,
+    "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
-    "size": "30MB",
-    "note": "안드로이드 13 이하에서 켜자마자 꺼지던 것 고침, 입실·퇴실 시간, 장박 신청, 새 버전 알림",
-    "updated": "2026-12-26"
+    "size": "32MB",
+    "note": "정식 1.0: 받은 알림 띠, 처음 광고 카드 빨리, 짐 챙기기 자동 묶음, 아이패드 빈 화면, 빠진 캠핑장",
+    "updated": "2026-12-27"
   }
 }
