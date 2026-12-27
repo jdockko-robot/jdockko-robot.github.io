@@ -30,21 +30,23 @@
     Array.prototype.forEach.call(document.querySelectorAll("form.tester-form"), function (f) {
       var msg = f.querySelector(".tester-msg"), btn = f.querySelector("button[type=submit]") || f.querySelector("button");
       var label = btn.textContent;
-      msg.setAttribute("tabindex", "-1");
+      var timer = null;
 
       // kind: ok(초록) · info(이미 신청, 파랑) · err(빨강) · wait(보내는 중, 회색)
+      // 읽기 프로그램: 상자는 aria-live 영역이라 내용이 바뀌면 읽힌다. 오류는 role=alert 와 aria-live=assertive 를 같이 바꾼다
+      // (aria-live=polite 가 남으면 alert 의 즉시 읽기를 덮는다). 초점은 옮기지 않는다: 이메일 칸 커서·휴대폰 자판을 빼앗지 않게.
       function say(kind, title, body) {
+        clearTimeout(timer);
         msg.className = "tester-msg " + kind;
         msg.setAttribute("role", kind === "err" ? "alert" : "status");
+        msg.setAttribute("aria-live", kind === "err" ? "assertive" : "polite");
         msg.innerHTML = "";
         var t = document.createElement("strong"); t.className = "t-msg-title"; t.textContent = title; msg.appendChild(t);
         if (body) { var b = document.createElement("span"); b.className = "t-msg-body"; b.textContent = body; msg.appendChild(b); }
-        if (kind === "wait") return;
         // 휴대폰 자판이 닫히며 화면이 움직인 뒤에 보이도록 한 번 늦춰서 상자까지 내린다
-        setTimeout(function () {
+        timer = setTimeout(function () {
           var r = msg.getBoundingClientRect(), h = window.innerHeight || document.documentElement.clientHeight;
-          if (r.top < 0 || r.bottom > h) msg.scrollIntoView({ block: "center", behavior: "smooth" });
-          try { msg.focus({ preventScroll: true }); } catch (e) {}
+          if (r.top < 0 || r.bottom > h) msg.scrollIntoView({ block: kind === "wait" ? "nearest" : "center", behavior: "smooth" });
         }, 60);
       }
       function busy(on) { btn.disabled = on; btn.textContent = on ? "보내는 중…" : label; f.classList.toggle("sending", on); }
@@ -69,8 +71,8 @@
             .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j.ok !== false, status: r.status, j: j }; }); })
             .then(function (r) {
               if (!r.ok) {
-                var why = r.status === 429 ? "짧은 시간에 여러 번 눌렀어요. 몇 분 뒤 다시 ‘신청하기’를 눌러 주세요."
-                  : r.status >= 500 ? "서버가 잠깐 바빠요. 잠시 뒤 다시 ‘신청하기’를 눌러 주세요."
+                var why = r.status === 429 ? "짧은 시간에 여러 번 눌렀어요. 적은 주소는 그대로 두었어요. 몇 분 뒤 다시 ‘신청하기’를 눌러 주세요."
+                  : r.status >= 500 ? "서버가 잠깐 바빠요. 적은 주소는 그대로 두었어요. 잠시 뒤 다시 ‘신청하기’를 눌러 주세요."
                   : (r.j.error ? r.j.error + " " : "") + "적은 주소는 그대로 두었어요. 다시 ‘신청하기’를 눌러 주세요.";
                 return say("err", "신청하지 못했어요", why);
               }
