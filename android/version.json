@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 166,
+    "versionCode": 169,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "앱이 꺼져 있을 때 출발 감지 기능을 뺐어요(앱을 켜 두면 그대로 돼요)",
+    "note": "앱이 켜지지 않던 문제를 고쳤어요",
     "updated": "2026-12-27"
   },
   "undertent": {
