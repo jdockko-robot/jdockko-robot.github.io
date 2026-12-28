@@ -48,7 +48,7 @@ TestFlight 링크가 바뀌면 `index.html`, `krnavi/index.html`, `undertent/ind
 - https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk
 - https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk
 
-안드로이드 새 시험판(갤럭시·플레이 내부 시험)을 낼 때마다 같은 빌드로 바로 바꾼다(오너 12-26). **텐트아래는 12-28(항목 231)에 멈춤**: 홈페이지에서 텐트아래 설치 파일 받기를 뺐고 플레이 테스터로만 받는다. 마지막 판은 1.0 (36). 옛 받기 주소(`undertent-android.apk`)는 옛 링크용으로 지우지 않는다. 독고드라이브는 플레이 검토가 끝날 때까지 그대로. 손으로 하지 않고 텐트아래 저장소의 스크립트로 한 번에:
+안드로이드 새 시험판(갤럭시·플레이 내부 시험)을 낼 때마다 같은 빌드로 바로 바꾼다(오너 12-26). **텐트아래는 12-28(항목 231)에 멈춤**: 홈페이지에서 텐트아래 설치 파일 받기를 뺐고 플레이 테스터로만 받는다. 마지막 판은 1.0 (37): 옛 파일 사용자에게 플레이로 옮기라는 안내를 넣은 판을 12-28 에 한 번 더 올렸다. 그 뒤로 텐트아래 설치 파일과 `android/version.json` 의 텐트아래 번호는 올리지 않는다. 옛 받기 주소(`undertent-android.apk`)는 옛 링크용으로 지우지 않는다. 독고드라이브는 플레이 검토가 끝날 때까지 그대로. 손으로 하지 않고 텐트아래 저장소의 스크립트로 한 번에:
 
 ```
 scripts/home-apk.sh undertent --note "바뀐 점 한 줄"                       # 텐트아래 저장소 작업 폴더에서
