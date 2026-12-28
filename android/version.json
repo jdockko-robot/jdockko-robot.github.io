@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 173,
+    "versionCode": 174,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "주차장 요금 정보 경기·대전·진주 등으로 확대, 자료 출처 줄에 경기데이터드림·교통안전공단·유성구·서구, 빈자리 설명 바로잡기",
+    "note": "충전·주차 지도 '이 지역 찾기' 단추",
     "updated": "2026-12-28"
   },
   "undertent": {
