@@ -8,11 +8,11 @@
     "updated": "2026-12-28"
   },
   "undertent": {
-    "versionCode": 36,
+    "versionCode": 37,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "내 장비 목록 위 전체·오토캠핑·백패킹·차박 단추, 한 번에 13박까지 예약",
+    "note": "홈페이지 파일로 깐 분께 플레이 스토어로 옮기는 안내",
     "updated": "2026-12-28"
   }
 }
