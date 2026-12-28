@@ -106,6 +106,9 @@
       document.querySelectorAll('[data-stat-links="' + d.slug + '"]').forEach(function (el) {
         el.textContent = String(n);
       });
+      document.querySelectorAll('[data-day-links="' + d.slug + '"]').forEach(function (el) {
+        el.textContent = String(n);
+      });
     });
     document.querySelectorAll('[data-post-count]').forEach(function (el) {
       var key = el.getAttribute('data-post-count');
@@ -214,6 +217,55 @@
     if (qcount) qcount.textContent = term ? (shown + ' / ' + total + '종') : '';
   }
 
+  // ---- 메인 아코디언 (날짜 칩 → 해당 날짜 펼침 + 스크롤) -----------------
+  function initAccordion() {
+    if (PAGE !== 'index') return;
+    var chips = document.querySelectorAll('.chip-date[data-jump]');
+    var dayEls = document.querySelectorAll('details.day[data-date]');
+    if (!chips.length || !dayEls.length) return;
+
+    function dayOf(slug) {
+      var hit = null;
+      dayEls.forEach(function (d) {
+        if (d.getAttribute('data-date') === slug) hit = d;
+      });
+      return hit;
+    }
+    function syncChips() {
+      chips.forEach(function (c) {
+        var d = dayOf(c.getAttribute('data-jump'));
+        c.classList.toggle('is-active', !!(d && d.open));
+      });
+    }
+    function openDay(d, scroll) {
+      if (!d) return;
+      d.open = true;
+      if (!d.hasAttribute('open')) d.setAttribute('open', '');
+      syncChips();
+      if (!scroll) return;
+      var y = d.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0) - 6;
+      try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, y); }
+    }
+
+    chips.forEach(function (c) {
+      c.addEventListener('click', function (ev) {
+        var d = dayOf(c.getAttribute('data-jump'));
+        if (!d) return; // 날짜 아코디언이 없으면 날짜 페이지로 그대로 이동
+        ev.preventDefault();
+        // 검색 중이면 검색을 비우고 날짜 목록으로 돌아간 뒤 펼친다
+        if (q && q.value.trim()) {
+          q.value = '';
+          if (PAGE === 'date') applyDateSearch(); else applyIndex();
+        }
+        openDay(d, true);
+      });
+    });
+    dayEls.forEach(function (d) {
+      d.addEventListener('toggle', syncChips);
+    });
+    syncChips();
+  }
+
   function onInput() {
     if (PAGE === 'date') applyDateSearch(); else applyIndex();
   }
@@ -223,6 +275,7 @@
       q.addEventListener('input', onInput);
       q.addEventListener('search', onInput);
     }
+    initAccordion();
     if (!window.fetch) return;
     fetch(ROOT + 'data/links.json', { cache: 'no-cache' })
       .then(function (r) {
