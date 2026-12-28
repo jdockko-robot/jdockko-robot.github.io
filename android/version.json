@@ -8,11 +8,11 @@
     "updated": "2026-12-28"
   },
   "undertent": {
-    "versionCode": 35,
+    "versionCode": 36,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "홈 추천 목록(계절 묶음·모아 보기), 등유 지도 이 지역 찾기 뒤 저절로 안 고름, 큰 글자 줄바꿈",
+    "note": "내 장비 목록 위 전체·오토캠핑·백패킹·차박 단추, 한 번에 13박까지 예약",
     "updated": "2026-12-28"
   }
 }

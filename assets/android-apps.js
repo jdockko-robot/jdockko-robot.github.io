@@ -2,5 +2,5 @@
 // 받기 주소는 버전이 바뀌어도 그대로다. 페이지는 열린 뒤 /android/version.json 을 읽어 다시 맞춘다(beta-install.js).
 window.ANDROID_APPS = {
   krnavi:    { version: "1.0 (174)", size: "47MB" },
-  undertent: { version: "1.0 (35)", size: "32MB" }
+  undertent: { version: "1.0 (36)", size: "32MB" }
 };
