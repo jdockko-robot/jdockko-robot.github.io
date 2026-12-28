@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 172,
+    "versionCode": 173,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "충전 칸 완속·고속·슈퍼차저 한 줄, 슈퍼차저 가까운 10곳, 칸 바꾸면 지도 다시 맞춤, 검색창 누르면 목적지·즐겨찾기·최근",
+    "note": "주차장 요금 정보 경기·대전·진주 등으로 확대, 자료 출처 줄에 경기데이터드림·교통안전공단·유성구·서구, 빈자리 설명 바로잡기",
     "updated": "2026-12-28"
   },
   "undertent": {
