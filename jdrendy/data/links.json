@@ -9,10 +9,10 @@
   "counts": {
    "posts": 15,
    "items": 106,
-   "coupang_listed": 31,
-   "coupang_url": 22,
-   "partners_url": 0,
-   "usable_links": 21
+   "coupang_listed": 38,
+   "coupang_url": 29,
+   "partners_url": 25,
+   "usable_links": 28
   }
  },
  "days": [
@@ -112,15 +112,15 @@
        "ref_url": "https://www.29cm.co.kr/products/4236800",
        "orig_price": 136890,
        "list_price": 169000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "정확일치",
+       "coupang_title": "푸마 로제 컬래버 스피드캣 빈티지 - 버건디:알파인 스노우 410911-01 149782",
+       "coupang_price": 105400,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/9771786551?itemId=29249715986",
+       "partners_url": "https://link.coupang.com/a/jQn0iobZdI",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 1,409 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 4236800 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 136,890원 (정가 169,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 1,409 · 쿠팡 확인(정확일치) · 쿠팡 확인(정확일치)",
+       "evidence": "29CM 상품 페이지 4236800 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 136,890원 (정가 169,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9771786551, itemId 29249715986 · 105,400원 · 판매자배송 · 같은 모델 410911-01(버건디:알파인 스노우). 29CM 136,890 → 쿠팡 105,400 (-31,490, -23.0%)"
       },
       {
        "id": 104,
@@ -148,15 +148,15 @@
        "ref_url": "https://www.29cm.co.kr/products/4116788",
        "orig_price": 90300,
        "list_price": 129000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "동일라인·색상차이",
+       "coupang_title": "FINDKAPOOR 렌타백 35 - 3color",
+       "coupang_price": 117200,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/9740740979?itemId=29154859275",
+       "partners_url": "https://link.coupang.com/a/jQn0itLmEe",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 49 · 찜 3,836 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 4116788 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 90,300원 (정가 129,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 49 · 찜 3,836 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
+       "evidence": "29CM 상품 페이지 4116788 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 90,300원 (정가 129,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9740740979, itemId 29154859275 · 117,200원 · 판매자배송 · 같은 렌타백 35 라인(3color 리스팅). 29CM 90,300 → 쿠팡 117,200 (+26,900, +29.8%, 정가 129,000 이하)"
       },
       {
        "id": 106,
@@ -214,15 +214,15 @@
        "ref_url": "https://www.29cm.co.kr/products/2897368",
        "orig_price": 52500,
        "list_price": 99000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "동일라인·색상차이",
+       "coupang_title": "WOMAN 울 노르딕 더플 가디건 [6COL]  GF8LKC550",
+       "coupang_price": 62900,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/9818412610?itemId=29406083651",
+       "partners_url": "https://link.coupang.com/a/jQn0id4gPk",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 180 · 찜 6,705 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 2897368 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 52,500원 (정가 99,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 180 · 찜 6,705 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
+       "evidence": "29CM 상품 페이지 2897368 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 52,500원 (정가 99,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9818412610, itemId 29406083651 · 62,900원 · 판매자배송 · 같은 모델코드 GF8LKC550(6COL 리스팅 · NAVY 옵션 포함 추정). 29CM 52,500 → 쿠팡 62,900 (+10,400, +19.8%)"
       },
       {
        "id": 93,
@@ -268,15 +268,15 @@
        "ref_url": "https://www.29cm.co.kr/products/3348943",
        "orig_price": 83480,
        "list_price": 159000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "정확일치",
+       "coupang_title": "아디다스 가젤 인도어 블루버드 (JI2061)",
+       "coupang_price": 70000,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/8255505574?itemId=23773851913",
+       "partners_url": "https://link.coupang.com/a/jQn0ijo7Rk",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 638 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3348943 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,480원 (정가 159,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 638 · 쿠팡 확인(정확일치) · 쿠팡 확인(정확일치)",
+       "evidence": "29CM 상품 페이지 3348943 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,480원 (정가 159,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8255505574, itemId 23773851913 · 70,000원 · 판매자배송 · 같은 모델 JI2061(가젤 인도어 블루버드). 29CM 83,480 → 쿠팡 70,000 (-13,480, -16.1%)"
       },
       {
        "id": 96,
@@ -396,15 +396,15 @@
        "ref_url": "https://www.29cm.co.kr/products/1695611",
        "orig_price": 138000,
        "list_price": 165000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "동일라인·색상차이",
+       "coupang_title": "루미르 [홀리데이에디션] 열매 포터블 램프 무광 샌드 (가죽태그 증정)",
+       "coupang_price": 142600,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/9737438090?itemId=29148958737",
+       "partners_url": "https://link.coupang.com/a/jQn0hXS8pE",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 무료배송 · 리뷰 732 · 찜 15,786 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 1695611 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 138,000원 (정가 165,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 무료배송 · 리뷰 732 · 찜 15,786 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
+       "evidence": "29CM 상품 페이지 1695611 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 138,000원 (정가 165,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9737438090, itemId 29148958737 · 142,600원 · 판매자배송 · 같은 홀리데이에디션 라인, 색상명만 무광 샌드(29CM 오트베이지). 29CM 138,000 → 쿠팡 142,600 (+4,600, +3.3%)"
       },
       {
        "id": 86,
@@ -450,15 +450,15 @@
        "ref_url": "https://www.29cm.co.kr/products/3808486",
        "orig_price": 36680,
        "list_price": 62900,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "동일라인·색상차이",
+       "coupang_title": "노미아 모스 러그 4sizes",
+       "coupang_price": 54500,
+       "rocket": "판매자배송",
+       "coupang_url": "https://www.coupang.com/vp/products/9734511139?itemId=29149284712",
+       "partners_url": "https://link.coupang.com/a/jQn0h2WojB",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 778 · 찜 18,926 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3808486 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 36,680원 (정가 62,900원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 778 · 찜 18,926 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
+       "evidence": "29CM 상품 페이지 3808486 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 36,680원 (정가 62,900원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9734511139, itemId 29149284712 · 54,500원 · 판매자배송 · 같은 상품명 '노미아 모스 러그 4sizes' — 사이즈 옵션 차이 가능. 29CM 36,680(정가 62,900) → 쿠팡 54,500 (+17,820, +48.6%, 정가 대비 -13%)"
       },
       {
        "id": 89,
@@ -486,15 +486,15 @@
        "ref_url": "https://www.29cm.co.kr/products/3459073",
        "orig_price": 32200,
        "list_price": 49000,
-       "match_type": "쿠팡없음",
-       "coupang_title": null,
-       "coupang_price": null,
-       "rocket": null,
-       "coupang_url": null,
-       "partners_url": null,
+       "match_type": "동일라인·색상차이",
+       "coupang_title": "리에티 오버핏 선글라스 TEONA RT 4052",
+       "coupang_price": 33000,
+       "rocket": "로켓배송",
+       "coupang_url": "https://www.coupang.com/vp/products/8972153536?itemId=26260105079",
+       "partners_url": "https://link.coupang.com/a/jQn0h8bQLk",
        "blocked": null,
-       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 475 · 찜 8,964 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3459073 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 32,200원 (정가 49,000원)"
+       "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 475 · 찜 8,964 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
+       "evidence": "29CM 상품 페이지 3459073 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 32,200원 (정가 49,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8972153536, itemId 26260105079 · 33,000원 · 로켓배송 · 같은 TEONA 라인(RT 4052), 29CM C1 Black/Black. 29CM 32,200 → 쿠팡 33,000 (+800, +2.5%)"
       }
      ],
      "reels_url": "https://www.instagram.com/reel/Dhb9fWzJWid/"
@@ -548,7 +548,7 @@
        "coupang_price": 16120,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8442227491?itemId=25427837513",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwlNxyEe",
        "blocked": null,
        "note": "29CM은 클리어(20,430원). 쿠팡은 블루·스모크·엠버가 16,120원 로켓배송, 투명은 19,370원 별도 리스팅",
        "evidence": "lowchart 8442227491-25427837513 (블루 16,120원 로켓배송, 리뷰 1,223) / 스모크 8442227491-24419965468 / 엠버 8442227491-24318969711. 로우차트 자동완성에 '킨토 워터보틀 500ml, 투명 19,370원 ★5.0 리뷰 32'도 존재하나 슬러그(URL) 미확인"
@@ -566,7 +566,7 @@
        "coupang_price": 30310,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8976482015?itemId=26277506960",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwlSvESO",
        "blocked": null,
        "note": "동일 모델(스탠다드 TPE 10mm), 컬러 Jungle. 쿠팡에 '베이직 프랍스 TPE 요가매트 10mm Beige' 18,900원(9785779881-29298432703)도 별도",
        "evidence": "lowchart 8976482015-26277506960 (2% 30,900→30,310원, 로켓배송, 리뷰 82)"
@@ -685,7 +685,7 @@
        "coupang_price": 72900,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/9210983018?itemId=27209656258",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwl1yvca",
        "blocked": null,
        "note": "동일 모델(FG-25BW09WH). 29CM 89,900원 대비 쿠팡 72,900원",
        "evidence": "lowchart 9210983018-27209656258 (10% 80,910→72,900원, 로켓배송, 리뷰 26)"
@@ -885,7 +885,7 @@
        "coupang_price": 79000,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/6271018878?itemId=12824476785",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmaw4bs",
        "blocked": null,
        "note": "동일 모델(알레산드로M) 컬러 옵션 차이 — 29CM은 레드 단품 116,250원",
        "evidence": "lowchart 6271018878-12824476785 (79,000원 로켓배송, 리뷰 114, 최저 44,690원 이력). timing에 '알레시 알레산드로 엠 와인오프너 A' 55,990원(41% 79,000원, 판매자배송)도 존재"
@@ -939,7 +939,7 @@
        "coupang_price": 41680,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/92053475?itemId=286142302",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmfvap2",
        "blocked": null,
        "note": "같은 브랜드·같은 인칸토 라인의 다른 품목",
        "evidence": "lowchart 92053475-286142302 (12% 47,500→41,680원 로켓배송, 리뷰 84) / VBCCASA 인칸토 시리얼볼 레이스 18cm 2개 63,600원(92053477-29305233584) / VBC CASA 인칸토 디너접시 6종 택1 37,900원 판매자로켓(timing). '인칸토 올리브 보트 37cm'는 미발견"
@@ -975,7 +975,7 @@
        "coupang_price": 38800,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/7721632759?itemId=20806851387",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmkzCUu",
        "blocked": null,
        "note": "같은 브랜드 퍼퓸 핸드크림 라인",
        "evidence": "lowchart 7721632759-20806851387 (38,800원 로켓배송, 리뷰 279). timing에 '딥퍼랑스 퍼퓸 핸드크림/립밤 듀오 세트' 26,690원, '핸드크림/헤어미스트 듀오 세트' 51,760원(판매자로켓)도 존재 — 29CM의 '핸드크림 듀오 기프트 세트 8종 택2' 동일 상품은 미발견"
@@ -1004,7 +1004,7 @@
        "coupang_price": 21900,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/340682848?itemId=1084532083",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmqqBs4",
        "blocked": null,
        "note": "동일 모델 HTR-01. 29CM 25,000원 vs 쿠팡 21,900원",
        "evidence": "lowchart 340682848-1084532083 (21,900원 로켓배송, 리뷰 617, 최저 13,670원 이력). timing 동일 상품 21,900원 로켓배송"
@@ -1022,7 +1022,7 @@
        "coupang_price": 45500,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8700935446?itemId=25266560271",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmxnTB6",
        "blocked": null,
        "note": "동일 캔들워머 베이직 화이트 — 쿠팡은 캔들 동봉 세트로만 확인",
        "evidence": "lowchart 8700935446-25266560271 (45,500원 로켓배송, 리뷰 5) / '캔들 7oz + 캔들워머 + 전구 2p 세트, 화이트' 44,550원 로켓(8673087254-25177264911) / 캔들 단품 14,170원(8430610522-24386751409). 캔들워머 베이직 '단품'은 미발견"
@@ -1040,7 +1040,7 @@
        "coupang_price": 22900,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8695036264?itemId=25246536016",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmCsl6y",
        "blocked": null,
        "note": "동일 모델 LFS-HA53 (3구+USB 4포트, 1.8m). 색상 옵션 차이",
        "evidence": "lowchart 8695036264-25246536016 (22,900원 로켓배송, 리뷰 1,807) / 2종 택1 블랙 25,900원(8695036264-27002687478) / timing 10종 택1 세이지그린 24,100원·라일락 21,950원 판매자로켓"
@@ -1076,7 +1076,7 @@
        "coupang_price": 60200,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8730639235?itemId=25367973274",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmHJ8o1",
        "blocked": null,
        "note": "동일 모델 1.3L 스테인리스 일체형 진공 보온 도시락",
        "evidence": "lowchart 8730639235-25367973274 (60,200원 로켓배송, 리뷰 22) / 화이트 64,910원(8730649330-25368017612) / 모카(반품) 66,120원. timing 60,200원 로켓배송"
@@ -1094,7 +1094,7 @@
        "coupang_price": 42210,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/9271827286?itemId=27442474162",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmMcyOG",
        "blocked": null,
        "note": "동일 모델 ZT-10DW95 1L, 색상 옵션 차이",
        "evidence": "lowchart 9271827286-27442474162 (42,210원 로켓배송, 리뷰 239) / 퓨어 바닐라 44,910원(8248083200-23741920672)"
@@ -1377,7 +1377,7 @@
        "coupang_price": 64000,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8425098701?itemId=24373854846",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmRfOIC",
        "blocked": null,
        "note": "동일 모델 OEBK-002NV 네이비",
        "evidence": "lowchart 8425098701-24373854846 (18% 78,000→64,000원 로켓배송, 리뷰 451) / 베이지 OEBK-002BE 64,000원(8425098701-26698596036) / 코듀 98,000원. timing 동일 64,000원 로켓배송"
@@ -1523,7 +1523,7 @@
        "coupang_price": 133400,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8435933457?itemId=24541935452",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwmWBSk8",
        "blocked": null,
        "note": "로얄코펜하겐 브랜드는 쿠팡 로켓배송으로 존재하나 다른 제품",
        "evidence": "lowchart 8435933457-24541935452 (133,400원 로켓배송, 리뷰 10) / 팔메테 블로썸 플레이트 70,400원(8480827393-24541935657) / 플루티드 메가 딥 플레이트 157,520원(212965-416137). 2026 크리스마스 플레이트는 미발견"
@@ -1559,7 +1559,7 @@
        "coupang_price": 28930,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/7940193814?itemId=21867439866",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwm2Tm3g",
        "blocked": null,
        "note": "빌레로이앤보흐 브랜드는 쿠팡에 있으나 다른 라인(매뉴팩처락)",
        "evidence": "lowchart 7940193814-21867439866 (28,930원 로켓배송, 리뷰 28) / 매뉴팩처락 쿠페 브래드접시 16cm 블랙 24,900원 판매자로켓(timing, 리뷰 195). '라 불 블랙'은 미발견"
@@ -1815,7 +1815,7 @@
        "coupang_price": 449100,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8797145591?itemId=29146504900",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwm7zDeS",
        "blocked": null,
        "note": "동일 모델 Beosound A1 3rd Gen, 색상 옵션 차이. 29CM 571,000원 대비 쿠팡 449,100원",
        "evidence": "lowchart 8797145591-29146504900 (449,100원 로켓배송, 리뷰 81) / 러스틱 레드 449,100원(8797145591-26963074817) / 허니 톤 449,100원(8797145591-25611913878)"
@@ -1833,7 +1833,7 @@
        "coupang_price": 297500,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8597081282?itemId=24927732573",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwnbKswu",
        "blocked": null,
        "note": "동일 모델(Stagg EKG Pro 900ml) 매트 화이트 옵션 — 29CM은 Matte Black 350,000원",
        "evidence": "lowchart 8597081282-24927732573 (297,500원 로켓배송, 리뷰 25). timing에 기본형 '펠로우 스태그 전기주전자 FLE-03C' 264,758원도 존재"
@@ -2082,7 +2082,7 @@
        "coupang_price": 102000,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8493698235?itemId=27198156175",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwnhCbXU",
        "blocked": null,
        "note": "브린제코리아(공식 수입)가 쿠팡 로켓배송으로 판매 중 — 같은 슈퍼써모 라인의 하의",
        "evidence": "lowchart 8493698235-27198156175 (15% 120,000→102,000원 로켓배송, 리뷰 40) / 같은 브린제코리아 '슈퍼마이크로 베이스레이어 C셔츠 화이트' 85,000원 로켓(8054770870-22603069907) / 슈퍼써모 하의 120,000원(8493698235-24580111913). 'Super Thermo Shirt 10200300' 상의 동일 모델은 미발견"
@@ -2100,7 +2100,7 @@
        "coupang_price": 64820,
        "rocket": "로켓배송",
        "coupang_url": "https://www.coupang.com/vp/products/8904682029?itemId=26005858972",
-       "partners_url": null,
+       "partners_url": "https://link.coupang.com/a/jQnwvEdkBM",
        "blocked": null,
        "note": "같은 밀레 드라이나믹 메쉬 라인의 나시(민소매) — 3/4 크루넥과 다른 컷",
        "evidence": "lowchart 8904682029-26005858972 (64,820원 로켓배송, 리뷰 36, 역대최저). 'DRYNAMIC MESH 3/4 SLEEVE CREW U006' 동일 모델은 미발견"
