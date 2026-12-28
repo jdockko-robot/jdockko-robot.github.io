@@ -12,7 +12,8 @@
    "coupang_listed": 38,
    "coupang_url": 29,
    "partners_url": 25,
-   "usable_links": 28
+   "usable_links": 28,
+   "thumbs": 106
   }
  },
  "days": [
@@ -48,7 +49,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 중복 쿠폰가 · 배송비 3,300원 · 리뷰 22 · 찜 1,155 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3762809 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 129,650원 (정가 229,000원)"
+       "evidence": "29CM 상품 페이지 3762809 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 129,650원 (정가 229,000원)",
+       "thumb": "assets/thumbs/99.jpg"
       },
       {
        "id": 100,
@@ -66,7 +68,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 중복 쿠폰가 · 배송비 3,000원 · 리뷰 97 · 찜 5,800 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3434158 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 61,720원 (정가 119,000원)"
+       "evidence": "29CM 상품 페이지 3434158 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 61,720원 (정가 119,000원)",
+       "thumb": "assets/thumbs/100.jpg"
       },
       {
        "id": 101,
@@ -84,7 +87,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 배송비 3,300원 · 리뷰 101 · 찜 3,471 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3577587 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 82,900원 (정가 119,000원)"
+       "evidence": "29CM 상품 페이지 3577587 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 82,900원 (정가 119,000원)",
+       "thumb": "assets/thumbs/101.jpg"
       },
       {
        "id": 102,
@@ -102,7 +106,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 중복 쿠폰가 · 배송비 3,000원 · 리뷰 8 · 찜 361 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 4184995 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 60,590원 (정가 88,000원)"
+       "evidence": "29CM 상품 페이지 4184995 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 60,590원 (정가 88,000원)",
+       "thumb": "assets/thumbs/102.jpg"
       },
       {
        "id": 103,
@@ -120,7 +125,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0iobZdI",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 1,409 · 쿠팡 확인(정확일치) · 쿠팡 확인(정확일치)",
-       "evidence": "29CM 상품 페이지 4236800 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 136,890원 (정가 169,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9771786551, itemId 29249715986 · 105,400원 · 판매자배송 · 같은 모델 410911-01(버건디:알파인 스노우). 29CM 136,890 → 쿠팡 105,400 (-31,490, -23.0%)"
+       "evidence": "29CM 상품 페이지 4236800 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 136,890원 (정가 169,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9771786551, itemId 29249715986 · 105,400원 · 판매자배송 · 같은 모델 410911-01(버건디:알파인 스노우). 29CM 136,890 → 쿠팡 105,400 (-31,490, -23.0%)",
+       "thumb": "assets/thumbs/103.jpg"
       },
       {
        "id": 104,
@@ -138,7 +144,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 59 · 찜 2,096 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3483397 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 35,610원 (정가 46,000원)"
+       "evidence": "29CM 상품 페이지 3483397 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 35,610원 (정가 46,000원)",
+       "thumb": "assets/thumbs/104.jpg"
       },
       {
        "id": 105,
@@ -156,7 +163,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0itLmEe",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 49 · 찜 3,836 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
-       "evidence": "29CM 상품 페이지 4116788 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 90,300원 (정가 129,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9740740979, itemId 29154859275 · 117,200원 · 판매자배송 · 같은 렌타백 35 라인(3color 리스팅). 29CM 90,300 → 쿠팡 117,200 (+26,900, +29.8%, 정가 129,000 이하)"
+       "evidence": "29CM 상품 페이지 4116788 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 90,300원 (정가 129,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9740740979, itemId 29154859275 · 117,200원 · 판매자배송 · 같은 렌타백 35 라인(3color 리스팅). 29CM 90,300 → 쿠팡 117,200 (+26,900, +29.8%, 정가 129,000 이하)",
+       "thumb": "assets/thumbs/105.jpg"
       },
       {
        "id": 106,
@@ -174,7 +182,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 중복 쿠폰가 · 배송비 3,000원 · 리뷰 9 · 찜 1,062 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3606291 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 32,020원 (정가 45,000원)"
+       "evidence": "29CM 상품 페이지 3606291 · 2026-12-28 06:07 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK) · 표시가 32,020원 (정가 45,000원)",
+       "thumb": "assets/thumbs/106.jpg"
       }
      ],
      "reels_url": "https://www.instagram.com/reel/Dhei6fdhcqc/"
@@ -204,7 +213,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 중복 쿠폰가 · 무료배송 · 리뷰 164 · 찜 7,876 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3397501 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,830원 (정가 119,000원)"
+       "evidence": "29CM 상품 페이지 3397501 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,830원 (정가 119,000원)",
+       "thumb": "assets/thumbs/91.jpg"
       },
       {
        "id": 92,
@@ -222,7 +232,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0id4gPk",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 180 · 찜 6,705 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
-       "evidence": "29CM 상품 페이지 2897368 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 52,500원 (정가 99,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9818412610, itemId 29406083651 · 62,900원 · 판매자배송 · 같은 모델코드 GF8LKC550(6COL 리스팅 · NAVY 옵션 포함 추정). 29CM 52,500 → 쿠팡 62,900 (+10,400, +19.8%)"
+       "evidence": "29CM 상품 페이지 2897368 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 52,500원 (정가 99,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9818412610, itemId 29406083651 · 62,900원 · 판매자배송 · 같은 모델코드 GF8LKC550(6COL 리스팅 · NAVY 옵션 포함 추정). 29CM 52,500 → 쿠팡 62,900 (+10,400, +19.8%)",
+       "thumb": "assets/thumbs/92.jpg"
       },
       {
        "id": 93,
@@ -240,7 +251,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 쿠폰 없음 · 무료배송 · 리뷰 43 · 찜 1,716 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 4187503 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 148,000원"
+       "evidence": "29CM 상품 페이지 4187503 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 148,000원",
+       "thumb": "assets/thumbs/93.jpg"
       },
       {
        "id": 94,
@@ -258,7 +270,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 무료배송 · 리뷰 646 · 찜 12,152 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3770562 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 115,100원 (정가 139,000원)"
+       "evidence": "29CM 상품 페이지 3770562 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 115,100원 (정가 139,000원)",
+       "thumb": "assets/thumbs/94.jpg"
       },
       {
        "id": 95,
@@ -276,7 +289,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0ijo7Rk",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 18 · 찜 638 · 쿠팡 확인(정확일치) · 쿠팡 확인(정확일치)",
-       "evidence": "29CM 상품 페이지 3348943 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,480원 (정가 159,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8255505574, itemId 23773851913 · 70,000원 · 판매자배송 · 같은 모델 JI2061(가젤 인도어 블루버드). 29CM 83,480 → 쿠팡 70,000 (-13,480, -16.1%)"
+       "evidence": "29CM 상품 페이지 3348943 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 83,480원 (정가 159,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8255505574, itemId 23773851913 · 70,000원 · 판매자배송 · 같은 모델 JI2061(가젤 인도어 블루버드). 29CM 83,480 → 쿠팡 70,000 (-13,480, -16.1%)",
+       "thumb": "assets/thumbs/95.jpg"
       },
       {
        "id": 96,
@@ -294,7 +308,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 배송비 3,000원 · 리뷰 0 · 찜 96 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 4394110 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 64,550원 (정가 79,000원)"
+       "evidence": "29CM 상품 페이지 4394110 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 64,550원 (정가 79,000원)",
+       "thumb": "assets/thumbs/96.jpg"
       },
       {
        "id": 97,
@@ -312,7 +327,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 쿠폰 없음 · 무료배송 · 리뷰 4 · 찜 579 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3430527 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 152,150원 (정가 179,000원)"
+       "evidence": "29CM 상품 페이지 3430527 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 152,150원 (정가 179,000원)",
+       "thumb": "assets/thumbs/97.jpg"
       },
       {
        "id": 98,
@@ -330,7 +346,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 246 · 찜 3,513 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 1732217 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 48,300원 (정가 69,000원)"
+       "evidence": "29CM 상품 페이지 1732217 · 2026-12-27 23:20 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 재확인 · 05·06은 23:16 교체 후 재확인) · 표시가 48,300원 (정가 69,000원)",
+       "thumb": "assets/thumbs/98.jpg"
       }
      ]
     }
@@ -368,7 +385,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 배송비 3,500원 · 리뷰 150 · 찜 7,375 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 2800456 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 49,840원 (정가 61,000원)"
+       "evidence": "29CM 상품 페이지 2800456 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 49,840원 (정가 61,000원)",
+       "thumb": "assets/thumbs/83.jpg"
       },
       {
        "id": 84,
@@ -386,7 +404,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 쿠폰 없음 · 배송비 3,000원 · 리뷰 52 · 찜 2,897 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3657052 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 60,000원"
+       "evidence": "29CM 상품 페이지 3657052 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 60,000원",
+       "thumb": "assets/thumbs/84.jpg"
       },
       {
        "id": 85,
@@ -404,7 +423,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0hXS8pE",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 장바구니 쿠폰가 · 무료배송 · 리뷰 732 · 찜 15,786 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
-       "evidence": "29CM 상품 페이지 1695611 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 138,000원 (정가 165,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9737438090, itemId 29148958737 · 142,600원 · 판매자배송 · 같은 홀리데이에디션 라인, 색상명만 무광 샌드(29CM 오트베이지). 29CM 138,000 → 쿠팡 142,600 (+4,600, +3.3%)"
+       "evidence": "29CM 상품 페이지 1695611 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 138,000원 (정가 165,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9737438090, itemId 29148958737 · 142,600원 · 판매자배송 · 같은 홀리데이에디션 라인, 색상명만 무광 샌드(29CM 오트베이지). 29CM 138,000 → 쿠팡 142,600 (+4,600, +3.3%)",
+       "thumb": "assets/thumbs/85.jpg"
       },
       {
        "id": 86,
@@ -422,7 +442,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 쿠폰 없음 · 배송비 3,000원 · 리뷰 101 · 찜 11,310 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 2411925 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 53,000원"
+       "evidence": "29CM 상품 페이지 2411925 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 53,000원",
+       "thumb": "assets/thumbs/86.jpg"
       },
       {
        "id": 87,
@@ -440,7 +461,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 쿠폰 없음 · 배송비 5,000원 · 리뷰 156 · 찜 17,219 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3507488 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 70,960원 (정가 138,000원)"
+       "evidence": "29CM 상품 페이지 3507488 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 70,960원 (정가 138,000원)",
+       "thumb": "assets/thumbs/87.jpg"
       },
       {
        "id": 88,
@@ -458,7 +480,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0h2WojB",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 778 · 찜 18,926 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
-       "evidence": "29CM 상품 페이지 3808486 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 36,680원 (정가 62,900원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9734511139, itemId 29149284712 · 54,500원 · 판매자배송 · 같은 상품명 '노미아 모스 러그 4sizes' — 사이즈 옵션 차이 가능. 29CM 36,680(정가 62,900) → 쿠팡 54,500 (+17,820, +48.6%, 정가 대비 -13%)"
+       "evidence": "29CM 상품 페이지 3808486 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 36,680원 (정가 62,900원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 9734511139, itemId 29149284712 · 54,500원 · 판매자배송 · 같은 상품명 '노미아 모스 러그 4sizes' — 사이즈 옵션 차이 가능. 29CM 36,680(정가 62,900) → 쿠팡 54,500 (+17,820, +48.6%, 정가 대비 -13%)",
+       "thumb": "assets/thumbs/88.jpg"
       },
       {
        "id": 89,
@@ -476,7 +499,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 배송비 3,500원 · 리뷰 42 · 찜 1,559 · 쿠팡 판매 미확인",
-       "evidence": "29CM 상품 페이지 3820286 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 37,500원 (정가 50,000원)"
+       "evidence": "29CM 상품 페이지 3820286 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 37,500원 (정가 50,000원)",
+       "thumb": "assets/thumbs/89.jpg"
       },
       {
        "id": 90,
@@ -494,7 +518,8 @@
        "partners_url": "https://link.coupang.com/a/jQn0h8bQLk",
        "blocked": null,
        "note": "29CM 판매 중(ON_STOCK) · 상품 쿠폰가 · 무료배송 · 리뷰 475 · 찜 8,964 · 쿠팡 확인(동일라인·색상차이) · 쿠팡 확인(동일라인·색상차이)",
-       "evidence": "29CM 상품 페이지 3459073 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 32,200원 (정가 49,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8972153536, itemId 26260105079 · 33,000원 · 로켓배송 · 같은 TEONA 라인(RT 4052), 29CM C1 Black/Black. 29CM 32,200 → 쿠팡 33,000 (+800, +2.5%)"
+       "evidence": "29CM 상품 페이지 3459073 · 2026-12-27 07:12~07:16 KST (29CM 상품 HTML JSON-LD + 본문 파싱, frontItemStockStatus=ON_STOCK 확인) · 표시가 32,200원 (정가 49,000원) || 쿠팡 파트너스 검색 API 2026-12-28: productId 8972153536, itemId 26260105079 · 33,000원 · 로켓배송 · 같은 TEONA 라인(RT 4052), 29CM C1 Black/Black. 29CM 32,200 → 쿠팡 33,000 (+800, +2.5%)",
+       "thumb": "assets/thumbs/90.jpg"
       }
      ],
      "reels_url": "https://www.instagram.com/reel/Dhb9fWzJWid/"
@@ -533,7 +558,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 단독·브랜드몰 중심 판매(추정)",
-       "evidence": "로우차트(쿠팡 가격추적·lowchart/timing/sisopick) 검색 상위에 오롤리데이 없음 — 타사 2027 다이어리만 검색. 일반 웹검색도 29CM·공식몰·텐바이텐만 확인됨"
+       "evidence": "로우차트(쿠팡 가격추적·lowchart/timing/sisopick) 검색 상위에 오롤리데이 없음 — 타사 2027 다이어리만 검색. 일반 웹검색도 29CM·공식몰·텐바이텐만 확인됨",
+       "thumb": "assets/thumbs/1.jpg"
       },
       {
        "id": 2,
@@ -551,7 +577,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwlNxyEe",
        "blocked": null,
        "note": "29CM은 클리어(20,430원). 쿠팡은 블루·스모크·엠버가 16,120원 로켓배송, 투명은 19,370원 별도 리스팅",
-       "evidence": "lowchart 8442227491-25427837513 (블루 16,120원 로켓배송, 리뷰 1,223) / 스모크 8442227491-24419965468 / 엠버 8442227491-24318969711. 로우차트 자동완성에 '킨토 워터보틀 500ml, 투명 19,370원 ★5.0 리뷰 32'도 존재하나 슬러그(URL) 미확인"
+       "evidence": "lowchart 8442227491-25427837513 (블루 16,120원 로켓배송, 리뷰 1,223) / 스모크 8442227491-24419965468 / 엠버 8442227491-24318969711. 로우차트 자동완성에 '킨토 워터보틀 500ml, 투명 19,370원 ★5.0 리뷰 32'도 존재하나 슬러그(URL) 미확인",
+       "thumb": "assets/thumbs/2.jpg"
       },
       {
        "id": 3,
@@ -569,7 +596,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwlSvESO",
        "blocked": null,
        "note": "동일 모델(스탠다드 TPE 10mm), 컬러 Jungle. 쿠팡에 '베이직 프랍스 TPE 요가매트 10mm Beige' 18,900원(9785779881-29298432703)도 별도",
-       "evidence": "lowchart 8976482015-26277506960 (2% 30,900→30,310원, 로켓배송, 리뷰 82)"
+       "evidence": "lowchart 8976482015-26277506960 (2% 30,900→30,310원, 로켓배송, 리뷰 82)",
+       "thumb": "assets/thumbs/3.jpg"
       },
       {
        "id": 4,
@@ -587,7 +615,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 14,540원 대비 쿠팡 17,400원 — 옵션(길이·색상) 차이",
-       "evidence": "lowchart 6453818995-14020405136 (17,400원 로켓배송, 리뷰 20). 다른 옵션: EVA 90cm 리얼블랙 23,400원(6572456730-14758559947), 코랄 18,550원(7196867786-18182094877), EPP 21,500원(6633071069-15130351397)"
+       "evidence": "lowchart 6453818995-14020405136 (17,400원 로켓배송, 리뷰 20). 다른 옵션: EVA 90cm 리얼블랙 23,400원(6572456730-14758559947), 코랄 18,550원(7196867786-18182094877), EPP 21,500원(6633071069-15130351397)",
+       "thumb": "assets/thumbs/4.jpg"
       },
       {
        "id": 5,
@@ -605,7 +634,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 브랜드. 쿠팡 확인 못함",
-       "evidence": "로우차트/timing/sisopick 검색 상위에 무브웜 없음 — 무브그라운드 등 타 브랜드 팬츠만 검색됨"
+       "evidence": "로우차트/timing/sisopick 검색 상위에 무브웜 없음 — 무브그라운드 등 타 브랜드 팬츠만 검색됨",
+       "thumb": "assets/thumbs/5.jpg"
       },
       {
        "id": 6,
@@ -623,7 +653,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 공식스토어 여부 미확인",
-       "evidence": "'포몬스터/4monster 트레일 베스트' 트래커 검색 결과 없음 — 타 브랜드 트레일 러닝 조끼만 검색(핏코어 36,500원, 아밍 9,900원, GGL 13,600원)"
+       "evidence": "'포몬스터/4monster 트레일 베스트' 트래커 검색 결과 없음 — 타 브랜드 트레일 러닝 조끼만 검색(핏코어 36,500원, 아밍 9,900원, GGL 13,600원)",
+       "thumb": "assets/thumbs/6.jpg"
       },
       {
        "id": 7,
@@ -641,7 +672,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM은 퍼퓸 디퓨저 200ml 기프트세트 48,900원 — 쿠팡은 150ml 선물세트(16,900원)만 확인",
-       "evidence": "lowchart 2077124149-3529200860 (16,900원 로켓배송, 리뷰 101). 200ml는 트래커 검색 상위에 안 잡힘"
+       "evidence": "lowchart 2077124149-3529200860 (16,900원 로켓배송, 리뷰 101). 200ml는 트래커 검색 상위에 안 잡힘",
+       "thumb": "assets/thumbs/7.jpg"
       },
       {
        "id": 8,
@@ -659,7 +691,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "펠로우 드리퍼 X 자체의 쿠팡 리스팅은 찾지 못함",
-       "evidence": "트래커·일반 웹검색 모두 쿠팡 상품 미확인 — 29CM·SSF샵·오늘의집·한섬EQL(117,000원)에만 존재. 같은 펠로우 브랜드는 쿠팡에 일부 있음(펠로우 스태그 전기주전자 FLE-03C 264,758원 timing, 펠로우 카터 무브 머그 52,700원 로켓 lowchart)"
+       "evidence": "트래커·일반 웹검색 모두 쿠팡 상품 미확인 — 29CM·SSF샵·오늘의집·한섬EQL(117,000원)에만 존재. 같은 펠로우 브랜드는 쿠팡에 일부 있음(펠로우 스태그 전기주전자 FLE-03C 264,758원 timing, 펠로우 카터 무브 머그 52,700원 로켓 lowchart)",
+       "thumb": "assets/thumbs/8.jpg"
       }
      ]
     },
@@ -688,7 +721,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwl1yvca",
        "blocked": null,
        "note": "동일 모델(FG-25BW09WH). 29CM 89,900원 대비 쿠팡 72,900원",
-       "evidence": "lowchart 9210983018-27209656258 (10% 80,910→72,900원, 로켓배송, 리뷰 26)"
+       "evidence": "lowchart 9210983018-27209656258 (10% 80,910→72,900원, 로켓배송, 리뷰 26)",
+       "thumb": "assets/thumbs/9.jpg"
       },
       {
        "id": 10,
@@ -706,7 +740,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 단독 상품(홈브루아이디어클럽 작가), 쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 뚜누 없음 — 코시나·코멧·루나비스·무식이네 등 타 브랜드 규조토 매트만 검색"
+       "evidence": "트래커 검색 상위에 뚜누 없음 — 코시나·코멧·루나비스·무식이네 등 타 브랜드 규조토 매트만 검색",
+       "thumb": "assets/thumbs/10.jpg"
       },
       {
        "id": 11,
@@ -724,7 +759,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM 브랜드, 쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 온기브 없음 — COORA·크크라이프·멜루나·위잉위잉 등 타 브랜드 알러지케어 스트라이프 차렵이불만 검색"
+       "evidence": "트래커 검색 상위에 온기브 없음 — COORA·크크라이프·멜루나·위잉위잉 등 타 브랜드 알러지케어 스트라이프 차렵이불만 검색",
+       "thumb": "assets/thumbs/11.jpg"
       },
       {
        "id": 12,
@@ -742,7 +778,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 브랜드(슬로우베드) 다른 베개 — 클라우드 경추베개 자체는 쿠팡에서 확인 못함",
-       "evidence": "lowchart 8849758506-25797142976 (41,260원 로켓배송, 리뷰 8) / 슬로우베드 머드 메모리폼 베개 79,000원(7813855007-21728993759)도 존재. '클라우드 경추베개'는 미발견"
+       "evidence": "lowchart 8849758506-25797142976 (41,260원 로켓배송, 리뷰 8) / 슬로우베드 머드 메모리폼 베개 79,000원(7813855007-21728993759)도 존재. '클라우드 경추베개'는 미발견",
+       "thumb": "assets/thumbs/12.jpg"
       },
       {
        "id": 13,
@@ -760,7 +797,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 브랜드 피치기모 잠옷 — 쿠팡 상품ID(직링크)는 미확인",
-       "evidence": "timing.im에서 확인(74% 22,900원, 판매자로켓). lowchart엔 '주디앤 여성 포르시지아 긴팔 파자마 상하의 세트' 10,900원 로켓배송(7590112732-20054941668)도 추적 중. '베이직 피치기모' 동일 모델은 미발견"
+       "evidence": "timing.im에서 확인(74% 22,900원, 판매자로켓). lowchart엔 '주디앤 여성 포르시지아 긴팔 파자마 상하의 세트' 10,900원 로켓배송(7590112732-20054941668)도 추적 중. '베이직 피치기모' 동일 모델은 미발견",
+       "thumb": "assets/thumbs/13.jpg"
       },
       {
        "id": 14,
@@ -778,7 +816,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 에덴느 없음 — 레시앙뜨·스칸디앤홈 등 타 브랜드 러그만 검색"
+       "evidence": "트래커 검색 상위에 에덴느 없음 — 레시앙뜨·스칸디앤홈 등 타 브랜드 러그만 검색",
+       "thumb": "assets/thumbs/14.jpg"
       },
       {
        "id": 15,
@@ -796,7 +835,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 쉐어룸 없음 — 엔디미온·아이닉스 등 타 브랜드 밍크 극세사 소파패드만 검색"
+       "evidence": "트래커 검색 상위에 쉐어룸 없음 — 엔디미온·아이닉스 등 타 브랜드 밍크 극세사 소파패드만 검색",
+       "thumb": "assets/thumbs/15.jpg"
       },
       {
        "id": 16,
@@ -814,7 +854,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '수아레' 없음 — 몽골·CJ·아너러블 등 타 브랜드 캐시미어 머플러만 검색"
+       "evidence": "트래커 검색 상위에 '수아레' 없음 — 몽골·CJ·아너러블 등 타 브랜드 캐시미어 머플러만 검색",
+       "thumb": "assets/thumbs/16.jpg"
       }
      ]
     }
@@ -852,7 +893,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '센느파리' 없음 — 타 브랜드 크리스탈 와인잔만 검색"
+       "evidence": "트래커 검색 상위에 '센느파리' 없음 — 타 브랜드 크리스탈 와인잔만 검색",
+       "thumb": "assets/thumbs/17.jpg"
       },
       {
        "id": 18,
@@ -870,7 +912,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '로파 서울' 없음 — 오덴세·루미낙 등 타 브랜드 테이블웨어만 검색"
+       "evidence": "트래커 검색 상위에 '로파 서울' 없음 — 오덴세·루미낙 등 타 브랜드 테이블웨어만 검색",
+       "thumb": "assets/thumbs/18.jpg"
       },
       {
        "id": 19,
@@ -888,7 +931,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmaw4bs",
        "blocked": null,
        "note": "동일 모델(알레산드로M) 컬러 옵션 차이 — 29CM은 레드 단품 116,250원",
-       "evidence": "lowchart 6271018878-12824476785 (79,000원 로켓배송, 리뷰 114, 최저 44,690원 이력). timing에 '알레시 알레산드로 엠 와인오프너 A' 55,990원(41% 79,000원, 판매자배송)도 존재"
+       "evidence": "lowchart 6271018878-12824476785 (79,000원 로켓배송, 리뷰 114, 최저 44,690원 이력). timing에 '알레시 알레산드로 엠 와인오프너 A' 55,990원(41% 79,000원, 판매자배송)도 존재",
+       "thumb": "assets/thumbs/19.jpg"
       },
       {
        "id": 20,
@@ -906,7 +950,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '빌라더레이블' 없음 — 글렌캐런·스월 등 타 브랜드 위스키 글래스 세트만 검색"
+       "evidence": "트래커 검색 상위에 '빌라더레이블' 없음 — 글렌캐런·스월 등 타 브랜드 위스키 글래스 세트만 검색",
+       "thumb": "assets/thumbs/20.jpg"
       },
       {
        "id": 21,
@@ -924,7 +969,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '왈왈스튜디오' 없음 — 치즈 플래터(식품)만 검색"
+       "evidence": "트래커 검색 상위에 '왈왈스튜디오' 없음 — 치즈 플래터(식품)만 검색",
+       "thumb": "assets/thumbs/21.jpg"
       },
       {
        "id": 22,
@@ -942,7 +988,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmfvap2",
        "blocked": null,
        "note": "같은 브랜드·같은 인칸토 라인의 다른 품목",
-       "evidence": "lowchart 92053475-286142302 (12% 47,500→41,680원 로켓배송, 리뷰 84) / VBCCASA 인칸토 시리얼볼 레이스 18cm 2개 63,600원(92053477-29305233584) / VBC CASA 인칸토 디너접시 6종 택1 37,900원 판매자로켓(timing). '인칸토 올리브 보트 37cm'는 미발견"
+       "evidence": "lowchart 92053475-286142302 (12% 47,500→41,680원 로켓배송, 리뷰 84) / VBCCASA 인칸토 시리얼볼 레이스 18cm 2개 63,600원(92053477-29305233584) / VBC CASA 인칸토 디너접시 6종 택1 37,900원 판매자로켓(timing). '인칸토 올리브 보트 37cm'는 미발견",
+       "thumb": "assets/thumbs/22.jpg"
       },
       {
        "id": 23,
@@ -960,7 +1007,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 '모머위켄드' 없음 — 무드포인트 등 타사 홈파티 세트만 검색"
+       "evidence": "트래커 검색 상위에 '모머위켄드' 없음 — 무드포인트 등 타사 홈파티 세트만 검색",
+       "thumb": "assets/thumbs/23.jpg"
       },
       {
        "id": 24,
@@ -978,7 +1026,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmkzCUu",
        "blocked": null,
        "note": "같은 브랜드 퍼퓸 핸드크림 라인",
-       "evidence": "lowchart 7721632759-20806851387 (38,800원 로켓배송, 리뷰 279). timing에 '딥퍼랑스 퍼퓸 핸드크림/립밤 듀오 세트' 26,690원, '핸드크림/헤어미스트 듀오 세트' 51,760원(판매자로켓)도 존재 — 29CM의 '핸드크림 듀오 기프트 세트 8종 택2' 동일 상품은 미발견"
+       "evidence": "lowchart 7721632759-20806851387 (38,800원 로켓배송, 리뷰 279). timing에 '딥퍼랑스 퍼퓸 핸드크림/립밤 듀오 세트' 26,690원, '핸드크림/헤어미스트 듀오 세트' 51,760원(판매자로켓)도 존재 — 29CM의 '핸드크림 듀오 기프트 세트 8종 택2' 동일 상품은 미발견",
+       "thumb": "assets/thumbs/24.jpg"
       }
      ]
     },
@@ -1007,7 +1056,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmqqBs4",
        "blocked": null,
        "note": "동일 모델 HTR-01. 29CM 25,000원 vs 쿠팡 21,900원",
-       "evidence": "lowchart 340682848-1084532083 (21,900원 로켓배송, 리뷰 617, 최저 13,670원 이력). timing 동일 상품 21,900원 로켓배송"
+       "evidence": "lowchart 340682848-1084532083 (21,900원 로켓배송, 리뷰 617, 최저 13,670원 이력). timing 동일 상품 21,900원 로켓배송",
+       "thumb": "assets/thumbs/25.jpg"
       },
       {
        "id": 26,
@@ -1025,7 +1075,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmxnTB6",
        "blocked": null,
        "note": "동일 캔들워머 베이직 화이트 — 쿠팡은 캔들 동봉 세트로만 확인",
-       "evidence": "lowchart 8700935446-25266560271 (45,500원 로켓배송, 리뷰 5) / '캔들 7oz + 캔들워머 + 전구 2p 세트, 화이트' 44,550원 로켓(8673087254-25177264911) / 캔들 단품 14,170원(8430610522-24386751409). 캔들워머 베이직 '단품'은 미발견"
+       "evidence": "lowchart 8700935446-25266560271 (45,500원 로켓배송, 리뷰 5) / '캔들 7oz + 캔들워머 + 전구 2p 세트, 화이트' 44,550원 로켓(8673087254-25177264911) / 캔들 단품 14,170원(8430610522-24386751409). 캔들워머 베이직 '단품'은 미발견",
+       "thumb": "assets/thumbs/26.jpg"
       },
       {
        "id": 27,
@@ -1043,7 +1094,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmCsl6y",
        "blocked": null,
        "note": "동일 모델 LFS-HA53 (3구+USB 4포트, 1.8m). 색상 옵션 차이",
-       "evidence": "lowchart 8695036264-25246536016 (22,900원 로켓배송, 리뷰 1,807) / 2종 택1 블랙 25,900원(8695036264-27002687478) / timing 10종 택1 세이지그린 24,100원·라일락 21,950원 판매자로켓"
+       "evidence": "lowchart 8695036264-25246536016 (22,900원 로켓배송, 리뷰 1,807) / 2종 택1 블랙 25,900원(8695036264-27002687478) / timing 10종 택1 세이지그린 24,100원·라일락 21,950원 판매자로켓",
+       "thumb": "assets/thumbs/27.jpg"
       },
       {
        "id": 28,
@@ -1061,7 +1113,8 @@
        "partners_url": null,
        "blocked": "쿠팡 가격 급등으로 보류",
        "note": "동일 모델 CC-104. 12/21 33,900→65,300원으로 급등 상태 — 29CM 33,900원보다 비쌈",
-       "evidence": "lowchart 8509830366-24631827878 (65,300원 로켓배송, 리뷰 304, 최저 33,900원·3주 평균 42,871원)"
+       "evidence": "lowchart 8509830366-24631827878 (65,300원 로켓배송, 리뷰 304, 최저 33,900원·3주 평균 42,871원)",
+       "thumb": "assets/thumbs/28.jpg"
       },
       {
        "id": 29,
@@ -1079,7 +1132,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmHJ8o1",
        "blocked": null,
        "note": "동일 모델 1.3L 스테인리스 일체형 진공 보온 도시락",
-       "evidence": "lowchart 8730639235-25367973274 (60,200원 로켓배송, 리뷰 22) / 화이트 64,910원(8730649330-25368017612) / 모카(반품) 66,120원. timing 60,200원 로켓배송"
+       "evidence": "lowchart 8730639235-25367973274 (60,200원 로켓배송, 리뷰 22) / 화이트 64,910원(8730649330-25368017612) / 모카(반품) 66,120원. timing 60,200원 로켓배송",
+       "thumb": "assets/thumbs/29.jpg"
       },
       {
        "id": 30,
@@ -1097,7 +1151,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmMcyOG",
        "blocked": null,
        "note": "동일 모델 ZT-10DW95 1L, 색상 옵션 차이",
-       "evidence": "lowchart 9271827286-27442474162 (42,210원 로켓배송, 리뷰 239) / 퓨어 바닐라 44,910원(8248083200-23741920672)"
+       "evidence": "lowchart 9271827286-27442474162 (42,210원 로켓배송, 리뷰 239) / 퓨어 바닐라 44,910원(8248083200-23741920672)",
+       "thumb": "assets/thumbs/30.jpg"
       },
       {
        "id": 31,
@@ -1115,7 +1170,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "엘레센스(초텍 계열 브랜드) 모니터바는 쿠팡에 있으나 모델 E1132 확정 불가",
-       "evidence": "timing.im에 '엘레센스 LED 모니터바 스크린바 모니터조명' 92,050원, '엘레센스 2in1 스마트 LED 모니터 조명 백라이트바 스크린바' 129,000원. 쿠팡 상품ID(직링크) 미확인"
+       "evidence": "timing.im에 '엘레센스 LED 모니터바 스크린바 모니터조명' 92,050원, '엘레센스 2in1 스마트 LED 모니터 조명 백라이트바 스크린바' 129,000원. 쿠팡 상품ID(직링크) 미확인",
+       "thumb": "assets/thumbs/31.jpg"
       },
       {
        "id": 32,
@@ -1133,7 +1189,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "동일 상품명·브랜드. 직링크는 미확인",
-       "evidence": "timing.im에서 22,780원(6% 24,200원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. lowchart엔 플랜룩스 다른 제품(바네딕 펜던트 31,900원)만 검색"
+       "evidence": "timing.im에서 22,780원(6% 24,200원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. lowchart엔 플랜룩스 다른 제품(바네딕 펜던트 31,900원)만 검색",
+       "thumb": "assets/thumbs/32.jpg"
       }
      ]
     }
@@ -1171,7 +1228,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 하울린 없음 — 타 브랜드 플라워 가디건만 검색"
+       "evidence": "트래커 검색 상위에 하울린 없음 — 타 브랜드 플라워 가디건만 검색",
+       "thumb": "assets/thumbs/40.jpg"
       },
       {
        "id": 41,
@@ -1189,7 +1247,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 스탠드 스튜디오 없음 — 타 브랜드 핑크 자켓만 검색"
+       "evidence": "트래커 검색 상위에 스탠드 스튜디오 없음 — 타 브랜드 핑크 자켓만 검색",
+       "thumb": "assets/thumbs/41.jpg"
       },
       {
        "id": 42,
@@ -1207,7 +1266,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 KAPITAL·앵커 헥사곤 플리스 없음 — 타 브랜드 플리스 블루종만 검색"
+       "evidence": "트래커 검색 상위에 KAPITAL·앵커 헥사곤 플리스 없음 — 타 브랜드 플리스 블루종만 검색",
+       "thumb": "assets/thumbs/42.jpg"
       },
       {
        "id": 43,
@@ -1225,7 +1285,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 더 프랭키 샵 없음 — 타 브랜드 퀼팅 패딩만 검색"
+       "evidence": "트래커 검색 상위에 더 프랭키 샵 없음 — 타 브랜드 퀼팅 패딩만 검색",
+       "thumb": "assets/thumbs/43.jpg"
       },
       {
        "id": 44,
@@ -1243,7 +1304,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 헤스트라(Hestra) 없음 — 타 브랜드 가죽·방한 장갑만 검색"
+       "evidence": "트래커 검색 상위에 헤스트라(Hestra) 없음 — 타 브랜드 가죽·방한 장갑만 검색",
+       "thumb": "assets/thumbs/44.jpg"
       },
       {
        "id": 45,
@@ -1261,7 +1323,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 자크뮈스 브랜드의 다른 가방",
-       "evidence": "timing.im에서 1,023,000원(48% 1,514,000원, 판매자배송) 확인 — 쿠팡 상품ID(직링크) 미확인. 'Le Bambimou' 동일 모델은 미발견"
+       "evidence": "timing.im에서 1,023,000원(48% 1,514,000원, 판매자배송) 확인 — 쿠팡 상품ID(직링크) 미확인. 'Le Bambimou' 동일 모델은 미발견",
+       "thumb": "assets/thumbs/45.jpg"
       },
       {
        "id": 46,
@@ -1279,7 +1342,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Emma Brewin 없음 — 타 브랜드 페이크퍼 버킷햇만 검색"
+       "evidence": "트래커 검색 상위에 Emma Brewin 없음 — 타 브랜드 페이크퍼 버킷햇만 검색",
+       "thumb": "assets/thumbs/46.jpg"
       }
      ]
     },
@@ -1308,7 +1372,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "TESER 공식몰 중심 브랜드, 쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 TESER 없음 — 타사 극세사 수면가운만 검색"
+       "evidence": "트래커 검색 상위에 TESER 없음 — 타사 극세사 수면가운만 검색",
+       "thumb": "assets/thumbs/33.jpg"
       },
       {
        "id": 34,
@@ -1326,7 +1391,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 삭스더랭귀지 없음 — 삭스판다·싹스탑 등 타 브랜드 울 양말만 검색"
+       "evidence": "트래커 검색 상위에 삭스더랭귀지 없음 — 삭스판다·싹스탑 등 타 브랜드 울 양말만 검색",
+       "thumb": "assets/thumbs/34.jpg"
       },
       {
        "id": 35,
@@ -1344,7 +1410,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 브랜드 밀크 텀블러 라인 (다른 모델)",
-       "evidence": "timing.im에서 32,000원(최저 29,760원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. '트윈원 밀크 보온병 510ml' 동일 모델은 미발견"
+       "evidence": "timing.im에서 32,000원(최저 29,760원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. '트윈원 밀크 보온병 510ml' 동일 모델은 미발견",
+       "thumb": "assets/thumbs/35.jpg"
       },
       {
        "id": 36,
@@ -1362,7 +1429,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "29CM·W컨셉 중심 브랜드, 쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 23.65 없음 — 푸마·락스톤캐나다·아이라 등 타 브랜드 패딩 슬리퍼만 검색"
+       "evidence": "트래커 검색 상위에 23.65 없음 — 푸마·락스톤캐나다·아이라 등 타 브랜드 패딩 슬리퍼만 검색",
+       "thumb": "assets/thumbs/36.jpg"
       },
       {
        "id": 37,
@@ -1380,7 +1448,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmRfOIC",
        "blocked": null,
        "note": "동일 모델 OEBK-002NV 네이비",
-       "evidence": "lowchart 8425098701-24373854846 (18% 78,000→64,000원 로켓배송, 리뷰 451) / 베이지 OEBK-002BE 64,000원(8425098701-26698596036) / 코듀 98,000원. timing 동일 64,000원 로켓배송"
+       "evidence": "lowchart 8425098701-24373854846 (18% 78,000→64,000원 로켓배송, 리뷰 451) / 베이지 OEBK-002BE 64,000원(8425098701-26698596036) / 코듀 98,000원. timing 동일 64,000원 로켓배송",
+       "thumb": "assets/thumbs/37.jpg"
       },
       {
        "id": 38,
@@ -1398,7 +1467,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 할렌(HALDEN) 없음 — 스위메이블·알음알음·YALE 등 타 브랜드 이어머프만 검색"
+       "evidence": "트래커 검색 상위에 할렌(HALDEN) 없음 — 스위메이블·알음알음·YALE 등 타 브랜드 이어머프만 검색",
+       "thumb": "assets/thumbs/38.jpg"
       },
       {
        "id": 39,
@@ -1416,7 +1486,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 마크모크 없음 — 글램공식·주디앤·킹얀 등 타 브랜드 니트 핸드워머만 검색"
+       "evidence": "트래커 검색 상위에 마크모크 없음 — 글램공식·주디앤·킹얀 등 타 브랜드 니트 핸드워머만 검색",
+       "thumb": "assets/thumbs/39.jpg"
       }
      ]
     }
@@ -1454,7 +1525,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 바카라 없음 — 타 브랜드 크리스마스 트리·오너먼트만 검색"
+       "evidence": "트래커 검색 상위에 바카라 없음 — 타 브랜드 크리스마스 트리·오너먼트만 검색",
+       "thumb": "assets/thumbs/47.jpg"
       },
       {
        "id": 48,
@@ -1472,7 +1544,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 시르 트루동 없음 — 타 브랜드 크리스마스 캔들만 검색"
+       "evidence": "트래커 검색 상위에 시르 트루동 없음 — 타 브랜드 크리스마스 캔들만 검색",
+       "thumb": "assets/thumbs/48.jpg"
       },
       {
        "id": 49,
@@ -1490,7 +1563,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 크리스토플 없음 — 타 브랜드 캔들홀더만 검색"
+       "evidence": "트래커 검색 상위에 크리스토플 없음 — 타 브랜드 캔들홀더만 검색",
+       "thumb": "assets/thumbs/49.jpg"
       },
       {
        "id": 50,
@@ -1508,7 +1582,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 진orи 오리엔테 이탈리아노 라인의 다른 사이즈(21cm 디저트)",
-       "evidence": "timing.im에서 161,470원(6% 170,910원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. '디너 플레이트 26.5cm' 동일 사이즈는 미발견"
+       "evidence": "timing.im에서 161,470원(6% 170,910원) 로켓배송 확인 — 쿠팡 상품ID(직링크) 미확인. '디너 플레이트 26.5cm' 동일 사이즈는 미발견",
+       "thumb": "assets/thumbs/50.jpg"
       },
       {
        "id": 51,
@@ -1526,7 +1601,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwmWBSk8",
        "blocked": null,
        "note": "로얄코펜하겐 브랜드는 쿠팡 로켓배송으로 존재하나 다른 제품",
-       "evidence": "lowchart 8435933457-24541935452 (133,400원 로켓배송, 리뷰 10) / 팔메테 블로썸 플레이트 70,400원(8480827393-24541935657) / 플루티드 메가 딥 플레이트 157,520원(212965-416137). 2026 크리스마스 플레이트는 미발견"
+       "evidence": "lowchart 8435933457-24541935452 (133,400원 로켓배송, 리뷰 10) / 팔메테 블로썸 플레이트 70,400원(8480827393-24541935657) / 플루티드 메가 딥 플레이트 157,520원(212965-416137). 2026 크리스마스 플레이트는 미발견",
+       "thumb": "assets/thumbs/51.jpg"
       },
       {
        "id": 52,
@@ -1544,7 +1620,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 아우도·쿠부스 없음 — 타 브랜드 골드 소품만 검색"
+       "evidence": "트래커 검색 상위에 아우도·쿠부스 없음 — 타 브랜드 골드 소품만 검색",
+       "thumb": "assets/thumbs/52.jpg"
       },
       {
        "id": 53,
@@ -1562,7 +1639,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwm2Tm3g",
        "blocked": null,
        "note": "빌레로이앤보흐 브랜드는 쿠팡에 있으나 다른 라인(매뉴팩처락)",
-       "evidence": "lowchart 7940193814-21867439866 (28,930원 로켓배송, 리뷰 28) / 매뉴팩처락 쿠페 브래드접시 16cm 블랙 24,900원 판매자로켓(timing, 리뷰 195). '라 불 블랙'은 미발견"
+       "evidence": "lowchart 7940193814-21867439866 (28,930원 로켓배송, 리뷰 28) / 매뉴팩처락 쿠페 브래드접시 16cm 블랙 24,900원 판매자로켓(timing, 리뷰 195). '라 불 블랙'은 미발견",
+       "thumb": "assets/thumbs/53.jpg"
       }
      ]
     },
@@ -1591,7 +1669,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 폴렌 브랜드의 다른 가방",
-       "evidence": "timing.im에서 359,000원 판매자배송 확인 — 쿠팡 상품ID(직링크) 미확인. 'Cyme Mini' 동일 모델은 미발견(폴렌 스마일백 73,300원 등은 타 셀러 유사품)"
+       "evidence": "timing.im에서 359,000원 판매자배송 확인 — 쿠팡 상품ID(직링크) 미확인. 'Cyme Mini' 동일 모델은 미발견(폴렌 스마일백 73,300원 등은 타 셀러 유사품)",
+       "thumb": "assets/thumbs/54.jpg"
       },
       {
        "id": 55,
@@ -1609,7 +1688,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 BULY 없음 — 타 브랜드 아세테이트 빗만 검색"
+       "evidence": "트래커 검색 상위에 BULY 없음 — 타 브랜드 아세테이트 빗만 검색",
+       "thumb": "assets/thumbs/55.jpg"
       },
       {
        "id": 56,
@@ -1627,7 +1707,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 셀린느 헤어클립 없음 — 셀린느 이너백·타 브랜드 헤어클립만 검색"
+       "evidence": "트래커 검색 상위에 셀린느 헤어클립 없음 — 셀린느 이너백·타 브랜드 헤어클립만 검색",
+       "thumb": "assets/thumbs/56.jpg"
       },
       {
        "id": 57,
@@ -1645,7 +1726,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 토템(Toteme) 없음 — '토템 스카프' 키워드 잡화(6,500원)와 타 브랜드 실크 스카프만 검색"
+       "evidence": "트래커 검색 상위에 토템(Toteme) 없음 — '토템 스카프' 키워드 잡화(6,500원)와 타 브랜드 실크 스카프만 검색",
+       "thumb": "assets/thumbs/57.jpg"
       },
       {
        "id": 58,
@@ -1663,7 +1745,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 소피 부하이 없음 — 타 브랜드 실버 후프 이어링만 검색"
+       "evidence": "트래커 검색 상위에 소피 부하이 없음 — 타 브랜드 실버 후프 이어링만 검색",
+       "thumb": "assets/thumbs/58.jpg"
       },
       {
        "id": 59,
@@ -1681,7 +1764,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 슬로우다운 스튜디오 없음 — 하이앤드라이 등 타 브랜드 태피스트리 블랭킷만 검색"
+       "evidence": "트래커 검색 상위에 슬로우다운 스튜디오 없음 — 하이앤드라이 등 타 브랜드 태피스트리 블랭킷만 검색",
+       "thumb": "assets/thumbs/59.jpg"
       },
       {
        "id": 60,
@@ -1699,7 +1783,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 조지 젠슨 없음 — 타 브랜드 캔들홀더만 검색"
+       "evidence": "트래커 검색 상위에 조지 젠슨 없음 — 타 브랜드 캔들홀더만 검색",
+       "thumb": "assets/thumbs/60.jpg"
       }
      ]
     },
@@ -1728,7 +1813,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "TE 브랜드 자체는 쿠팡에 일부 있으나 PO-33은 미발견",
-       "evidence": "트래커 검색 상위에 PO-33 없음 — 같은 틴에이지 엔지니어링의 '텍스타일/슬림 케이블 모음' 20,000원(판매자배송, timing)만 확인"
+       "evidence": "트래커 검색 상위에 PO-33 없음 — 같은 틴에이지 엔지니어링의 '텍스타일/슬림 케이블 모음' 20,000원(판매자배송, timing)만 확인",
+       "thumb": "assets/thumbs/61.jpg"
       },
       {
        "id": 62,
@@ -1746,7 +1832,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 MAD et LEN 없음 — 타사 포푸리·디퓨저만 검색"
+       "evidence": "트래커 검색 상위에 MAD et LEN 없음 — 타사 포푸리·디퓨저만 검색",
+       "thumb": "assets/thumbs/62.jpg"
       },
       {
        "id": 63,
@@ -1764,7 +1851,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "lowchart/timing/sisopick에는 없어 1차 검색에서 놓쳤던 건 — 바닥가에서 쿠팡 판매 확인. 로켓 여부 미확인",
-       "evidence": "바닥가(badakga.com, 쿠팡 가격 추적) 2026-12-26 카메라 50~150만원 목록: '라이카 SOFORT 2 하이브리드 폴라로이드 카메라 블랙 19190' 669,000원(추적 3일째 같은 가격) / '(국내정품) Leica 소포트2 / 즉석카메라 / 블랙 /컬스' 900,000원. 다나와에도 쿠팡 853,000원 판매처 표기. 쿠팡 상품ID(직링크)는 미확인"
+       "evidence": "바닥가(badakga.com, 쿠팡 가격 추적) 2026-12-26 카메라 50~150만원 목록: '라이카 SOFORT 2 하이브리드 폴라로이드 카메라 블랙 19190' 669,000원(추적 3일째 같은 가격) / '(국내정품) Leica 소포트2 / 즉석카메라 / 블랙 /컬스' 900,000원. 다나와에도 쿠팡 853,000원 판매처 표기. 쿠팡 상품ID(직링크)는 미확인",
+       "thumb": "assets/thumbs/63.jpg"
       },
       {
        "id": 64,
@@ -1782,7 +1870,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "같은 해밀턴 카키 필드 라인의 다른 모델(킹·가죽) — 쿠팡 상품ID(직링크) 미확인",
-       "evidence": "timing.im에서 835,110원(22% 1,018,200원, 판매자배송) 확인. 'Khaki Field Auto 38mm H70455133'(스틸 브레이슬릿)은 미발견"
+       "evidence": "timing.im에서 835,110원(22% 1,018,200원, 판매자배송) 확인. 'Khaki Field Auto 38mm H70455133'(스틸 브레이슬릿)은 미발견",
+       "thumb": "assets/thumbs/64.jpg"
       },
       {
        "id": 65,
@@ -1800,7 +1889,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 보테가 베네타 없음 — 구찌 카드케이스·타사 인트레치아토 카드지갑만 검색"
+       "evidence": "트래커 검색 상위에 보테가 베네타 없음 — 구찌 카드케이스·타사 인트레치아토 카드지갑만 검색",
+       "thumb": "assets/thumbs/65.jpg"
       },
       {
        "id": 66,
@@ -1818,7 +1908,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwm7zDeS",
        "blocked": null,
        "note": "동일 모델 Beosound A1 3rd Gen, 색상 옵션 차이. 29CM 571,000원 대비 쿠팡 449,100원",
-       "evidence": "lowchart 8797145591-29146504900 (449,100원 로켓배송, 리뷰 81) / 러스틱 레드 449,100원(8797145591-26963074817) / 허니 톤 449,100원(8797145591-25611913878)"
+       "evidence": "lowchart 8797145591-29146504900 (449,100원 로켓배송, 리뷰 81) / 러스틱 레드 449,100원(8797145591-26963074817) / 허니 톤 449,100원(8797145591-25611913878)",
+       "thumb": "assets/thumbs/66.jpg"
       },
       {
        "id": 67,
@@ -1836,7 +1927,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwnbKswu",
        "blocked": null,
        "note": "동일 모델(Stagg EKG Pro 900ml) 매트 화이트 옵션 — 29CM은 Matte Black 350,000원",
-       "evidence": "lowchart 8597081282-24927732573 (297,500원 로켓배송, 리뷰 25). timing에 기본형 '펠로우 스태그 전기주전자 FLE-03C' 264,758원도 존재"
+       "evidence": "lowchart 8597081282-24927732573 (297,500원 로켓배송, 리뷰 25). timing에 기본형 '펠로우 스태그 전기주전자 FLE-03C' 264,758원도 존재",
+       "thumb": "assets/thumbs/67.jpg"
       }
      ]
     },
@@ -1865,7 +1957,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 아크네 스튜디오 없음 — 타 브랜드 니트 바라클라바만 검색(비키누누 16,900원, 네블 24,700원 등)"
+       "evidence": "트래커 검색 상위에 아크네 스튜디오 없음 — 타 브랜드 니트 바라클라바만 검색(비키누누 16,900원, 네블 24,700원 등)",
+       "thumb": "assets/thumbs/68.jpg"
       },
       {
        "id": 69,
@@ -1883,7 +1976,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 글로니 없음 — 타 브랜드 스트라이프 니트 바라클라바만 검색"
+       "evidence": "트래커 검색 상위에 글로니 없음 — 타 브랜드 스트라이프 니트 바라클라바만 검색",
+       "thumb": "assets/thumbs/69.jpg"
       },
       {
        "id": 70,
@@ -1901,7 +1995,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Ganni 없음 — 바잘 모노그램 라벨 소프트 니트 바라클라바(31,000원 로켓, 7006619184-17203008093) 등 타 브랜드만 검색"
+       "evidence": "트래커 검색 상위에 Ganni 없음 — 바잘 모노그램 라벨 소프트 니트 바라클라바(31,000원 로켓, 7006619184-17203008093) 등 타 브랜드만 검색",
+       "thumb": "assets/thumbs/70.jpg"
       },
       {
        "id": 71,
@@ -1919,7 +2014,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 홀츠바일러 없음 — MELLOWN 등 타 브랜드 니트 바라클라바만 검색"
+       "evidence": "트래커 검색 상위에 홀츠바일러 없음 — MELLOWN 등 타 브랜드 니트 바라클라바만 검색",
+       "thumb": "assets/thumbs/71.jpg"
       },
       {
        "id": 72,
@@ -1937,7 +2033,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 마린 세르 없음 — 타 브랜드 기모 바라클라바만 검색"
+       "evidence": "트래커 검색 상위에 마린 세르 없음 — 타 브랜드 기모 바라클라바만 검색",
+       "thumb": "assets/thumbs/72.jpg"
       }
      ]
     }
@@ -1975,7 +2072,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Mou 없음 — 슈뿐·행텐 등 타 브랜드 에스키모/플랫폼 부츠만 검색"
+       "evidence": "트래커 검색 상위에 Mou 없음 — 슈뿐·행텐 등 타 브랜드 에스키모/플랫폼 부츠만 검색",
+       "thumb": "assets/thumbs/73.jpg"
       },
       {
        "id": 74,
@@ -1993,7 +2091,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 이누이키 없음 — 타 브랜드 앵클 부츠만 검색"
+       "evidence": "트래커 검색 상위에 이누이키 없음 — 타 브랜드 앵클 부츠만 검색",
+       "thumb": "assets/thumbs/74.jpg"
       },
       {
        "id": 75,
@@ -2011,7 +2110,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Aeyde 없음 — 타 브랜드 앵클 부츠만 검색"
+       "evidence": "트래커 검색 상위에 Aeyde 없음 — 타 브랜드 앵클 부츠만 검색",
+       "thumb": "assets/thumbs/75.jpg"
       },
       {
        "id": 76,
@@ -2029,7 +2129,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 살롱드쥬 없음 — 에이스·키펀트 등 타 브랜드 리본 퍼 부츠만 검색"
+       "evidence": "트래커 검색 상위에 살롱드쥬 없음 — 에이스·키펀트 등 타 브랜드 리본 퍼 부츠만 검색",
+       "thumb": "assets/thumbs/76.jpg"
       },
       {
        "id": 77,
@@ -2047,7 +2148,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Suicoke 없음 — 타 브랜드 미들 부츠만 검색"
+       "evidence": "트래커 검색 상위에 Suicoke 없음 — 타 브랜드 미들 부츠만 검색",
+       "thumb": "assets/thumbs/77.jpg"
       }
      ]
     }
@@ -2085,7 +2187,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwnhCbXU",
        "blocked": null,
        "note": "브린제코리아(공식 수입)가 쿠팡 로켓배송으로 판매 중 — 같은 슈퍼써모 라인의 하의",
-       "evidence": "lowchart 8493698235-27198156175 (15% 120,000→102,000원 로켓배송, 리뷰 40) / 같은 브린제코리아 '슈퍼마이크로 베이스레이어 C셔츠 화이트' 85,000원 로켓(8054770870-22603069907) / 슈퍼써모 하의 120,000원(8493698235-24580111913). 'Super Thermo Shirt 10200300' 상의 동일 모델은 미발견"
+       "evidence": "lowchart 8493698235-27198156175 (15% 120,000→102,000원 로켓배송, 리뷰 40) / 같은 브린제코리아 '슈퍼마이크로 베이스레이어 C셔츠 화이트' 85,000원 로켓(8054770870-22603069907) / 슈퍼써모 하의 120,000원(8493698235-24580111913). 'Super Thermo Shirt 10200300' 상의 동일 모델은 미발견",
+       "thumb": "assets/thumbs/78.jpg"
       },
       {
        "id": 79,
@@ -2103,7 +2206,8 @@
        "partners_url": "https://link.coupang.com/a/jQnwvEdkBM",
        "blocked": null,
        "note": "같은 밀레 드라이나믹 메쉬 라인의 나시(민소매) — 3/4 크루넥과 다른 컷",
-       "evidence": "lowchart 8904682029-26005858972 (64,820원 로켓배송, 리뷰 36, 역대최저). 'DRYNAMIC MESH 3/4 SLEEVE CREW U006' 동일 모델은 미발견"
+       "evidence": "lowchart 8904682029-26005858972 (64,820원 로켓배송, 리뷰 36, 역대최저). 'DRYNAMIC MESH 3/4 SLEEVE CREW U006' 동일 모델은 미발견",
+       "thumb": "assets/thumbs/79.jpg"
       },
       {
        "id": 80,
@@ -2121,7 +2225,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Aclima 없음 — 타 브랜드 울 크루넥만 검색"
+       "evidence": "트래커 검색 상위에 Aclima 없음 — 타 브랜드 울 크루넥만 검색",
+       "thumb": "assets/thumbs/80.jpg"
       },
       {
        "id": 81,
@@ -2139,7 +2244,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Finetrack 없음 — 타 브랜드 웜업 자켓만 검색"
+       "evidence": "트래커 검색 상위에 Finetrack 없음 — 타 브랜드 웜업 자켓만 검색",
+       "thumb": "assets/thumbs/81.jpg"
       },
       {
        "id": 82,
@@ -2157,7 +2263,8 @@
        "partners_url": null,
        "blocked": null,
        "note": "쿠팡 미확인",
-       "evidence": "트래커 검색 상위에 Woolpower 없음 — 타 브랜드 울 크루넥만 검색"
+       "evidence": "트래커 검색 상위에 Woolpower 없음 — 타 브랜드 울 크루넥만 검색",
+       "thumb": "assets/thumbs/82.jpg"
       }
      ]
     }

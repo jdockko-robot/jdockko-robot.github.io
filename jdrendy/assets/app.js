@@ -151,7 +151,11 @@
       var label = it.blocked ? '보류' : (it.match_type === '쿠팡없음' ? '쿠팡 미확인' : '준비중');
       right = '<span class="qoff">' + esc(label) + '</span>';
     }
-    return '<li class="res-row">' +
+    var thumb = it.thumb
+      ? '<img class="thumb" src="' + esc(ROOT + it.thumb) + '" alt="' + esc(it.brand + ' ' + it.name) + '"' +
+        ' width="72" height="72" loading="lazy" decoding="async">'
+      : '';
+    return '<li class="res-row">' + thumb +
       '<a class="res-link" href="' + esc(href) + '">' +
         '<span class="res-meta">' + esc(rec.dateLabel) + ' · ' + esc(rec.badge) + ' · ' + esc(it.no) + '</span>' +
         '<span class="res-brand">' + esc(it.brand) + '</span>' +
