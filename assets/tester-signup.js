@@ -54,7 +54,7 @@
         box.appendChild(ul);
         // 홈페이지 설치 파일이 아직 있는 앱만 '받기' 안내 (12-28 오너, 항목 231: 텐트아래는 파일 받기를 빼고 테스터로만)
         var files = apps.filter(function (a) { return FILE_APPS[a]; });
-        if (files.length) box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 이 화면 위 " + files.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러 깔아도 돼요."));
+        if (files.length) box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 아래 ‘설치 파일로 받기’를 펼쳐 " + files.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러도 돼요."));
         return box;
       }
 
@@ -87,7 +87,7 @@
         var app = (f.querySelector("input[name=app]:checked") || {}).value;
         var apps = app === "both" ? ["dokgo", "tent"] : app ? [app] : [];
         if (!GMAIL.test(email) || email.split("@")[0].indexOf("..") >= 0) { f.email.focus(); return say("err", "Gmail 주소를 확인해 주세요", "…@gmail.com 으로 끝나는 주소를 넣고 다시 ‘신청하기’를 눌러 주세요."); }
-        if (!apps.length) return say("err", "앱을 골라 주세요", "독고드라이브, 텐트아래, 둘 다 가운데 하나를 고르고 다시 ‘신청하기’를 눌러 주세요.");
+        if (!apps.length) return say("err", "앱을 골라 주세요", "앱을 고르고 다시 ‘신청하기’를 눌러 주세요.");
         if (!f.agree.checked) return say("err", "동의 칸에 체크해 주세요", "개인정보 수집에 동의해야 신청할 수 있어요. 체크하고 다시 ‘신청하기’를 눌러 주세요.");
         if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // 휴대폰 자판 닫기
         busy(true); say("wait", "보내는 중…", "잠깐만 기다려 주세요.");

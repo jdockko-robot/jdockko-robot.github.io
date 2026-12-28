@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="icon" href="assets/krnavi-icon.png">
 <link rel="stylesheet" href="/assets/site-nav.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=11">
+<link rel="stylesheet" href="/assets/beta-install.css?v=12">
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=3"></script>
 <style>
@@ -160,10 +160,9 @@
   <section id="install" aria-labelledby="install-title">
     <h2 id="install-title">앱 하나씩 받기</h2>
     <p class="dl-lead"><mark>초대 코드는 필요 없어요.</mark> 받고 싶은 앱에서 내 폰에 맞는 버튼을 누르세요.</p>
-    <p class="dl-lead"><b>독고드라이브 안드로이드를 전에 여기서 받았다면</b> 아래 ‘독고드라이브 받기’를 다시 눌러 덮어 설치하세요. 새 버전이 깔리고 쓰던 자료는 그대로예요. 텐트아래 안드로이드는 이제 플레이 스토어 테스터로 받아요.</p>
     <p class="dl-warn dl-safari"><b>먼저 Safari로 열어 주세요.</b> 카톡 안에서는 버튼이 막힐 수 있어요. 오른쪽 아래 메뉴에서 ‘Safari로 열기’를 누르세요.</p>
     <p class="dl-warn dl-out"><b>카톡 같은 앱 안에서는 받기가 막힐 수 있어요.</b> 안 열리면 메뉴(⋮)에서 ‘다른 브라우저로 열기’를 누르세요.</p>
-    <div class="dl-cards">
+    <div class="dl-cards" id="tester">
       <div class="dl-card" id="get-dockko" style="--app:#08705f">
         <div class="bi-app-id"><img src="/assets/krnavi-icon.png" alt="" width="48" height="48"><div><h3>독고드라이브</h3><small>한국 도로에 맞춘 내비게이션</small></div></div>
         <div class="dl-box dl-i">
@@ -177,16 +176,33 @@
           </div>
           <a class="dl-btn dl-other" href="/dockko/iphone/"><span>아이폰용 받기</span></a>
         </div>
-        <div class="dl-box dl-a">
+        <div class="dl-box dl-a t-in" id="tester-dokgo">
           <h4>안드로이드 <small>갤럭시 등</small></h4>
-          <p class="no-tf">안드로이드는 TestFlight가 필요 없어요. 바로 받으세요.</p>
+          <p class="no-tf">Gmail로 신청하고 플레이 스토어에서 깔아요. 새 버전도 저절로 와요.</p>
           <div class="dl-full">
-            <a class="dl-btn bi-go-apk" href="https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk"><span>독고드라이브 받기</span></a>
-            <a class="dl-btn bi-go-out" data-open-out="https://jdockko-robot.github.io/dockko/android/" href="https://jdockko-robot.github.io/dockko/android/"><span>독고드라이브 받기<small>인터넷 앱으로 열기</small></span></a>
-            <p>받은 파일을 <b>‘열기’</b> → 처음 한 번 <b>‘설정’</b>에서 <b>‘이 출처 허용’</b> 켜기 → <b>‘설치’</b></p>
-            <p class="dl-ver" data-apk-info="krnavi">안드로이드 설치 파일</p>
-            <p class="dl-ver">설치 파일이 커서 <b>Wi-Fi에서 받으세요.</b></p>
-            <div class="bi-qr"><img src="/assets/qr-page-dockko-android.svg" alt="독고드라이브 안드로이드용 받기 화면 QR 코드" width="132" height="132"><div><b>안드로이드폰으로 찍어 주세요</b><p>안드로이드용 받기 화면이 열려요.</p></div></div>
+            <ol class="t-steps">
+              <li>플레이 스토어에 로그인한 <b>Gmail 주소</b>를 넣고 <b>‘신청하기’</b></li>
+              <li>하루 안에 테스트 명단에 올려 드려요</li>
+              <li><a href="https://play.google.com/apps/testing/com.jdockko.krnavi" target="_blank" rel="noopener">독고드라이브 테스터 되기</a>를 열고 <b>‘테스터 되기’</b> → 플레이 스토어에서 <b>‘설치’</b> <small>(구글 검토가 끝나면 열려요)</small></li>
+            </ol>
+            <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
+              <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+              <input type="radio" name="app" value="dokgo" checked hidden>
+              <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
+              <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
+              <button type="submit">신청하기</button>
+              <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
+            </form>
+            <p class="dl-ver">미리 신청해 두면 구글 검토가 끝나는 날 바로 받을 수 있어요. 참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b></p>
+            <details class="dl-apk">
+              <summary>플레이 스토어 테스트가 열리기 전까지: 설치 파일로 받기</summary>
+              <a class="dl-btn bi-go-apk" href="https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk"><span>독고드라이브 받기</span></a>
+              <a class="dl-btn bi-go-out" data-open-out="https://jdockko-robot.github.io/dockko/android/" href="https://jdockko-robot.github.io/dockko/android/"><span>독고드라이브 받기<small>인터넷 앱으로 열기</small></span></a>
+              <p>받은 파일을 <b>‘열기’</b> → 처음 한 번 <b>‘설정’</b>에서 <b>‘이 출처 허용’</b> 켜기 → <b>‘설치’</b>. 전에 받았다면 다시 받아 덮어 설치하면 쓰던 자료는 그대로예요.</p>
+              <p class="dl-ver" data-apk-info="krnavi">안드로이드 설치 파일</p>
+              <p class="dl-ver">설치 파일이 커서 <b>Wi-Fi에서 받으세요.</b></p>
+            </details>
+            <div class="bi-qr"><img src="/assets/qr-page-dockko-android.svg" alt="독고드라이브 안드로이드용 안내 화면 QR 코드" width="132" height="132"><div><b>안드로이드폰으로 찍어 주세요</b><p>안드로이드용 안내 화면이 열려요.</p></div></div>
           </div>
           <a class="dl-btn dl-other" href="/dockko/android/"><span>안드로이드용 받기</span></a>
         </div>
@@ -205,43 +221,30 @@
           </div>
           <a class="dl-btn dl-other" href="/tent/iphone/"><span>아이폰용 받기</span></a>
         </div>
-        <div class="dl-box dl-a">
+        <div class="dl-box dl-a t-in" id="tester-tent">
           <h4>안드로이드 <small>갤럭시 등</small></h4>
-          <p class="no-tf">텐트아래 안드로이드는 플레이 스토어 테스터로 받아요.</p>
+          <p class="no-tf">Gmail로 신청하고 플레이 스토어에서 깔아요. 새 버전도 저절로 와요.</p>
           <div class="dl-full">
-            <a class="dl-btn" href="#tester"><span>테스터 신청하기</span></a>
-            <p>아래 칸에 Gmail 주소를 넣고 <b>‘신청하기’</b> → 하루 안에 명단에 넣어 드려요 → <b>‘텐트아래 테스터 되기’</b>를 열고 <b>‘테스터 되기’</b> → 플레이 스토어에서 <b>‘설치’</b>. 새 버전도 저절로 와요.</p>
-            <p class="dl-ver">전에 이 홈페이지에서 파일로 받은 텐트아래가 있으면 먼저 지우고 플레이 스토어에서 깔아 주세요.</p>
+            <ol class="t-steps">
+              <li>플레이 스토어에 로그인한 <b>Gmail 주소</b>를 넣고 <b>‘신청하기’</b></li>
+              <li>하루 안에 테스트 명단에 올려 드려요</li>
+              <li><a href="https://play.google.com/apps/testing/com.jdockko.undertent" target="_blank" rel="noopener">텐트아래 테스터 되기</a>를 열고 <b>‘테스터 되기’</b> → 플레이 스토어에서 <b>‘설치’</b></li>
+            </ol>
+            <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
+              <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+              <input type="radio" name="app" value="tent" checked hidden>
+              <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/undertent/privacy.html">개인정보처리방침</a></span></label>
+              <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
+              <button type="submit">신청하기</button>
+              <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
+            </form>
+            <p class="dl-ver">참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b> 플레이 출시 심사에 필요해요. 전에 이 홈페이지에서 파일로 받은 텐트아래가 있으면 먼저 지우고 깔아 주세요.</p>
             <div class="bi-qr"><img src="/assets/qr-page-tent-android.svg" alt="텐트아래 안드로이드용 안내 화면 QR 코드" width="132" height="132"><div><b>안드로이드폰으로 찍어 주세요</b><p>안드로이드용 안내 화면이 열려요.</p></div></div>
           </div>
           <a class="dl-btn dl-other" href="/tent/android/"><span>안드로이드용 안내</span></a>
         </div>
         <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/tent/iphone</code><code>jdockko-robot.github.io/tent/android</code></p>
       </div>
-    </div>
-    <div class="card tester" id="tester" style="--app:#0b7a67">
-      <span class="t-kicker">안드로이드 테스터 모집</span>
-      <h3>갤럭시 쓰시는 분, 정식 출시 전에 먼저 써 보세요</h3>
-      <ul class="t-why">
-        <li>플레이 스토어에서 바로 깔고, 새 버전도 저절로 받아요</li>
-        <li>정식 출시 전 새 기능을 가장 먼저 써 봐요</li>
-        <li>무료예요. 써 보고 불편한 점만 알려 주시면 돼요</li>
-      </ul>
-      <p class="t-note"><b>필요한 것</b> 갤럭시 플레이 스토어에 로그인한 구글 계정(Gmail) 주소. 다른 Gmail을 넣으면 ‘테스터 되기’가 열리지 않아요.</p>
-      <p class="t-note"><b>부탁 한 가지</b> 참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b> 플레이 스토어 정식 출시 심사에 꼭 필요해요.</p>
-      <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
-        <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
-        <fieldset><legend>앱</legend><label class="t-app"><input type="radio" name="app" value="dokgo"><span>독고드라이브</span></label><label class="t-app"><input type="radio" name="app" value="tent"><span>텐트아래</span></label><label class="t-app"><input type="radio" name="app" value="both" checked><span>둘 다</span></label></fieldset>
-        <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. 개인정보처리방침: <a href="/krnavi/privacy.html">독고드라이브</a> · <a href="/undertent/privacy.html">텐트아래</a></span></label>
-        <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
-        <button type="submit">신청하기</button>
-        <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
-      </form>
-      <ol class="t-steps">
-        <li>신청하면 하루 안에 플레이 테스터 명단에 넣어 드려요.</li>
-        <li>그다음 텐트아래는 <a href="https://play.google.com/apps/testing/com.jdockko.undertent" target="_blank" rel="noopener">텐트아래 테스터 되기</a> 링크를 열고 <b>‘테스터 되기’</b>를 누르세요(명단에 들기 전에는 열리지 않아요). 독고드라이브 링크(<a href="#tester">독고드라이브 테스터 되기</a>)는 플레이 비공개 테스트가 구글 검토를 마치면 열려요. 그때까지는 위 칸에 Gmail 을 신청해 두시면 명단에 넣어 드리고, 열리는 날 이 자리에 플레이 ‘테스터 되기’ 링크를 다시 걸어 둘게요.</li>
-        <li>플레이 스토어에서 <b>‘설치’</b>. 이 홈페이지에서 받은 같은 앱이 있으면 먼저 지워 주세요.</li>
-      </ol>
     </div>
     <div class="card dl-faq">
       <h3>자주 묻는 질문</h3>
@@ -263,15 +266,15 @@
           <h4>안드로이드</h4>
           <dl>
           <dt>TestFlight도 받아야 하나요?</dt>
-          <dd>아니요. 안드로이드는 TestFlight가 필요 없어요. 독고드라이브는 <b>‘독고드라이브 받기’</b>, 텐트아래는 <b>‘테스터 신청하기’</b>를 누르면 돼요.</dd>
-          <dt>파일 경고가 나와요</dt>
-          <dd><b>‘무시하고 다운로드’</b>나 <b>‘다운로드’</b>를 누르세요.</dd>
-          <dt>설치가 막혀요</dt>
-          <dd><b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치하세요. <b>끝나면 꼭 다시 켜세요.</b></dd>
+          <dd>아니요. 안드로이드는 Gmail로 신청하고 플레이 스토어에서 깔아요.</dd>
+          <dt>‘테스터 되기’가 안 열려요</dt>
+          <dd>신청하고 명단에 들기 전에는 안 열려요(하루 안). 플레이 스토어에 로그인한 Gmail과 신청한 Gmail이 같은지도 봐 주세요.</dd>
+          <dt>설치 파일을 받을 때 경고가 나와요</dt>
+          <dd><b>‘무시하고 다운로드’</b>나 <b>‘다운로드’</b>를 누르세요. <b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치하세요. <b>끝나면 꼭 다시 켜세요.</b></dd>
           <dt>어떤 폰에서 되나요?</dt>
           <dd>안드로이드 8 이상에서 돼요.</dd>
           <dt>새 버전은 어떻게 받나요?</dt>
-          <dd>아이폰은 TestFlight가 알려 줘요. 안드로이드 독고드라이브는 위 ‘독고드라이브 받기’를 다시 눌러 덮어 설치하세요. 텐트아래는 플레이 스토어가 저절로 받아 줘요.</dd>
+          <dd>아이폰은 TestFlight가, 안드로이드는 플레이 스토어가 알려 줘요. 독고드라이브를 설치 파일로 받았다면 ‘독고드라이브 받기’를 다시 눌러 덮어 설치하세요.</dd>
           </dl>
         </div>
       </div>

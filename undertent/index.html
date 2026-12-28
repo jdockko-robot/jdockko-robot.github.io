@@ -60,7 +60,7 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=11">
+<link rel="stylesheet" href="/assets/beta-install.css?v=12">
 <script src="/assets/tester-signup.js?v=9" defer></script>
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=3"></script>
@@ -256,43 +256,30 @@
           </div>
           <a class="dl-btn dl-other" href="/tent/iphone/"><span>아이폰용 받기</span></a>
         </div>
-        <div class="dl-box dl-a">
+        <div class="dl-box dl-a t-in" id="tester">
           <h4>안드로이드 <small>갤럭시 등</small></h4>
-          <p class="no-tf">텐트아래 안드로이드는 플레이 스토어 테스터로 받아요.</p>
+          <p class="no-tf">Gmail로 신청하고 플레이 스토어에서 깔아요. 새 버전도 저절로 와요.</p>
           <div class="dl-full">
-            <a class="dl-btn" href="#tester"><span>테스터 신청하기</span></a>
-            <p>아래 칸에 Gmail 주소를 넣고 <b>‘신청하기’</b> → 하루 안에 명단에 넣어 드려요 → <b>‘텐트아래 테스터 되기’</b>를 열고 <b>‘테스터 되기’</b> → 플레이 스토어에서 <b>‘설치’</b>. 새 버전도 저절로 와요.</p>
-            <p class="dl-ver">전에 이 홈페이지에서 파일로 받은 텐트아래가 있으면 먼저 지우고 플레이 스토어에서 깔아 주세요.</p>
+            <ol class="t-steps">
+              <li>플레이 스토어에 로그인한 <b>Gmail 주소</b>를 넣고 <b>‘신청하기’</b></li>
+              <li>하루 안에 테스트 명단에 올려 드려요</li>
+              <li><a href="https://play.google.com/apps/testing/com.jdockko.undertent" target="_blank" rel="noopener">텐트아래 테스터 되기</a>를 열고 <b>‘테스터 되기’</b> → 플레이 스토어에서 <b>‘설치’</b></li>
+            </ol>
+            <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
+              <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+              <input type="radio" name="app" value="tent" checked hidden>
+              <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/undertent/privacy.html">개인정보처리방침</a></span></label>
+              <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
+              <button type="submit">신청하기</button>
+              <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
+            </form>
+            <p class="dl-ver">참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b> 플레이 출시 심사에 필요해요. 전에 이 홈페이지에서 파일로 받은 텐트아래가 있으면 먼저 지우고 깔아 주세요.</p>
             <div class="bi-qr"><img src="/assets/qr-page-tent-android.svg" alt="텐트아래 안드로이드용 안내 화면 QR 코드" width="132" height="132"><div><b>안드로이드폰으로 찍어 주세요</b><p>안드로이드용 안내 화면이 열려요.</p></div></div>
           </div>
           <a class="dl-btn dl-other" href="/tent/android/"><span>안드로이드용 안내</span></a>
         </div>
         <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/tent/iphone</code><code>jdockko-robot.github.io/tent/android</code></p>
       </div>
-    </div>
-    <div class="card tester" id="tester" style="--app:#b8470f">
-      <span class="t-kicker">안드로이드 테스터 모집</span>
-      <h3>갤럭시 쓰시는 분, 정식 출시 전에 먼저 써 보세요</h3>
-      <ul class="t-why">
-        <li>플레이 스토어에서 바로 깔고, 새 버전도 저절로 받아요</li>
-        <li>정식 출시 전 새 기능을 가장 먼저 써 봐요</li>
-        <li>무료예요. 써 보고 불편한 점만 알려 주시면 돼요</li>
-      </ul>
-      <p class="t-note"><b>필요한 것</b> 갤럭시 플레이 스토어에 로그인한 구글 계정(Gmail) 주소. 다른 Gmail을 넣으면 ‘테스터 되기’가 열리지 않아요.</p>
-      <p class="t-note"><b>부탁 한 가지</b> 참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b> 플레이 스토어 정식 출시 심사에 꼭 필요해요.</p>
-      <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
-        <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
-        <fieldset><legend>앱</legend><label class="t-app"><input type="radio" name="app" value="tent"><span>텐트아래</span></label><label class="t-app"><input type="radio" name="app" value="dokgo"><span>독고드라이브</span></label><label class="t-app"><input type="radio" name="app" value="both" checked><span>둘 다</span></label></fieldset>
-        <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/undertent/privacy.html">개인정보처리방침</a></span></label>
-        <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
-        <button type="submit">신청하기</button>
-        <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
-      </form>
-      <ol class="t-steps">
-        <li>신청하면 하루 안에 플레이 테스터 명단에 넣어 드려요.</li>
-        <li>그다음 텐트아래는 <a href="https://play.google.com/apps/testing/com.jdockko.undertent" target="_blank" rel="noopener">텐트아래 테스터 되기</a> 링크를 열고 <b>‘테스터 되기’</b>를 누르세요(명단에 들기 전에는 열리지 않아요). 독고드라이브 링크(<a href="#tester">독고드라이브 테스터 되기</a>)는 플레이 비공개 테스트가 구글 검토를 마치면 열려요. 그때까지는 위 칸에 Gmail 을 신청해 두시면 명단에 넣어 드리고, 열리는 날 이 자리에 플레이 ‘테스터 되기’ 링크를 다시 걸어 둘게요.</li>
-        <li>플레이 스토어에서 <b>‘설치’</b>. 이 홈페이지에서 받은 같은 앱이 있으면 먼저 지워 주세요.</li>
-      </ol>
     </div>
     <div class="card dl-faq">
       <h3>자주 묻는 질문</h3>
@@ -312,7 +299,9 @@
           <h4>안드로이드</h4>
           <dl>
           <dt>TestFlight도 받아야 하나요?</dt>
-          <dd>아니요. 안드로이드는 플레이 스토어 테스터로 받아요. 위 <b>‘테스터 신청하기’</b>를 누르세요.</dd>
+          <dd>아니요. 안드로이드는 Gmail로 신청하고 플레이 스토어에서 깔아요.</dd>
+          <dt>‘테스터 되기’가 안 열려요</dt>
+          <dd>신청하고 명단에 들기 전에는 안 열려요(하루 안). 플레이 스토어에 로그인한 Gmail과 신청한 Gmail이 같은지도 봐 주세요.</dd>
           <dt>전에 이 홈페이지에서 파일로 받았어요</dt>
           <dd>먼저 그 앱을 지우고 플레이 스토어에서 깔아 주세요. 로그인해 두면 찜과 예약은 그대로예요.</dd>
           <dt>어떤 폰에서 되나요?</dt>
