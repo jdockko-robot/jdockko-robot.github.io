@@ -180,14 +180,18 @@ html.bi-dev-android .bi-ask { display: none; }
 .tester-msg.info .t-msg-title { color: #1d5bb0; }
 .tester-msg.err { border-color: #d9443a; background: color-mix(in srgb, #d9443a 10%, var(--card)); }
 .tester-msg.err .t-msg-title { color: #b8322a; }
-/* 신청 뒤 차례: ① 테스터 등록하기(구글 그룹) ② 앱 테스트 참여(플레이) ③ 설치. 폰에서 단추가 손가락 크기로 꽉 차게 */
-.tester-msg .t-msg-steps { margin: 6px 0 2px; padding: 0; list-style: none; counter-reset: t-step; display: grid; gap: 12px; }
-.tester-msg .t-msg-steps > li { counter-increment: t-step; position: relative; padding-left: 36px; display: grid; gap: 6px; }
-.tester-msg .t-msg-steps > li::before { content: counter(t-step); position: absolute; left: 0; top: 2px; width: 26px; height: 26px; border-radius: 50%; background: var(--app, #0b7a67); color: #fff; font-weight: 900; font-size: 14px; display: grid; place-items: center; }
+/* 신청 뒤 차례: 2 테스터 등록하기(구글 테스터 모임) 3 앱 테스트 참여(플레이) 4 설치. 페이지 차례 글 1 신청하기에 이어 2부터 센다.
+   폰 390 에서 '독고드라이브 테스트 참여 →'가 한 줄에 들도록 번호 칸·단추 안쪽 여백을 줄였다 */
+.tester-msg .t-msg-steps { margin: 6px 0 2px; padding: 0; list-style: none; counter-reset: t-step 1; display: grid; gap: 12px; }
+.tester-msg .t-msg-steps > li { counter-increment: t-step; position: relative; padding-left: 32px; display: grid; gap: 6px; }
+.tester-msg .t-msg-steps > li::before { content: counter(t-step); position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 50%; background: var(--app, #0b7a67); color: #fff; font-weight: 900; font-size: 14px; display: grid; place-items: center; }
 .tester-msg .t-go-row { display: grid; gap: 6px; }
-.tester-msg a.t-go { display: block; padding: 12px 14px; border-radius: 12px; background: var(--app, #0b7a67); color: #fff; font-weight: 800; font-size: 16px; text-decoration: none; text-align: center; min-height: 24px; }
+.tester-msg a.t-go { display: block; padding: 12px 6px; border-radius: 12px; background: var(--app, #0b7a67); color: #fff; font-weight: 800; font-size: 16px; letter-spacing: -0.02em; text-decoration: none; text-align: center; }
 .tester-msg a.t-go::after { content: "\00a0→"; }
+@media (max-width: 380px) { .tester-msg a.t-go { font-size: 14.5px; padding: 12px 4px; } .tester-msg .t-msg-steps > li { padding-left: 30px; } }
 .tester-msg .t-msg-steps small { color: var(--sub); font-size: 13px; font-weight: 600; }
+/* 테스트가 아직 안 열린 앱: 지금 할 일을 먼저 (본문 굵기, 노란 띠) */
+.tester-msg .t-msg-wait { padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, #e0a100 16%, var(--card)); font-weight: 700; }
 .tester-msg .t-msg-sub { color: var(--sub); font-size: 14px; }
 .tester-msg.wait { border-style: dashed; color: var(--sub); }
 .tester-msg.wait .t-msg-body { color: var(--sub); }
