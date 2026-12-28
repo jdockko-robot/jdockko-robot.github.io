@@ -205,3 +205,19 @@ html.bi-dev-android .bi-ask { display: none; }
 .tester .t-steps a { color: var(--app-fg); font-weight: 700; }
 /* 맨 위 '설치하기' 밑 작은 글 링크 (받기 버튼이 아니라 신청 칸으로 내려가기만) */
 .tester-jump { display: block; width: fit-content; margin-top: 10px; font-size: 15px; font-weight: 700; color: inherit; text-underline-offset: 3px; }
+/* 앱별 안드로이드 칸 안의 테스터 신청 (12-28 항목 230·231: 따로 있던 '안드로이드 테스터 모집' 카드를 앱마다 안드로이드 칸으로 합침) */
+.dl-a.t-in { --app-fg: color-mix(in srgb, var(--app, #12b59a) 90%, #000); scroll-margin-top: 80px; }
+#tester.dl-cards { scroll-margin-top: 80px; }
+@media (prefers-color-scheme: dark) { .dl-a.t-in { --app-fg: color-mix(in srgb, var(--app, #12b59a) 55%, #fff); } }
+.dl-a .t-steps { margin: 0 0 14px; padding-left: 22px; font-size: 15px; line-height: 1.6; display: grid; gap: 4px; }
+.dl-a .t-steps a { color: var(--app-fg); font-weight: 800; }
+.dl-a .t-steps small { color: var(--sub); font-size: 13px; }
+.dl-a .tester-form { margin: 0 0 4px; }
+/* 독고드라이브: 플레이 테스트가 열리기 전까지만 쓰는 설치 파일은 맨 아래 접힌 칸으로 작게 */
+.dl-apk { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); }
+.dl-apk summary { cursor: pointer; font-size: 14px; font-weight: 700; color: var(--sub); padding: 6px 0; }
+.dl-apk[open] summary { margin-bottom: 10px; }
+.dl-apk .dl-btn { font-size: 16px; min-height: 50px; }
+/* 아이폰에서도 '갤럭시 쓰시는 분 →'·/tent/android/ → '#tester' 로 들어오면 안드로이드 신청 칸을 보여 준다(부모님 폰 주소를 대신 넣는 경우, 교차 검토 12-28) */
+html.bi-dev-ios .dl-a.t-in:target .dl-full, html.bi-dev-ios #tester.dl-cards:target .dl-a .dl-full { display: block; }
+html.bi-dev-ios .dl-a.t-in:target .dl-other, html.bi-dev-ios #tester.dl-cards:target .dl-a .dl-other { display: none; }

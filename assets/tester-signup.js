@@ -4,7 +4,7 @@
 // 답은 새 신청이든 이미 있던 주소든 같다(서버가 같은 답을 준다: 남의 주소가 신청돼 있는지 알아낼 수 없게). 점·+꼬리만 다른 Gmail 은 서버가 한 사람으로 합친다.
 // 그래서 '이미 신청돼 있어요'는 이 브라우저에서 같은 편지함·같은 앱으로 신청한 적이 있을 때만 보여 준다(localStorage 에 주소 대신 해시만 둔다).
 // 결과는 단추 바로 아래 색 상자(.tester-msg)로 크게 보이고, 화면 밖이면 그 상자까지 내려 준다(12-28 오너: 안내 없이 칸만 비어 된 건지 몰랐다).
-// 성공 상자에는 고른 앱의 플레이 '테스터 되기' 링크와 바로 깔 수 있는 받기 단추 이름을 같이 보여 준다. 메일은 보내지 않는다(개인정보처리방침: 메일은 보내지 않습니다).
+// 성공 상자에는 고른 앱의 플레이 '테스터 되기' 링크와, 설치 파일이 아직 있는 앱(FILE_APPS)이면 받기 단추 이름을 같이 보여 준다. 메일은 보내지 않는다(개인정보처리방침: 메일은 보내지 않습니다).
 (function () {
   var API = window.TESTER_API || "https://undertent.kr/tent/v1/android-tester";   // TESTER_API: 로컬 시험 때만
   var GMAIL = /^[a-z0-9](?:[a-z0-9.]{0,62}[a-z0-9])?(?:\+[a-z0-9._-]{1,40})?@(?:gmail\.com|googlemail\.com)$/;
@@ -13,6 +13,8 @@
   var PLAY = { dokgo: "https://play.google.com/apps/testing/com.jdockko.krnavi", tent: "https://play.google.com/apps/testing/com.jdockko.undertent" };
   // 아직 플레이 비공개 테스트가 안 열린 앱: 링크 옆에 작은 글. 구글 검토가 끝나 열리면 이 줄에서 빼고 페이지의 '#tester' 자리 링크도 고친다
   var PENDING = { dokgo: "구글 검토가 끝나면 열려요" };
+  // 홈페이지에서 설치 파일로도 받을 수 있는 앱. 텐트아래는 12-28 뺐다(항목 231). 독고드라이브도 플레이 검토가 끝나면 뺀다
+  var FILE_APPS = { dokgo: true };
   var WAIT_MS = 15000;   // 답이 이만큼 없으면 끊고 연결 끊김으로 본다
 
   // 서버 key 와 같은 규칙: 점·+꼬리 빼고 gmail.com
@@ -50,7 +52,9 @@
         });
         box.appendChild(el("span", "t-msg-body", "명단에 넣어 드린 뒤 아래 링크를 열고 ‘테스터 되기’를 눌러 주세요. 그 전에는 열리지 않아요."));
         box.appendChild(ul);
-        box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 이 화면 위 " + apps.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러 깔아도 돼요."));
+        // 홈페이지 설치 파일이 아직 있는 앱만 '받기' 안내 (12-28 오너, 항목 231: 텐트아래는 파일 받기를 빼고 테스터로만)
+        var files = apps.filter(function (a) { return FILE_APPS[a]; });
+        if (files.length) box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 아래 ‘플레이 스토어 테스트가 열리기 전까지: 설치 파일로 받기’ 칸의 " + files.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러도 돼요."));
         return box;
       }
 
@@ -83,7 +87,7 @@
         var app = (f.querySelector("input[name=app]:checked") || {}).value;
         var apps = app === "both" ? ["dokgo", "tent"] : app ? [app] : [];
         if (!GMAIL.test(email) || email.split("@")[0].indexOf("..") >= 0) { f.email.focus(); return say("err", "Gmail 주소를 확인해 주세요", "…@gmail.com 으로 끝나는 주소를 넣고 다시 ‘신청하기’를 눌러 주세요."); }
-        if (!apps.length) return say("err", "앱을 골라 주세요", "독고드라이브, 텐트아래, 둘 다 가운데 하나를 고르고 다시 ‘신청하기’를 눌러 주세요.");
+        if (!apps.length) return say("err", "앱을 골라 주세요", "앱을 고르고 다시 ‘신청하기’를 눌러 주세요.");
         if (!f.agree.checked) return say("err", "동의 칸에 체크해 주세요", "개인정보 수집에 동의해야 신청할 수 있어요. 체크하고 다시 ‘신청하기’를 눌러 주세요.");
         if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // 휴대폰 자판 닫기
         busy(true); say("wait", "보내는 중…", "잠깐만 기다려 주세요.");
