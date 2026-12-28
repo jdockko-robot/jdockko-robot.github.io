@@ -18,14 +18,14 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 | 한쪽에만 보낼 때 | 독고드라이브 | 텐트아래 |
 |---|---|---|
-| 안드로이드용 (독고드라이브: 테스터 신청 + 설치 파일 받기 / 텐트아래: 테스터 신청 → 테스터 되기 → 플레이 설치) | https://jdockko-robot.github.io/dockko/android | https://jdockko-robot.github.io/tent/android |
+| 안드로이드용 (독고드라이브: 테스터 신청 + 설치 파일 받기 / 텐트아래: 테스터 신청 → 테스터 등록(구글 그룹 가입) → 테스트 참여 → 플레이 설치) | https://jdockko-robot.github.io/dockko/android | https://jdockko-robot.github.io/tent/android |
 | 아이폰용 (버튼 두 개: ① TestFlight 설치 ② 앱 설치) | https://jdockko-robot.github.io/dockko/iphone | https://jdockko-robot.github.io/tent/iphone |
 
 `/dockko/galaxy`, `/tent/galaxy` 는 android 주소로 넘기는 다른 이름이다.
 옛 철자 `/dokgo/`, `/dokgo/iphone/`, `/dokgo/android/`, `/dokgo/galaxy/` 는 `/dockko/…` 로 넘기는 작은 페이지다(이미 보낸 링크용, 지우지 않는다).
 홈(`/`) 순서: 앱 소개(`#apps`) → 앱 하나씩 받기(`#install`) → 두 앱 한 번에 받기(`#both`, /iphone·/android) → 후원 → 연락처.
 소개 페이지(`/krnavi/`, `/undertent/`) 순서: 소개 → 설치하기(`#install`) → 문의·약관. 받기 버튼은 `#install` 에만 두고 맨 위에는 그리로 내려가는 작은 '설치하기'만 둔다.
-안드로이드 테스터 신청 칸(꾸밈 `assets/beta-install.css`, 보내기 `assets/tester-signup.js`)은 12-28(항목 230)부터 앱마다 `#install` 의 안드로이드 칸 안에 그 앱 전용으로 둔다(따로 있던 '안드로이드 테스터 모집' 카드는 없앰). `#tester` 는 홈에서는 앱 카드 묶음, `/krnavi/`·`/undertent/` 에서는 그 앱의 안드로이드 칸이다. 순서: ① Gmail 넣고 '신청하기' ② 하루 안에 테스트 명단(구글 그룹)에 올림 ③ '테스터 되기' 링크(play.google.com/apps/testing/패키지) → 플레이 '설치'. 맨 위에는 '설치하기' 밑에 그리로 내려가는 작은 글 링크(`.tester-jump`)만 둔다. 메일은 약속하지 않는다.
+안드로이드 테스터 신청 칸(꾸밈 `assets/beta-install.css`, 보내기 `assets/tester-signup.js`)은 12-28(항목 230)부터 앱마다 `#install` 의 안드로이드 칸 안에 그 앱 전용으로 둔다(따로 있던 '안드로이드 테스터 모집' 카드는 없앰). `#tester` 는 홈에서는 앱 카드 묶음, `/krnavi/`·`/undertent/` 에서는 그 앱의 안드로이드 칸이다. 순서(12-29 오너, 항목 199: 신청자가 스스로 테스터가 된다): ① Gmail 넣고 '신청하기' → 그 자리 상자에 단추가 나온다 ② '테스터 등록하기'(groups.google.com/g/dockko-undertent-testers, 누구나 가입) → '그룹 가입' ③ '앱이름 테스트 참여'(play.google.com/apps/testing/패키지) → '테스터 되기' ④ 플레이 '설치'. 단추는 신청 뒤 상자에만 두고 페이지 차례 글에는 단추 이름만 적는다. 서버 신청 기록은 그대로 두어 맥 자동화가 예비로 그룹에 넣는다. 맨 위에는 '설치하기' 밑에 그리로 내려가는 작은 글 링크(`.tester-jump`)만 둔다. 메일은 약속하지 않는다.
 `#install` 은 앱마다 아이폰 칸(1 TestFlight 깔기, 2 앱 깔기)과 안드로이드 칸(테스터 신청) 두 칸이다. 독고드라이브 설치 파일은 플레이 테스트가 열리기 전까지 안드로이드 칸 맨 아래 칸(`details.dl-apk`, 지금은 펴 둠)에 둔다. 폰에서는 다른 기기 칸이 버튼 하나로 줄어든다.
 
 짧은 주소의 아이폰용 받기 버튼과 모든 아이폰 QR 은 `/dockko/iphone`, `/tent/iphone` 화면으로 간다. TestFlight 를 먼저 열면 초대 코드를 넣으라는 화면에서 막히는 일이 있어 바로 넘기지 않는다. 이미 보낸 주소라 바꾸거나 지우지 않는다.
@@ -98,9 +98,11 @@ scripts/home-apk.sh undertent --test-release apk-test-1 # 임시 release 로 시
 [안드로이드 (갤럭시 등)]
 ① 아래 링크 열기 → '테스터 신청하기' → 플레이 스토어에 쓰는 Gmail 넣고 '신청하기'
    https://jdockko-robot.github.io/tent/android
-② 하루 안에 명단에 올려 드려요. 그다음 '텐트아래 테스터 되기' 링크 → '테스터 되기'
+② '테스터 등록하기' → 구글 그룹에서 '그룹 가입' (플레이 스토어에 쓰는 같은 구글 계정으로)
+   https://groups.google.com/g/dockko-undertent-testers
+③ '텐트아래 테스트 참여' → '테스터 되기'
    https://play.google.com/apps/testing/com.jdockko.undertent
-③ 플레이 스토어에서 '설치' 누르면 끝! (새 버전도 저절로 와요)
+④ 플레이 스토어에서 '설치' 누르면 끝! (새 버전도 저절로 와요)
 ```
 
 자세한 그림 설명: https://jdockko-robot.github.io/#install
