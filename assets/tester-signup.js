@@ -54,7 +54,7 @@
         box.appendChild(ul);
         // 홈페이지 설치 파일이 아직 있는 앱만 '받기' 안내 (12-28 오너, 항목 231: 텐트아래는 파일 받기를 빼고 테스터로만)
         var files = apps.filter(function (a) { return FILE_APPS[a]; });
-        if (files.length) box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 아래 ‘설치 파일로 받기’를 펼쳐 " + files.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러도 돼요."));
+        if (files.length) box.appendChild(el("span", "t-msg-body t-msg-sub", "지금 바로 쓰려면 아래 ‘플레이 스토어 테스트가 열리기 전까지: 설치 파일로 받기’ 칸의 " + files.map(function (a) { return "‘" + NAMES[a] + " 받기’"; }).join(", ") + "를 눌러도 돼요."));
         return box;
       }
 
