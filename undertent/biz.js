@@ -30,6 +30,12 @@ window.UT_BIZ = {
       join([["주소", b.address && esc(b.address)], ["전화", b.phone && '<a href="tel:' + esc(b.phone.replace(/[^0-9+]/g, "")) + '">' + esc(b.phone) + "</a>"],
         ["이메일", b.email && '<a href="mailto:' + esc(b.email) + '">' + esc(b.email) + "</a>"]])].filter(Boolean);
   };
+  // 통신판매중개자 알림(전자상거래법 제20조 1항). 알리는 쪽은 사업자(상호)라 상호를 앞에, 서비스 이름은 괄호로.
+  window.UT_BROKER = function (b) {
+    b = b || window.UT_BIZ;
+    return esc(b.name || b.service) + (b.name && b.service ? "(" + esc(b.service) + ")" : "") +
+      "은 통신판매중개자이며 예약(캠핑장 이용 계약)의 당사자가 아닙니다. 계약의 당사자는 각 캠핑장(판매자)이고, 캠핑장 이용과 그에 관한 책임은 캠핑장에 있습니다.";
+  };
   function draw() {
     var el = document.getElementById("ut-biz");
     if (!el) return;
@@ -39,7 +45,7 @@ window.UT_BIZ = {
     var extra = []; try { extra = JSON.parse(el.getAttribute("data-extra") || "[]"); } catch (e) {}
     var pre = el.getAttribute("data-prefix") || "";
     el.innerHTML = window.UT_BIZ_LINES(b).map(function (l) { return '<p class="ut-biz-l">' + l + "</p>"; }).join("") +
-      "<p>" + esc(b.service) + "는 통신판매중개자이며 캠핑장 이용 계약의 당사자가 아닙니다. 예약한 캠핑장의 이용과 그에 관한 책임은 각 캠핑장(판매자)에 있습니다.</p>" +
+      "<p>" + window.UT_BROKER(b) + "</p>" +
       "<p>" + (pre ? esc(pre) + " " : "") + extra.concat([[base + "booking-terms.html", "이용약관"], [base + "refund.html", "환불 규정"],
         [base + "partner-terms.html", "입점 약관"], [base + "privacy.html", "개인정보처리방침"]])
         .map(function (x) { return '<a href="' + esc(x[0]) + '">' + esc(x[1]) + "</a>"; }).join(" · ") +
