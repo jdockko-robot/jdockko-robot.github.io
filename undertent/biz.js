@@ -10,7 +10,7 @@ window.UT_BIZ = {
   owner: "독고준",                    // 대표자
   bizNo: "587-08-02966",              // 사업자등록번호
   mailOrderNo: "2025-고양일산동-0914", // 통신판매업 신고번호 (2026-12-23 변경 신고, 도메인 추가)
-  address: "경기도 고양시 일산동구 고봉로531번길 115-9, 5동 4층 401호(성석동, 헤리티지)", // 사업장 주소 (신고증 그대로)
+  address: "경기도 고양시 일산동구 고봉로531번길 115-9, 5동 4층 401호(성석동, 헤리티지)", // 사업장 주소 (사업자등록증 그대로)
   phone: "010-9864-1380",             // 고객센터 전화 (대표 휴대폰). 비우면 안 보인다
   email: "taketime.jd@gmail.com",
   kakao: "https://pf.kakao.com/_cxlTkX/chat",
@@ -30,6 +30,14 @@ window.UT_BIZ = {
       join([["주소", b.address && esc(b.address)], ["전화", b.phone && '<a href="tel:' + esc(b.phone.replace(/[^0-9+]/g, "")) + '">' + esc(b.phone) + "</a>"],
         ["이메일", b.email && '<a href="mailto:' + esc(b.email) + '">' + esc(b.email) + "</a>"]])].filter(Boolean);
   };
+  // 통신판매중개자 알림(전자상거래법 제20조 1항). 알리는 쪽은 사업자(상호)라 상호를 앞에, 서비스 이름은 괄호로.
+  window.UT_BROKER = function (b) {
+    b = b || window.UT_BIZ || {};
+    // 상호(제이디마켓)가 없으면 서비스 이름만. 조사는 괄호 앞 낱말의 받침으로 (제이디마켓(텐트아래)은, 텐트아래는)
+    var main = b.name || b.service || "텐트아래", who = main + (b.name && b.service ? "(" + b.service + ")" : "");
+    var c = main.charCodeAt(main.length - 1), josa = c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 ? "은" : "는";
+    return esc(who) + josa + " 통신판매중개자이며 예약(캠핑장 이용 계약)의 당사자가 아닙니다. 계약의 당사자는 각 캠핑장(판매자)이고, 캠핑장 이용과 그에 관한 책임은 캠핑장에 있습니다.";
+  };
   function draw() {
     var el = document.getElementById("ut-biz");
     if (!el) return;
@@ -39,7 +47,7 @@ window.UT_BIZ = {
     var extra = []; try { extra = JSON.parse(el.getAttribute("data-extra") || "[]"); } catch (e) {}
     var pre = el.getAttribute("data-prefix") || "";
     el.innerHTML = window.UT_BIZ_LINES(b).map(function (l) { return '<p class="ut-biz-l">' + l + "</p>"; }).join("") +
-      "<p>" + esc(b.service) + "는 통신판매중개자이며 캠핑장 이용 계약의 당사자가 아닙니다. 예약한 캠핑장의 이용과 그에 관한 책임은 각 캠핑장(판매자)에 있습니다.</p>" +
+      "<p>" + window.UT_BROKER(b) + "</p>" +
       "<p>" + (pre ? esc(pre) + " " : "") + extra.concat([[base + "booking-terms.html", "이용약관"], [base + "refund.html", "환불 규정"],
         [base + "partner-terms.html", "입점 약관"], [base + "privacy.html", "개인정보처리방침"]])
         .map(function (x) { return '<a href="' + esc(x[0]) + '">' + esc(x[1]) + "</a>"; }).join(" · ") +
