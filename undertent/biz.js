@@ -10,7 +10,7 @@ window.UT_BIZ = {
   owner: "독고준",                    // 대표자
   bizNo: "587-08-02966",              // 사업자등록번호
   mailOrderNo: "2025-고양일산동-0914", // 통신판매업 신고번호 (2026-12-23 변경 신고, 도메인 추가)
-  address: "경기도 고양시 일산동구 고봉로531번길 115-9, 5동 4층 401호(성석동, 헤리티지)", // 사업장 주소 (신고증 그대로)
+  address: "경기도 고양시 일산동구 고봉로531번길 115-9, 5동 4층 401호(성석동, 헤리티지)", // 사업장 주소 (사업자등록증 그대로)
   phone: "010-9864-1380",             // 고객센터 전화 (대표 휴대폰). 비우면 안 보인다
   email: "taketime.jd@gmail.com",
   kakao: "https://pf.kakao.com/_cxlTkX/chat",
@@ -32,9 +32,11 @@ window.UT_BIZ = {
   };
   // 통신판매중개자 알림(전자상거래법 제20조 1항). 알리는 쪽은 사업자(상호)라 상호를 앞에, 서비스 이름은 괄호로.
   window.UT_BROKER = function (b) {
-    b = b || window.UT_BIZ;
-    return esc(b.name || b.service) + (b.name && b.service ? "(" + esc(b.service) + ")" : "") +
-      "은 통신판매중개자이며 예약(캠핑장 이용 계약)의 당사자가 아닙니다. 계약의 당사자는 각 캠핑장(판매자)이고, 캠핑장 이용과 그에 관한 책임은 캠핑장에 있습니다.";
+    b = b || window.UT_BIZ || {};
+    // 상호(제이디마켓)가 없으면 서비스 이름만. 조사는 괄호 앞 낱말의 받침으로 (제이디마켓(텐트아래)은, 텐트아래는)
+    var main = b.name || b.service || "텐트아래", who = main + (b.name && b.service ? "(" + b.service + ")" : "");
+    var c = main.charCodeAt(main.length - 1), josa = c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 ? "은" : "는";
+    return esc(who) + josa + " 통신판매중개자이며 예약(캠핑장 이용 계약)의 당사자가 아닙니다. 계약의 당사자는 각 캠핑장(판매자)이고, 캠핑장 이용과 그에 관한 책임은 캠핑장에 있습니다.";
   };
   function draw() {
     var el = document.getElementById("ut-biz");
