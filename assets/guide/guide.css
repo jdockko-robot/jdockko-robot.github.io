@@ -27,7 +27,6 @@ h1 { margin:0 4px 4px; font-size:min(1.75rem, 11vw); line-height:1.25; letter-sp
 .g-no { border-color:#e5271c; }
 .g-note { font-size:1rem; color:var(--sub); }
 .g-addr { font-weight:800; user-select:all; -webkit-user-select:all; }
-.g-qr { display:block; width:170px; height:170px; margin:14px auto 0; border-radius:12px; background:#fff; }
 .g-more { margin:20px 4px 0; text-align:center; font-size:1rem; }
 .g-more a, .g-card p a { color:inherit; font-weight:800; }
 ul.g-faq { margin:10px 0 0; padding-left:1.2em; font-size:1rem; color:var(--sub); }
@@ -41,7 +40,6 @@ html.bi-dev-android.bi-dev-inapp .g-out { display:flex; }
 /* 다른 기기에서 열었을 때만 */
 html.g-for-ios.bi-dev-ios .g-wrong, html.g-for-android.bi-dev-android .g-wrong { display:none; }
 html.g-for-ios:not(.bi-dev-ios) .g-inapp, html.g-for-android:not(.bi-dev-android) .g-inapp { display:none; }
-html.bi-dev-ios .g-qr, html.bi-dev-android .g-qr { display:none; }
 
 /* '안드로이드는 TestFlight가 필요 없어요' 한 줄: 글자색만 눈에 띄게. 이미 쓰는 주황색, 어두운 화면에서는 밝은 주황 */
 .no-tf { color:#b8470f; }
