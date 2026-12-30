@@ -18,9 +18,9 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="icon" href="assets/krnavi-icon.png">
 <link rel="stylesheet" href="/assets/site-nav.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=16">
+<link rel="stylesheet" href="/assets/beta-install.css?v=17">
 <script src="/assets/android-apps.js"></script>
-<script src="/assets/beta-install.js?v=4"></script>
+<script src="/assets/beta-install.js?v=5"></script>
 <style>
   :root {
     --bg: #f6f8f7; --card: #ffffff; --text: #111816; --sub: #5b6763; --line: #e3e8e6;
@@ -48,7 +48,7 @@
   h2 { font-size: 24px; margin: 0 0 20px; letter-spacing: -0.02em; }
   section { padding: 32px 0; scroll-margin-top: 4em; }
   h2 + .dl-lead { margin-top: -10px; }
-  @media (max-width: 520px) { .hero { padding-top: 18px; } .hero p { font-size: 15px; } .dl-jump { margin-top: 10px; } section { padding: 22px 0; } h2 { margin-bottom: 14px; } }
+  @media (max-width: 520px) { .hero { padding-top: 18px; } .hero p { font-size: 15px; } section { padding: 22px 0; } h2 { margin-bottom: 14px; } }
 
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
   .apps { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
@@ -122,8 +122,13 @@
   <div class="hero">
     <h1>매일 쓰는 앱을 <em>직접</em> 만듭니다.</h1>
     <p>안녕하세요 JD입니다. 가볍고 빠르고 정확한 앱을 만들어요.</p>
-    <a class="dl-jump" href="#install">설치하기</a>
-    <a class="tester-jump" href="#tester">갤럭시 쓰시는 분, 정식 출시 전에 먼저 써 보세요 →</a>
+    <div class="hero-dl hero-dl-light" style="--jump:#0b7a67">
+      <div class="hero-dl-btns">
+        <a class="hero-dl-btn hero-dl-ios" href="#install">iOS(아이폰) 설치</a>
+        <a class="hero-dl-btn hero-dl-and" href="#tester" data-focus-email>Android(갤럭시) 설치</a>
+      </div>
+      <p class="hero-dl-note">Android는 Gmail 신청 뒤 설치돼요</p>
+    </div>
   </div>
 
   <section id="apps">
@@ -137,7 +142,7 @@
             <p class="summary">한국 도로에 맞춘 가벼운 내비게이션</p>
           </div>
         </div>
-        <div class="badges"><span class="badge">아이폰 · 베타</span><span class="badge">안드로이드 · 베타</span></div>
+        <div class="badges"><span class="badge">iOS(아이폰) · 베타</span><span class="badge">Android(갤럭시) · 베타</span></div>
         <p class="pitch">단속카메라·제한속도 안내, 빠른 길·무료 길 비교, 테슬라로 목적지 보내기까지.</p>
         <span class="more">앱 소개 보기 <span aria-hidden="true">→</span></span>
       </a>
@@ -150,7 +155,7 @@
             <p class="summary">캠핑장과 등유 최저가를 한 지도에서</p>
           </div>
         </div>
-        <div class="badges"><span class="badge">아이폰 · 베타</span><span class="badge">안드로이드 · 베타</span></div>
+        <div class="badges"><span class="badge">iOS(아이폰) · 베타</span><span class="badge">Android(갤럭시) · 베타</span></div>
         <p class="pitch">전국 캠핑장·휴양림·백패킹 야영지 찾기와 예약, 가는 길 등유 최저가, 캠핑 장터.</p>
         <span class="more">앱 소개 보기 <span aria-hidden="true">→</span></span>
       </a>

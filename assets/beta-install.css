@@ -155,17 +155,42 @@ html.bi-dev-android.bi-dev-inapp .bi-go-out { display: flex; }
 .dl-faq dd b { color: var(--text); }
 html.bi-dev-ios .dl-help-a, html.bi-dev-android .dl-help-i { display: none; }
 
-/* 맨 위 '설치하기' 및 안드로이드 테스터 이동 링크 */
-.dl-jump {
-  display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px;
-  padding: 0 18px; border-radius: 12px; background: var(--jump, #0b7a67);
-  color: #fff; text-decoration: none; font-size: 16px; font-weight: 800;
+/* 첫 화면 기기별 설치 버튼 2개 (iOS/Android 나란히, 기기 감지 시 해당 버튼을 앞·강조) */
+.hero-dl { margin-top: 16px; max-width: 440px; }
+.hero-dl-btns { display: flex; gap: 10px; align-items: stretch; }
+.hero-dl-btn {
+  flex: 1 1 0; min-width: 0; min-height: 50px; padding: 0 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 13px; border: 1.5px solid transparent;
+  font-size: 15px; font-weight: 800; line-height: 1.25; letter-spacing: -0.02em;
+  text-decoration: none; text-align: center; white-space: nowrap;
+  color: #fff !important;
+  transition: filter .15s, transform .15s;
 }
-.dl-jump:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
-.tester-jump {
-  display: block; width: fit-content; margin-top: 10px;
-  font-size: 15px; font-weight: 700; color: inherit; text-underline-offset: 3px;
+.hero-dl-btn:hover { filter: brightness(1.07); }
+.hero-dl-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.hero-dl-ios { background: #0a66d0; }
+.hero-dl-and { background: var(--jump, #0b7a67); }
+.hero .hero-dl-note, .hero-dl-note { margin: 8px 0 0; font-size: 13.5px; font-weight: 600; line-height: 1.4; color: rgba(255,255,255,.86); }
+.hero .hero-dl-light .hero-dl-note, .hero-dl-light .hero-dl-note { color: var(--sub); }
+
+/* 기기 자동 맞춤: 아이폰은 iOS 앞·강조, 안드로이드는 Android 앞·강조 (미감지/실패 시 둘 다 같은 크기·채움) */
+html.bi-dev-ios .hero-dl-ios { order: -1; flex-grow: 1.2; box-shadow: 0 6px 18px rgba(10,102,208,.35); }
+html.bi-dev-ios .hero-dl-and { background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.42); color: #fff !important; box-shadow: none; }
+html.bi-dev-ios .hero-dl-light .hero-dl-and { background: var(--card); border-color: var(--line); color: var(--text) !important; }
+
+html.bi-dev-android .hero-dl-and { order: -1; flex-grow: 1.2; box-shadow: 0 6px 18px color-mix(in srgb, var(--jump, #0b7a67) 40%, transparent); }
+html.bi-dev-android .hero-dl-ios { background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.42); color: #fff !important; box-shadow: none; }
+html.bi-dev-android .hero-dl-light .hero-dl-ios { background: var(--card); border-color: var(--line); color: var(--text) !important; }
+
+@media (max-width: 420px) {
+  .hero-dl { margin-top: 14px; }
+  .hero-dl-btns { gap: 8px; }
+  .hero-dl-btn { min-height: 48px; padding: 0 8px; font-size: 14px; }
+  .hero .hero-dl-note, .hero-dl-note { font-size: 13px; }
 }
+
+.dl-ios-box, .dl-and-box { scroll-margin-top: 80px; }
 
 /* 안드로이드 전용 신청 폼 */
 .tester-form { display: grid; gap: 12px; width: 100%; min-width: 0; }

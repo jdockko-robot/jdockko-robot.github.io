@@ -59,5 +59,20 @@
     if (android && inapp) document.querySelectorAll("a[data-open-out]").forEach(function (el) {
       el.href = window.BI_OPEN_OUT_URL(el.getAttribute("data-open-out"));
     });
+    // 첫 화면 'Android(갤럭시) 설치' 버튼: 해당 Gmail 신청 칸으로 이동하고 바로 입력 칸에 커서를 둔다.
+    document.querySelectorAll("a[data-focus-email]").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        var id = (el.getAttribute("href") || "").replace(/^#/, "");
+        var target = id ? document.getElementById(id) : null;
+        if (!target) return;
+        var input = target.querySelector('input[type="email"]');
+        e.preventDefault();
+        if (history.replaceState) history.replaceState(null, "", "#" + id);
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (input && input.focus) {
+          try { input.focus({ preventScroll: true }); } catch (err) { input.focus(); }
+        }
+      });
+    });
   });
 })();

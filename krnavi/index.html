@@ -36,15 +36,15 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=16">
+<link rel="stylesheet" href="/assets/beta-install.css?v=17">
 <script src="/assets/tester-signup.js?v=14" defer></script>
 <script src="/assets/android-apps.js"></script>
-<script src="/assets/beta-install.js?v=4"></script>
+<script src="/assets/beta-install.js?v=5"></script>
 <style>
   .shot-in { height:auto; }
   footer a { display:inline-block; }
   #install { scroll-margin-top:4.5em; }
-  .dl-jump { --jump:#0b7a67; }
+  .hero-dl { --jump:#0b7a67; }
   :root {
     --bg:#f6f8f7; --card:#fff; --text:#111816; --sub:#5b6763; --line:#e3e8e6;
     --accent:#19c4a6; --accent-deep:#0b8f79; --accent-shadow:rgba(11,143,121,.35);
@@ -114,11 +114,16 @@
     <div class="hero-in">
       <div>
         <div class="app-id"><img src="/assets/krnavi-icon.png" alt="" width="56" height="56"><b>독고드라이브</b></div>
-        <span class="eyebrow">🚗 아이폰·안드로이드 무료 베타 · 초대 코드 없이 설치</span>
+        <span class="eyebrow">🚗 iOS(아이폰)·Android(갤럭시) 무료 베타 · Android는 Gmail 신청</span>
         <h1>한국 도로에 맞춘<br><em>가벼운 내비</em></h1>
         <p class="lead">단속카메라와 제한속도, 빠른 길과 무료 길을 한눈에 보고 편하게 달려요. 회원가입 없이 바로 써요.</p>
-        <a class="dl-jump" href="#install">설치하기</a>
-        <a class="tester-jump" href="#tester">갤럭시 쓰시는 분, 정식 출시 전에 먼저 써 보세요 →</a>
+        <div class="hero-dl">
+          <div class="hero-dl-btns">
+            <a class="hero-dl-btn hero-dl-ios" href="#ios-install">iOS(아이폰) 설치</a>
+            <a class="hero-dl-btn hero-dl-and" href="#tester" data-focus-email>Android(갤럭시) 설치</a>
+          </div>
+          <p class="hero-dl-note">Android는 Gmail 신청 뒤 설치돼요</p>
+        </div>
       </div>
       <img class="phone" src="/assets/krnavi-camera.jpg" alt="독고드라이브 길안내 화면: 다음 회전, 과속 카메라, 제한속도" width="540" height="1170">
     </div>
@@ -234,7 +239,7 @@
           <p class="dl-no-code">초대 코드는 필요 없어요.</p>
         </div>
         <div class="dl-card-body">
-          <div class="dl-ios-box">
+          <div class="dl-ios-box" id="ios-install">
             <div class="dl-box-head"><h4>iOS(아이폰)</h4><span class="dl-pill dl-pill-ios">이메일 필요 없음</span></div>
             <p class="dl-box-note">아래 버튼으로 바로 까세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b> 차례로 누르세요.</p>
             <ol class="dl-ios-steps">
