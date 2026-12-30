@@ -14,11 +14,11 @@ JD 앱 소개 홈페이지(GitHub Pages). main 에 머지하면 바로 공개된
 
 ## 베타 설치 짧은 주소
 
-12-31(항목 270)부터 모든 설치 화면과 전용 주소(`/dockko`, `/tent`, `/dockko/iphone`, `/dockko/android`, `/tent/iphone`, `/tent/android`, `/iphone`, `/android`)는 QR 없이 **한 카드 안에서 이메일 먼저 → 신청 성공 뒤 아이폰·안드로이드 설치 버튼 위아래 표시** 흐름으로 통일됐다. 기존 주소는 404가 되지 않도록 그대로 유지한다.
+12-31(항목 270)부터 모든 설치 화면과 전용 주소(`/dockko`, `/tent`, `/dockko/iphone`, `/dockko/android`, `/tent/iphone`, `/tent/android`, `/iphone`, `/android`)는 QR 없이 **한 카드 안에서 두 줄 안내(안드로이드만 Gmail / 아이폰은 이메일 필요 없음 강조) → 아이폰 바로 받기 상자 → 안드로이드(갤럭시)만 Gmail 신청 → 신청 성공 뒤 안드로이드 설치 단계만 표시** 흐름으로 통일됐다. 넓은 화면에서는 단일 앱·전용 페이지 카드 안의 아이폰/안드로이드 칸을 나란히 둔다. 기존 주소는 404가 되지 않도록 그대로 유지한다.
 
-- `/dockko`, `/dockko/iphone`, `/dockko/android`: 독고드라이브 한 카드(성공 뒤 아이폰 TestFlight + 안드로이드 설치 파일 받기·테스터 등록·테스트 참여)
-- `/tent`, `/tent/iphone`, `/tent/android`: 텐트아래 한 카드(성공 뒤 아이폰 TestFlight + 안드로이드 테스터 등록·테스트 참여, 파일 받기 없음)
-- `/iphone`, `/android`: 두 앱 한 카드(성공 뒤 두 앱의 아이폰·안드로이드 설치 버튼)
+- `/dockko`, `/dockko/iphone`, `/dockko/android`: 독고드라이브 한 카드(아이폰 바로 설치 + 안드로이드 Gmail 신청 후 설치 파일 받기·테스터 등록·테스트 참여)
+- `/tent`, `/tent/iphone`, `/tent/android`: 텐트아래 한 카드(아이폰 바로 설치 + 안드로이드 Gmail 신청 후 테스터 등록·테스트 참여, 파일 받기 없음)
+- `/iphone`, `/android`: 두 앱 한 카드(두 앱 아이폰 바로 설치 + 두 앱 안드로이드 Gmail 신청)
 - `/dockko/galaxy`, `/tent/galaxy`: android 주소로 넘기는 다른 이름
 - 옛 철자 `/dokgo/`, `/dokgo/iphone/`, `/dokgo/android/`, `/dokgo/galaxy/`: `/dockko/…` 로 넘기는 작은 페이지(이미 보낸 링크용, 지우지 않는다)
 

@@ -36,8 +36,8 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=15">
-<script src="/assets/tester-signup.js?v=12" defer></script>
+<link rel="stylesheet" href="/assets/beta-install.css?v=16">
+<script src="/assets/tester-signup.js?v=13" defer></script>
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=4"></script>
 <style>
@@ -226,17 +226,34 @@
     <p class="dl-warn dl-safari"><b>카톡 안에서는 버튼이 막힐 수 있어요.</b> 오른쪽 아래 메뉴에서 ‘Safari로 열기’를 눌러 주세요.</p>
     <p class="dl-warn dl-out"><b>카톡 안에서는 받기가 막힐 수 있어요.</b> 메뉴(⋮)에서 ‘다른 브라우저로 열기’를 눌러 주세요.</p>
     <div class="dl-cards one">
-      <div class="dl-card" id="tester" style="--app:#08705f">
+      <div class="dl-card" style="--app:#08705f">
         <div class="bi-app-id"><img src="/assets/krnavi-icon.png" alt="" width="48" height="48"><div><h3>독고드라이브</h3><small>한국 도로에 맞춘 내비게이션</small></div></div>
-        <p class="dl-one-line"><mark>초대 코드는 필요 없어요.</mark> Gmail로 신청하면 바로 아래에 아이폰·안드로이드 설치 버튼이 나와요.</p>
-        <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
-          <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
-          <input type="radio" name="app" value="dokgo" checked hidden>
-          <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
-          <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
-          <button type="submit">신청하기</button>
-          <div class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></div>
-        </form>
+        <div class="dl-split-guide">
+          <p class="dl-guide-line"><span class="dl-tag dl-tag-a">안드로이드(갤럭시)</span><span>Gmail을 적고 신청하면 설치 버튼이 나와요</span></p>
+          <p class="dl-guide-line dl-guide-ios"><span class="dl-tag dl-tag-i">아이폰</span><span>이메일 없이 바로 아래 버튼으로 설치</span></p>
+          <p class="dl-no-code">초대 코드는 필요 없어요.</p>
+        </div>
+        <div class="dl-card-body">
+          <div class="dl-ios-box">
+            <div class="dl-box-head"><h4>아이폰</h4><span class="dl-pill dl-pill-ios">이메일 필요 없음</span></div>
+            <p class="dl-box-note">아래 버튼으로 바로 까세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b> 차례로 누르세요.</p>
+            <ol class="dl-ios-steps">
+              <li><a class="dl-ios-btn" href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight 깔기</a><small>이미 있으면 건너뛰세요. 깐 뒤 이 화면으로 돌아오세요.</small></li>
+              <li><a class="dl-ios-btn dl-ios-dokgo" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">독고드라이브 깔기</a></li>
+            </ol>
+          </div>
+          <div class="dl-and-box" id="tester">
+            <div class="dl-box-head"><h4>안드로이드(갤럭시)만</h4><span class="dl-pill dl-pill-and">Gmail 신청</span></div>
+            <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
+              <label class="t-mail">Gmail 주소 (안드로이드·갤럭시만)<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+              <input type="radio" name="app" value="dokgo" checked hidden>
+              <label class="t-agree"><input type="checkbox" name="agree" required><span>안드로이드 테스터 신청용 Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
+              <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
+              <button type="submit">신청하기</button>
+              <div class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></div>
+            </form>
+          </div>
+        </div>
         <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/krnavi/#install</code></p>
       </div>
     </div>
