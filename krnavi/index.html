@@ -36,15 +36,15 @@
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/site-fx.css">
-<link rel="stylesheet" href="/assets/beta-install.css?v=14">
-<script src="/assets/tester-signup.js?v=11" defer></script>
+<link rel="stylesheet" href="/assets/beta-install.css?v=17">
+<script src="/assets/tester-signup.js?v=14" defer></script>
 <script src="/assets/android-apps.js"></script>
-<script src="/assets/beta-install.js?v=3"></script>
+<script src="/assets/beta-install.js?v=5"></script>
 <style>
   .shot-in { height:auto; }
   footer a { display:inline-block; }
   #install { scroll-margin-top:4.5em; }
-  .dl-jump { --jump:#0b7a67; }
+  .hero-dl { --jump:#0b7a67; }
   :root {
     --bg:#f6f8f7; --card:#fff; --text:#111816; --sub:#5b6763; --line:#e3e8e6;
     --accent:#19c4a6; --accent-deep:#0b8f79; --accent-shadow:rgba(11,143,121,.35);
@@ -114,11 +114,16 @@
     <div class="hero-in">
       <div>
         <div class="app-id"><img src="/assets/krnavi-icon.png" alt="" width="56" height="56"><b>독고드라이브</b></div>
-        <span class="eyebrow">🚗 아이폰·안드로이드 무료 베타 · 초대 코드 없이 설치</span>
+        <span class="eyebrow">🚗 iOS(아이폰)·Android(갤럭시) 무료 베타 · Android는 Gmail 신청</span>
         <h1>한국 도로에 맞춘<br><em>가벼운 내비</em></h1>
         <p class="lead">단속카메라와 제한속도, 빠른 길과 무료 길을 한눈에 보고 편하게 달려요. 회원가입 없이 바로 써요.</p>
-        <a class="dl-jump" href="#install">설치하기</a>
-        <a class="tester-jump" href="#tester">갤럭시 쓰시는 분, 정식 출시 전에 먼저 써 보세요 →</a>
+        <div class="hero-dl">
+          <div class="hero-dl-btns">
+            <a class="hero-dl-btn hero-dl-ios" href="#ios-install">iOS(아이폰) 설치</a>
+            <a class="hero-dl-btn hero-dl-and" href="#tester" data-focus-email>Android(갤럭시) 설치</a>
+          </div>
+          <p class="hero-dl-note">Android는 Gmail 신청 뒤 설치돼요</p>
+        </div>
       </div>
       <img class="phone" src="/assets/krnavi-camera.jpg" alt="독고드라이브 길안내 화면: 다음 회전, 과속 카메라, 제한속도" width="540" height="1170">
     </div>
@@ -223,83 +228,63 @@
 
   <section id="install" aria-labelledby="install-title">
     <h2 id="install-title">독고드라이브 설치하기</h2>
-    <p class="dl-lead"><mark>초대 코드는 필요 없어요.</mark> 내 폰에 맞는 버튼을 누르세요.</p>
-    <p class="dl-warn dl-safari"><b>먼저 Safari로 열어 주세요.</b> 카톡 안에서는 버튼이 막힐 수 있어요. 오른쪽 아래 메뉴에서 ‘Safari로 열기’를 누르세요.</p>
-    <p class="dl-warn dl-out"><b>카톡 같은 앱 안에서는 받기가 막힐 수 있어요.</b> 안 열리면 메뉴(⋮)에서 ‘다른 브라우저로 열기’를 누르세요.</p>
+    <p class="dl-warn dl-safari"><b>카톡 안에서는 버튼이 막힐 수 있어요.</b> 오른쪽 아래 메뉴에서 ‘Safari로 열기’를 눌러 주세요.</p>
+    <p class="dl-warn dl-out"><b>카톡 안에서는 받기가 막힐 수 있어요.</b> 메뉴(⋮)에서 ‘다른 브라우저로 열기’를 눌러 주세요.</p>
     <div class="dl-cards one">
-      <div class="dl-card" id="get-dockko" style="--app:#08705f">
+      <div class="dl-card" style="--app:#08705f">
         <div class="bi-app-id"><img src="/assets/krnavi-icon.png" alt="" width="48" height="48"><div><h3>독고드라이브</h3><small>한국 도로에 맞춘 내비게이션</small></div></div>
-        <div class="dl-box dl-i">
-          <h4>아이폰</h4>
-          <div class="dl-full">
-            <a class="dl-btn dl-tf" href="https://apps.apple.com/app/testflight/id899247664"><i aria-hidden="true">1</i><span>TestFlight 깔기</span></a>
-            <p><b>한 번만</b> 깔면 돼요. 이미 있으면 건너뛰세요. 깔고 나서 열지 말고 이 화면으로 돌아오세요.</p>
-            <a class="dl-btn" href="https://testflight.apple.com/join/8meCASGn"><i aria-hidden="true">2</i><span>독고드라이브 깔기</span></a>
-            <p>TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b>를 차례로 누르세요.</p>
-            <div class="bi-qr"><img src="/assets/qr-page-dockko-iphone.svg" alt="독고드라이브 아이폰용 받기 화면 QR 코드" width="132" height="132"><div><b>아이폰으로 찍어 주세요</b><p>아이폰용 받기 화면이 열려요.</p></div></div>
-          </div>
-          <a class="dl-btn dl-other" href="/dockko/iphone/"><span>아이폰용 받기</span></a>
+        <div class="dl-split-guide">
+          <p class="dl-guide-line"><span class="dl-tag dl-tag-a">Android(갤럭시)</span><span>Gmail을 적고 신청하면 설치 버튼이 나와요</span></p>
+          <p class="dl-guide-line dl-guide-ios"><span class="dl-tag dl-tag-i">iOS(아이폰)</span><span>이메일 없이 바로 아래 버튼으로 설치</span></p>
+          <p class="dl-no-code">초대 코드는 필요 없어요.</p>
         </div>
-        <div class="dl-box dl-a t-in" id="tester">
-          <h4>안드로이드 <small>갤럭시 등</small></h4>
-          <p class="no-tf">Gmail로 신청하고 플레이 스토어에서 깔아요. 새 버전도 저절로 와요.</p>
-          <div class="dl-full">
-            <ol class="t-steps">
-              <li>플레이 스토어에 로그인한 <b>Gmail 주소</b>를 넣고 <b>‘신청하기’</b></li>
-              <li>신청하면 나오는 <b>‘테스터 등록하기’</b> → <b>‘그룹 가입’</b> → 뜨는 창에서 한 번 더 <b>‘그룹 가입’</b> <small>(플레이 스토어에 쓰는 같은 구글 계정으로)</small></li>
-              <li><b>‘독고드라이브 테스트 참여’</b> → <b>‘테스터 되기’</b> <small>(구글 검토가 끝나면 열려요)</small></li>
-              <li>플레이 스토어에서 <b>‘설치’</b></li>
+        <div class="dl-card-body">
+          <div class="dl-ios-box" id="ios-install">
+            <div class="dl-box-head"><h4>iOS(아이폰)</h4><span class="dl-pill dl-pill-ios">이메일 필요 없음</span></div>
+            <p class="dl-box-note">아래 버튼으로 바로 까세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b> 차례로 누르세요.</p>
+            <ol class="dl-ios-steps">
+              <li><a class="dl-ios-btn" href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight 깔기</a><small>이미 있으면 건너뛰세요. 깐 뒤 이 화면으로 돌아오세요.</small></li>
+              <li><a class="dl-ios-btn dl-ios-dokgo" href="https://testflight.apple.com/join/8meCASGn" target="_blank" rel="noopener">독고드라이브 깔기</a></li>
             </ol>
+          </div>
+          <div class="dl-and-box" id="tester">
+            <div class="dl-box-head"><h4>Android(갤럭시)</h4><span class="dl-pill dl-pill-and">Gmail 신청</span></div>
             <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
-              <label class="t-mail">Gmail 주소<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
+              <label class="t-mail">Gmail 주소 (Android(갤럭시))<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
               <input type="radio" name="app" value="dokgo" checked hidden>
-              <label class="t-agree"><input type="checkbox" name="agree" required><span>Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
+              <label class="t-agree"><input type="checkbox" name="agree" required><span>Android(갤럭시) 테스터 신청용 Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/krnavi/privacy.html">개인정보처리방침</a></span></label>
               <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
               <button type="submit">신청하기</button>
-              <p class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></p>
+              <div class="tester-msg" role="status" aria-live="polite" aria-atomic="true"></div>
             </form>
-            <p class="dl-ver">미리 신청해 두면 구글 검토가 끝나는 날 바로 받을 수 있어요. 참여한 날부터 <b>14일 동안 앱을 지우지 말아 주세요.</b></p>
-            <details class="dl-apk" open>
-              <summary>플레이 스토어 테스트가 열리기 전까지: 설치 파일로 받기</summary>
-              <a class="dl-btn bi-go-apk" href="https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk"><span>독고드라이브 받기</span></a>
-              <a class="dl-btn bi-go-out" data-open-out="https://jdockko-robot.github.io/dockko/android/" href="https://jdockko-robot.github.io/dockko/android/"><span>독고드라이브 받기<small>인터넷 앱으로 열기</small></span></a>
-              <p>받은 파일을 <b>‘열기’</b> → 처음 한 번 <b>‘설정’</b>에서 <b>‘이 출처 허용’</b> 켜기 → <b>‘설치’</b>. 전에 받았다면 다시 받아 덮어 설치하면 쓰던 자료는 그대로예요.</p>
-              <p class="dl-ver" data-apk-info="krnavi">안드로이드 설치 파일</p>
-            </details>
-            <div class="bi-qr"><img src="/assets/qr-page-dockko-android.svg" alt="독고드라이브 안드로이드용 안내 화면 QR 코드" width="132" height="132"><div><b>안드로이드폰으로 찍어 주세요</b><p>안드로이드용 안내 화면이 열려요.</p></div></div>
           </div>
-          <a class="dl-btn dl-other" href="/dockko/android/"><span>안드로이드용 받기</span></a>
         </div>
-        <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/dockko/iphone</code><code>jdockko-robot.github.io/dockko/android</code></p>
+        <p class="dl-send">친구에게 보낼 주소 <code>jdockko-robot.github.io/krnavi/#install</code></p>
       </div>
     </div>
     <div class="card dl-faq">
       <h3>자주 묻는 질문</h3>
       <div class="dl-help">
         <div class="dl-help-i">
-          <h4>아이폰</h4>
+          <h4>iOS(아이폰)</h4>
           <dl>
           <dt>초대 코드를 넣으라고 나와요</dt>
-          <dd>코드는 필요 없어요. 그 화면을 닫고 이 홈페이지로 돌아와서 <b>‘독고드라이브 깔기’</b> 버튼을 다시 누르세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b>를 차례로 누르면 돼요.</dd>
+          <dd>코드는 필요 없어요. 그 화면을 닫고 여기서 <b>‘독고드라이브 깔기’</b>를 다시 누르세요. TestFlight가 열리면 <b>‘수락’</b>, <b>‘설치’</b> 차례로 누르면 돼요.</dd>
           <dt>TestFlight 대신 인터넷 화면이 나와요</dt>
-          <dd>그 화면에서 <b>‘TestFlight에서 보기’</b>를 누르세요. TestFlight가 없다면 <b>‘TestFlight 깔기’</b>부터 누르세요.</dd>
-          <dt>카카오톡에서 열었더니 안 눌려요</dt>
-          <dd>카톡 안에서는 버튼이 막힐 수 있어요. 오른쪽 아래 메뉴에서 <b>‘Safari로 열기’</b>를 누르세요.</dd>
+          <dd><b>‘TestFlight에서 보기’</b>를 누르세요. 없으면 <b>‘TestFlight 깔기’</b>부터 눌러 주세요.</dd>
+          <dt>카카오톡에서 안 눌려요</dt>
+          <dd>오른쪽 아래 메뉴에서 <b>‘Safari로 열기’</b>를 눌러 주세요.</dd>
           </dl>
         </div>
         <div class="dl-help-a">
-          <h4>안드로이드</h4>
+          <h4>Android(갤럭시)</h4>
           <dl>
-          <dt>TestFlight도 받아야 하나요?</dt>
-          <dd>아니요. 안드로이드는 Gmail로 신청하고 플레이 스토어에서 깔아요.</dd>
           <dt>‘테스터 되기’가 안 열려요</dt>
-          <dd>먼저 <b>‘테스터 등록하기’</b>에서 <b>‘그룹 가입’</b>까지 눌러야 열려요(뜨는 창에서 한 번 더 눌러요). 가입한 구글 계정과 플레이 스토어에 로그인한 계정이 같은지 봐 주세요. ‘권한이 없습니다’만 나오면 크롬에서 열고 오른쪽 위 ‘로그인’으로 구글에 먼저 로그인하세요. 단추가 안 보이면 같은 Gmail로 다시 <b>‘신청하기’</b>를 누르세요. 독고드라이브는 구글 검토가 끝나야 열려요. 그때까지는 위 설치 파일로 받아 쓰세요.</dd>
+          <dd>독고드라이브는 구글 검토가 끝나야 플레이 테스트가 열려요. 그때까지는 신청 뒤 나오는 설치 파일 버튼으로 먼저 받아 쓰세요. 검토가 끝난 뒤 <b>‘테스터 등록하기’</b>의 <b>‘그룹 가입’</b> 단추를 눌러야 열려요.</dd>
           <dt>설치 파일을 받을 때 경고가 나와요</dt>
-          <dd><b>‘무시하고 다운로드’</b>나 <b>‘다운로드’</b>를 누르세요. <b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치하세요. <b>끝나면 꼭 다시 켜세요.</b></dd>
+          <dd><b>‘무시하고 다운로드’</b>를 누르세요. <b>‘보안 위험 자동 차단’</b>이 막으면 설정 → 보안 및 개인정보 보호에서 잠깐 끄고 설치한 뒤 다시 켜 주세요.</dd>
           <dt>어떤 폰에서 되나요?</dt>
-          <dd>안드로이드 8 이상에서 돼요.</dd>
-          <dt>새 버전은 어떻게 받나요?</dt>
-          <dd>플레이 스토어로 깔았으면 저절로 와요. 설치 파일로 받았다면 ‘독고드라이브 받기’를 다시 눌러 덮어 설치하세요.</dd>
+          <dd>안드로이드 8 이상에서 돼요. 설치 파일로 받았다면 새 버전을 다시 받아 덮어 설치하면 자료는 그대로예요.</dd>
           </dl>
         </div>
       </div>
