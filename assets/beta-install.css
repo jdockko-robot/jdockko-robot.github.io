@@ -1,231 +1,327 @@
-/* 아이폰·안드로이드 베타 설치 묶음 (홈, 앱 소개, 짧은 주소 /dockko /tent 에서 같이 쓴다).
-   색은 페이지의 --card, --line, --text, --sub 를 따르고, 앱 버튼 색은 .bi-app 의 --bk, --bk-deep 으로 정한다.
-   어느 기기인지는 beta-install.js 가 <html> 에 bi-dev-ios / bi-dev-android / bi-dev-desktop 을 붙여 정한다.
-   스크립트가 없으면 마우스 쓰는 화면(컴퓨터)에서만 QR 을 보여 준다. */
-.bi { margin: 28px 0 0; padding: 26px 22px; border-radius: 26px; background: var(--card); border: 2px solid var(--line); box-shadow: 0 14px 34px rgba(20,30,28,.08); scroll-margin-top: 72px; }
-.bi-eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; color: #fff; background: #111816; padding: 4px 12px; border-radius: 999px; }
-.bi-eyebrow svg { width: 14px; height: 14px; fill: currentColor; }
-.bi .bi-title { font-size: clamp(26px, 6.4vw, 36px); line-height: 1.25; letter-spacing: -0.03em; margin: 12px 0 6px; }
-.bi .bi-title mark { background: linear-gradient(transparent 58%, #ffe066 58%); color: inherit; padding: 0 2px; }
-.bi-lead { margin: 0 0 18px; color: var(--sub); font-size: 16px; }
-.bi-apps { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 760px) { .bi-apps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.bi-app { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 20px; background: color-mix(in srgb, var(--bk) 9%, var(--card)); border: 1px solid color-mix(in srgb, var(--bk) 30%, var(--line)); }
+/* 홈페이지·앱 소개·전용 설치 페이지 공통 스타일 (항목 270 개정).
+   한 카드 안에서:
+   1) 맨 위 두 줄 안내 (Android(갤럭시) Gmail 신청 / iOS(아이폰) 이메일 없이 바로 아래 버튼 — 강조 배지)
+   2) 모바일(390px): iOS(아이폰) 바로 받기 상자 → Android(갤럭시) Gmail 신청 → 신청 성공 뒤 Android(갤럭시) 단계만 표시
+   3) 넓은 화면(1280px): 단일 앱/전용 페이지는 iOS(아이폰)·Android(갤럭시)를 나란히, 홈 2카드 그리드는 카드 내부 세로 정렬.
+   QR 코드는 전부 제거. */
+
 .bi-app-id { display: flex; align-items: center; gap: 12px; }
 .bi-app-id img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.15); flex: none; }
-.bi-app-id b { display: block; font-size: 19px; letter-spacing: -0.02em; line-height: 1.3; }
+.bi-app-id b, .bi-app-id h3 { display: block; margin: 0; font-size: 20px; letter-spacing: -0.02em; line-height: 1.3; }
 .bi-app-id small { display: block; font-size: 13px; color: var(--sub); }
-.bi-go { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 18px; border-radius: 16px; text-decoration: none; font-weight: 900; font-size: 18px; letter-spacing: -0.01em; color: #fff !important; background: linear-gradient(180deg, var(--bk), var(--bk-deep)); box-shadow: 0 8px 20px color-mix(in srgb, var(--bk-deep) 40%, transparent); text-align: center; line-height: 1.3; }
-.bi-go:hover { filter: brightness(1.05); }
-.bi-go:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-.bi-go svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.bi-go-note { margin: -4px 0 0; font-size: 13px; color: var(--sub); text-align: center; }
-.bi-qr { display: none; align-items: center; gap: 16px; padding: 14px; border-radius: 16px; background: #fff; border: 1px solid #e3e8e6; color: #111816; }
-.bi-qr img { flex: none; width: 132px; height: 132px; display: block; }
-.bi-qr b { display: block; font-size: 17px; line-height: 1.35; margin-bottom: 4px; }
-.bi-qr p { margin: 0; font-size: 14px; color: #4b5653; }
-@media (hover: hover) and (pointer: fine) { .bi-qr { display: flex; } }
-html.bi-dev-ios .bi-qr, html.bi-dev-android .bi-qr { display: none; }
-html.bi-dev-desktop .bi-qr { display: flex; }
 
-
-.bi-steps { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 760px) { .bi-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bi-i .bi-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.bi-steps li { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 18px; background: var(--bg); border: 1px solid var(--line); }
-.bi-pic { flex: none; width: 64px; height: 64px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
-.bi-pic svg { width: 48px; height: 48px; }
-.bi-steps b { display: block; font-size: 17px; line-height: 1.35; margin-bottom: 2px; }
-.bi-steps p { margin: 0; font-size: 15px; color: var(--sub); line-height: 1.55; }
-.bi-steps .say { font-weight: 800; color: var(--text); white-space: nowrap; }
-@media (prefers-color-scheme: dark) { .bi-eyebrow { background: #eef3f1; color: #111816 !important; } .bi .bi-title mark { background: linear-gradient(transparent 62%, rgba(255,214,64,.42) 62%); } }
-
-.bi-faq { margin: 16px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--sub); }
-.bi-faq li { position: relative; padding-left: 18px; margin: 4px 0; }
-.bi-faq li::before { content: "✓"; position: absolute; left: 0; font-weight: 900; color: var(--text); }
-.bi-faq .kakao { display: none; }
-html.bi-dev-inapp .bi-faq .kakao { display: list-item; color: var(--text); font-weight: 700; }
-@media (max-width: 420px) { .bi { padding: 20px 16px; border-radius: 22px; } .bi-app { padding: 14px; } .bi-go { font-size: 17px; } .bi-steps li { padding: 14px; gap: 12px; } .bi-pic { width: 54px; height: 54px; } .bi-pic svg { width: 40px; height: 40px; } }
-
-/* .bi-i 아이폰용, .bi-a 안드로이드용. 받기 버튼은 어느 기기에서나 둘 다 보인다. */
-.bi-app > .bi-i, .bi-app > .bi-a { display: flex; flex-direction: column; gap: 12px; }
-.bi-app > .bi-a { padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--bk) 30%, var(--line)); }
-html.bi-dev-android .bi-app > .bi-a { padding-top: 0; border-top: 0; }
-.bi-sub { margin: 24px 0 0; font-size: 19px; letter-spacing: -0.02em; }
-.bi-sub + .bi-steps { margin-top: 12px; }
-.bi-fine { margin: 12px 0 0; font-size: 13px; color: var(--sub); }
-
-/* 홈·소개 페이지의 받기(#install): 앱마다 아이폰 칸(1 TestFlight, 2 앱)과 안드로이드 칸. 폰에서는 지금 기기 칸이 위로 오고, 다른 기기 칸은 안내 화면으로 가는 버튼 하나만 보인다.
-   기기 구분(html.bi-dev-*)과 카톡 안 열기는 beta-install.js, .bi-go-apk/.bi-go-out/.bi-qr 은 beta-install.css. */
-.dl-lead { margin: 0 0 18px; color: var(--sub); font-size: 16px; }
-.dl-lead mark { color: var(--text); font-weight: 800; background: linear-gradient(transparent 58%, rgba(255,214,64,.55) 58%); }
-.dl-cards, .dl-help { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+/* 설치 섹션 (#install) */
+.dl-cards, .dl-help { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: start; }
 @media (min-width: 760px) { .dl-cards, .dl-help { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.dl-card { display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); scroll-margin-top: 4.5em; }
-.dl-card h3 { margin: 0; font-size: 20px; line-height: 1.3; letter-spacing: -0.02em; }
-.dl-box { padding: 16px; border-radius: 16px; background: var(--bg); border: 1px solid var(--line); }
-.dl-box h4 { margin: 0 0 10px; font-size: 17px; line-height: 1.3; }
-.dl-box h4 small { font-size: 13px; font-weight: 600; color: var(--sub); }
-.dl-box p { margin: 8px 2px 14px; font-size: 15px; line-height: 1.55; }
-.dl-box .dl-full > p:last-of-type { margin-bottom: 0; }
-.dl-box .dl-ver { margin-top: 4px; font-size: 13px; color: var(--sub); }
-.dl-btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 14px; border-radius: 14px; border: 2px solid transparent; background: var(--app); color: #fff; text-decoration: none; text-align: center; font-size: 18px; font-weight: 800; line-height: 1.3; }
-.dl-btn:hover { filter: brightness(1.08); }
-.dl-btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-.dl-btn i { flex: none; min-width: 1.7em; height: 1.7em; border-radius: 1em; background: #fff; color: #111816; font-style: normal; font-size: 16px; display: flex; align-items: center; justify-content: center; }
-.dl-btn small { display: block; font-size: 13px; font-weight: 700; }
-.dl-tf, .dl-both-i { background: #0a66d0; }
-.dl-both-a { background: #08705f; }
-.dl-btn.dl-other { display: none; background: var(--card); color: var(--text); border-color: var(--line); font-size: 16px; min-height: 50px; }
-.dl-card .bi-qr { margin-top: 14px; }
-.dl-card .bi-qr p { margin: 0; }
-.dl-send { margin: 0; font-size: 13px; color: var(--sub); text-align: center; }
-.dl-send code { display: block; font-family: inherit; font-weight: 700; color: var(--text); overflow-wrap: anywhere; }
-.dl-warn { margin: 0 0 16px; padding: 14px 16px; border-radius: 14px; border: 2px solid #e39a12; background: color-mix(in srgb, #e39a12 14%, var(--card)); font-size: 16px; }
+.dl-cards.one { grid-template-columns: minmax(0, 1fr); }
+.dl-cards.one .dl-card { max-width: 860px; }
+
+.dl-card {
+  display: flex; flex-direction: column; gap: 14px;
+  padding: 20px; border-radius: 20px;
+  background: var(--card); border: 2px solid color-mix(in srgb, var(--app, #0b7a67) 35%, var(--line));
+  scroll-margin-top: 80px;
+}
+
+/* 맨 위 두 줄 안내: 아이폰은 이메일이 필요 없다는 사실을 한눈에 강조 */
+.dl-split-guide {
+  display: grid; gap: 8px;
+  padding: 12px 14px; border-radius: 14px;
+  background: var(--bg); border: 1px solid var(--line);
+}
+.dl-guide-line {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px;
+  margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--sub);
+}
+.dl-guide-ios {
+  padding: 8px 10px; border-radius: 10px;
+  background: color-mix(in srgb, #0a66d0 12%, var(--card));
+  border: 1.5px solid color-mix(in srgb, #0a66d0 45%, var(--line));
+  color: var(--text); font-weight: 800; font-size: 15px;
+}
+.dl-tag {
+  display: inline-flex; align-items: center; flex: none;
+  padding: 2px 9px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 800; line-height: 1.4;
+}
+.dl-tag-a {
+  background: color-mix(in srgb, var(--app, #0b7a67) 16%, var(--card));
+  color: var(--text); border: 1px solid color-mix(in srgb, var(--app, #0b7a67) 38%, var(--line));
+}
+.dl-tag-i {
+  background: #0a66d0; color: #fff;
+}
+.dl-no-code {
+  margin: 0; font-size: 13px; font-weight: 700; color: var(--sub);
+}
+
+/* 카드 본문: 모바일 세로(아이폰 → 안드로이드), 단일 앱 넓은 화면은 나란히 2열 */
+.dl-card-body { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 760px) {
+  .dl-cards.one .dl-card-body,
+  .dl-solo-main .dl-card-body { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+}
+
+.dl-ios-box, .dl-and-box {
+  padding: 16px; border-radius: 16px; min-width: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px;
+}
+.dl-ios-box {
+  background: color-mix(in srgb, #0a66d0 8%, var(--card));
+  border: 2px solid color-mix(in srgb, #0a66d0 40%, var(--line));
+}
+.dl-and-box {
+  background: var(--bg);
+  border: 1.5px solid var(--line);
+}
+.dl-box-head {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px;
+}
+.dl-box-head h4 {
+  margin: 0; font-size: 18px; font-weight: 900; line-height: 1.3; letter-spacing: -0.02em; color: var(--text);
+}
+.dl-pill {
+  display: inline-flex; align-items: center;
+  padding: 2px 9px; border-radius: 999px;
+  font-size: 12px; font-weight: 800; line-height: 1.4;
+}
+.dl-pill-ios { background: #0a66d0; color: #fff; }
+.dl-pill-and {
+  background: color-mix(in srgb, var(--app, #0b7a67) 16%, var(--card));
+  color: var(--text); border: 1px solid color-mix(in srgb, var(--app, #0b7a67) 40%, var(--line));
+}
+.dl-box-note { margin: 0; font-size: 14px; line-height: 1.5; color: var(--sub); }
+
+/* 아이폰 바로 설치 버튼 (신청 전에도 항상 보임) */
+.dl-ios-steps {
+  margin: 2px 0 0; padding: 0; list-style: none; counter-reset: ios-step;
+  display: grid; gap: 10px;
+}
+.dl-ios-steps > li {
+  counter-increment: ios-step; position: relative; padding-left: 30px;
+  display: grid; gap: 4px; font-size: 14px; line-height: 1.45;
+}
+.dl-ios-steps > li::before {
+  content: counter(ios-step); position: absolute; left: 0; top: 8px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: #0a66d0; color: #fff;
+  font-weight: 900; font-size: 13px; display: grid; place-items: center;
+}
+.dl-ios-steps small { font-size: 13px; color: var(--sub); line-height: 1.45; }
+.dl-ios-btn {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 10px 12px; border-radius: 12px;
+  background: #0a66d0; color: #fff !important;
+  font-weight: 800; font-size: 16px; line-height: 1.3;
+  letter-spacing: -0.02em; text-decoration: none; text-align: center;
+}
+.dl-ios-btn:hover { filter: brightness(1.07); }
+.dl-ios-btn:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.dl-ios-btn.dl-ios-dokgo { background: #08705f; }
+.dl-ios-btn.dl-ios-tent { background: #b8470f; }
+
+.dl-send {
+  margin: 2px 0 0; padding-top: 12px; border-top: 1px solid var(--line);
+  font-size: 13px; color: var(--sub); text-align: center;
+}
+.dl-send code {
+  display: inline-block; margin-left: 4px; font-family: inherit;
+  font-weight: 700; color: var(--text); overflow-wrap: anywhere;
+}
+
+/* 앱 안 브라우저(카톡 등) 경고: 짧게 남김 */
+.dl-warn {
+  margin: 0 0 14px; padding: 12px 14px; border-radius: 14px;
+  border: 2px solid #e39a12; background: color-mix(in srgb, #e39a12 14%, var(--card));
+  font-size: 15px; line-height: 1.5;
+}
 .dl-safari, .dl-out { display: none; }
 html.bi-dev-ios.bi-dev-inapp .dl-safari, html.bi-dev-android.bi-dev-inapp .dl-out { display: block; }
-/* 자주 묻는 질문: 한 칸 안에서 아이폰 / 안드로이드로 나눈다. 폰에서는 지금 기기 것만 보인다. */
+
+/* 카톡 같은 앱 안 브라우저(안드로이드): 설치 파일 받기 대신 밖에서 열기 */
+.bi-go-out { display: none; }
+html.bi-dev-android.bi-dev-inapp .bi-go-apk { display: none; }
+html.bi-dev-android.bi-dev-inapp .bi-go-out { display: flex; }
+
+/* 자주 묻는 질문 */
 .card.dl-faq { margin-top: 16px; padding: 20px; }
 .dl-faq h3 { margin: 0 0 12px; font-size: 20px; line-height: 1.3; }
 .dl-faq h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
 .dl-faq dl { margin: 0; font-size: 15px; line-height: 1.6; }
-.dl-faq dt { margin-top: 14px; font-size: 16px; font-weight: 800; }
+.dl-faq dt { margin-top: 12px; font-size: 15.5px; font-weight: 800; }
 .dl-faq dt:first-child { margin-top: 0; }
 .dl-faq dt::before { content: "Q. "; }
-.dl-faq dd { margin: 2px 0 0; }
-.dl-both { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15em), 1fr)); }
-.dl-both .dl-btn { min-height: 68px; font-size: 20px; }
-html.bi-dev-ios .dl-a .dl-full, html.bi-dev-android .dl-i .dl-full, html.bi-dev-ios .dl-help-a, html.bi-dev-android .dl-help-i { display: none; }
-html.bi-dev-ios .dl-a .dl-other, html.bi-dev-android .dl-i .dl-other { display: flex; }
-html.bi-dev-android .dl-a { order: 1; } html.bi-dev-android .dl-i { order: 2; } html.bi-dev-android .dl-send { order: 3; }
-html.bi-dev-android .dl-both-a { order: -1; }
-/* 소개 페이지: 앱 하나라서 넓은 화면에서는 아이폰 칸과 안드로이드 칸을 나란히 */
-@media (min-width: 760px) { .dl-cards.one { grid-template-columns: minmax(0, 1fr); } .dl-cards.one .dl-card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .dl-cards.one .bi-app-id, .dl-cards.one .dl-send { grid-column: 1 / -1; } }
-/* 맨 위의 작은 '설치하기': 설치하는 곳(#install)으로 내려간다 */
-.dl-jump { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; padding: 0 18px; border-radius: 12px; background: var(--jump, #0b7a67); color: #fff; text-decoration: none; font-size: 16px; font-weight: 800; }
-.dl-jump:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.dl-faq dd { margin: 2px 0 0; color: var(--sub); }
+.dl-faq dd b { color: var(--text); }
+html.bi-dev-ios .dl-help-a, html.bi-dev-android .dl-help-i { display: none; }
 
-/* 카톡 같은 앱 안 브라우저(안드로이드): 받기 대신 밖에서 열기 */
-.bi-go-out, .bi-out-note { display: none; }
-html.bi-dev-android.bi-dev-inapp .bi-go-apk { display: none; }
-html.bi-dev-android.bi-dev-inapp .bi-go-out { display: flex; }
-html.bi-dev-android.bi-dev-inapp .bi-out-note { display: block; margin: 0; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, #e39a12 14%, var(--card)); border: 1px solid #e39a12; font-size: 14px; }
+/* 첫 화면 기기별 설치 버튼 2개 (iOS/Android 나란히, 기기 감지 시 해당 버튼을 앞·강조) */
+.hero-dl { margin-top: 16px; max-width: 440px; }
+.hero-dl-btns { display: flex; gap: 10px; align-items: stretch; }
+.hero-dl-btn {
+  flex: 1 1 0; min-width: 0; min-height: 50px; padding: 0 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 13px; border: 1.5px solid transparent;
+  font-size: 15px; font-weight: 800; line-height: 1.25; letter-spacing: -0.02em;
+  text-decoration: none; text-align: center; white-space: nowrap;
+  color: #fff !important;
+  transition: filter .15s, transform .15s;
+}
+.hero-dl-btn:hover { filter: brightness(1.07); }
+.hero-dl-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.hero-dl-ios { background: #0a66d0; }
+.hero-dl-and { background: var(--jump, #0b7a67); }
+.hero .hero-dl-note, .hero-dl-note { margin: 8px 0 0; font-size: 13.5px; font-weight: 600; line-height: 1.4; color: rgba(255,255,255,.86); }
+.hero .hero-dl-light .hero-dl-note, .hero-dl-light .hero-dl-note { color: var(--sub); }
 
-/* 짧은 주소 /dockko /tent (html.bi-both): 두 버튼을 늘 함께 보여 주고, 지금 기기 것을 위에 채운 색으로, 다른 쪽은 같은 크기의 테두리 버튼으로. */
-.bi-go small { display: block; font-size: 13px; font-weight: 700; }
-.bi-go small { opacity: .95; line-height: 1.25; }
-.bi-ios-tip { display: none; }
-html.bi-both.bi-dev-ios .bi-ios-tip { display: inline; }
-html.bi-both .bi { display: flex; flex-direction: column; }
-html.bi-both .bi-lead { margin-bottom: 14px; }
-html.bi-both.bi-dev-android .bi-a { order: 1; }
-html.bi-both.bi-dev-android .bi-i { order: 2; }
-html.bi-both.bi-dev-android .bi-app > .bi-i { padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--bk) 30%, var(--line)); }
-html.bi-dev-ios .bi-app > .bi-a .bi-go, html.bi-dev-android .bi-app > .bi-i .bi-go,
-html.bi-droid:not(.bi-dev-android) .bi-go-apk { background: var(--card); color: var(--text) !important; border: 2px solid var(--bk-deep); box-shadow: none; }
-html.bi-both.bi-dev-android .bi-faq .kakao { display: none; }
-@media (min-width: 760px) {
-  html.bi-both.bi-dev-desktop .bi-app { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
-  html.bi-both.bi-dev-desktop .bi-app-id { grid-column: 1 / -1; }
-  html.bi-both.bi-dev-desktop .bi-app > .bi-a { padding-top: 0; border-top: 0; }
+/* 기기 자동 맞춤: 아이폰은 iOS 앞·강조, 안드로이드는 Android 앞·강조 (미감지/실패 시 둘 다 같은 크기·채움) */
+html.bi-dev-ios .hero-dl-ios { order: -1; flex-grow: 1.2; box-shadow: 0 6px 18px rgba(10,102,208,.35); }
+html.bi-dev-ios .hero-dl-and { background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.42); color: #fff !important; box-shadow: none; }
+html.bi-dev-ios .hero-dl-light .hero-dl-and { background: var(--card); border-color: var(--line); color: var(--text) !important; }
+
+html.bi-dev-android .hero-dl-and { order: -1; flex-grow: 1.2; box-shadow: 0 6px 18px color-mix(in srgb, var(--jump, #0b7a67) 40%, transparent); }
+html.bi-dev-android .hero-dl-ios { background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.42); color: #fff !important; box-shadow: none; }
+html.bi-dev-android .hero-dl-light .hero-dl-ios { background: var(--card); border-color: var(--line); color: var(--text) !important; }
+
+@media (max-width: 420px) {
+  .hero-dl { margin-top: 14px; }
+  .hero-dl-btns { gap: 8px; }
+  .hero-dl-btn { min-height: 48px; padding: 0 8px; font-size: 14px; }
+  .hero .hero-dl-note, .hero-dl-note { font-size: 13px; }
 }
 
-/* 안드로이드 전용 /dockko/android /tent/android (html.bi-droid): 안드로이드가 아니면 '안드로이드폰에서 열어 주세요'를 먼저. */
-html.bi-droid .bi-app > .bi-a { padding-top: 0; border-top: 0; }
-.bi-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0 0 14px; padding: 18px; border-radius: 20px; border: 2px solid #e39a12; background: color-mix(in srgb, #e39a12 12%, var(--card)); --bk: #2b3a36; --bk-deep: #111816; }
-html.bi-dev-android .bi-ask { display: none; }
-.bi-ask > div { flex: 1 1 260px; }
-.bi-ask b { font-size: 20px; }
-.bi-ask p { margin: 4px 0 10px; font-size: 15px; }
-.bi-ask .bi-addr { font-weight: 800; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
-.bi-ask button { width: 100%; min-height: 52px; border: 0; font-family: inherit; cursor: pointer; }
-.bi-ask img { display: block; margin: 0 auto; border-radius: 12px; background: #fff; }
+.dl-ios-box, .dl-and-box { scroll-margin-top: 80px; }
 
-/* '안드로이드는 TestFlight가 필요 없어요' 한 줄: 글자색만 눈에 띄게. 이미 쓰는 주황색, 어두운 화면에서는 밝은 주황 */
-.no-tf { color:#b8470f; margin:0; font-size:15px; line-height:1.55; }
-.dl-box .no-tf { margin:0 0 10px; }
-@media (prefers-color-scheme: dark) { .no-tf { color:#f28c55; } }
-.bi-qr > div { min-width: 0; }
-@media (max-width: 400px) { .bi-qr { gap: 12px; padding: 12px; } .bi-qr img { width: 96px; height: 96px; } }
-
-/* 안드로이드 테스터 신청 칸 (첫 화면·독고드라이브·텐트아래 페이지의 #install 안, 페이지마다 한 번). 보내기는 /assets/tester-signup.js
-   --app 은 테두리·버튼 바탕용 짙은 색. 글씨에는 --app-fg 를 쓴다(밝은 화면은 조금 더 짙게, 어두운 화면은 밝게. 카드·알약 위 대비 4.5 이상) */
-.card.tester { --app-fg: color-mix(in srgb, var(--app, #12b59a) 90%, #000); margin-top: 16px; padding: 20px; border: 2px solid color-mix(in srgb, var(--app, #12b59a) 45%, var(--line)); }
-.tester h3 { margin: 0 0 6px; font-size: 20px; line-height: 1.3; }
-.tester > p { margin: 0 0 14px; color: var(--sub); font-size: 15px; line-height: 1.6; }
-.tester-form { display: grid; gap: 14px; max-width: 520px; }
-.tester-form label.t-mail { display: grid; gap: 6px; font-weight: 800; font-size: 15px; }
-.tester-form input[type=email] { font: inherit; font-size: 17px; font-weight: 400; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--text); width: 100%; box-sizing: border-box; }
-.tester-form input[type=email]:focus { outline: none; border-color: var(--app, #12b59a); }
-.tester-form fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.tester-form legend { font-weight: 800; font-size: 15px; margin-bottom: 6px; padding: 0; }
-.tester-form .t-app { position: relative; }
-.tester-form .t-app input { position: absolute; opacity: 0; inset: 0; margin: 0; }
-.tester-form .t-app span { display: block; padding: 10px 14px; border-radius: 999px; border: 2px solid var(--line); font-size: 15px; font-weight: 700; cursor: pointer; }
-.tester-form .t-app input:checked + span { border-color: var(--app, #12b59a); background: color-mix(in srgb, var(--app, #12b59a) 14%, var(--card)); }
-.tester-form .t-app input:focus-visible + span { outline: 2px solid var(--app, #12b59a); outline-offset: 2px; }
-.tester-form .t-agree { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--sub); }
-.tester-form .t-agree input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--app, #12b59a); }
+/* 안드로이드 전용 신청 폼 */
+.tester-form { display: grid; gap: 12px; width: 100%; min-width: 0; }
+.tester-form label.t-mail { display: grid; gap: 6px; font-weight: 800; font-size: 14.5px; }
+.tester-form input[type=email] {
+  font: inherit; font-size: 17px; font-weight: 400;
+  padding: 12px 14px; border-radius: 12px;
+  border: 2px solid var(--line); background: var(--card); color: var(--text);
+  width: 100%; box-sizing: border-box;
+}
+.tester-form input[type=email]:focus { outline: none; border-color: var(--app, #0b7a67); }
+.tester-form .t-agree {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 13.5px; line-height: 1.5; color: var(--sub);
+}
+.tester-form .t-agree input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--app, #0b7a67); }
 .tester-form .t-agree a { color: inherit; }
 .tester-form .t-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.tester-form button { min-height: 52px; border: 0; border-radius: 14px; background: var(--app, #12b59a); color: #fff; font: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
-.tester-form button:disabled { opacity: .6; cursor: default; }
-/* 신청 결과: 단추 바로 아래 색 상자. 작은 글자만으로는 휴대폰에서 못 보고 지나쳤다(12-28 오너) */
+.tester-form button[type=submit] {
+  min-height: 50px; border: 0; border-radius: 12px;
+  background: var(--app, #0b7a67); color: #fff;
+  font: inherit; font-size: 16.5px; font-weight: 800; cursor: pointer;
+}
+.tester-form button[type=submit]:hover { filter: brightness(1.06); }
+.tester-form button[type=submit]:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.tester-form button[type=submit]:disabled { opacity: .6; cursor: default; }
+
+/* 신청 결과 상자 (.tester-msg): 안드로이드 단계만 표시 */
 .tester-msg:empty { display: none; }
-.tester-msg { margin: 0; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); border-left-width: 6px; background: var(--card); display: grid; gap: 4px; font-size: 15px; line-height: 1.55; scroll-margin: 90px 0; outline: none; }
-.tester-msg .t-msg-title { font-size: 17px; font-weight: 900; line-height: 1.35; }
-.tester-msg .t-msg-body { font-weight: 500; color: var(--text); }
-.tester-msg.ok { border-color: #16a06a; background: color-mix(in srgb, #16a06a 12%, var(--card)); }
+.tester-msg {
+  margin: 2px 0 0; padding: 12px; border-radius: 14px;
+  border: 2px solid var(--line); min-width: 0;
+  background: var(--card); display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px;
+  font-size: 14.5px; line-height: 1.5; scroll-margin: 80px 0; outline: none;
+}
+.tester-msg .t-msg-title { font-size: 16.5px; font-weight: 900; line-height: 1.35; }
+.tester-msg .t-msg-body { font-weight: 500; color: var(--text); font-size: 14px; }
+.tester-msg.ok { border-color: #16a06a; background: color-mix(in srgb, #16a06a 10%, var(--card)); }
 .tester-msg.ok .t-msg-title { color: #0b7a4f; }
-.tester-msg.info { border-color: #2f74d0; background: color-mix(in srgb, #2f74d0 11%, var(--card)); }
+.tester-msg.info { border-color: #2f74d0; background: color-mix(in srgb, #2f74d0 9%, var(--card)); }
 .tester-msg.info .t-msg-title { color: #1d5bb0; }
 .tester-msg.err { border-color: #d9443a; background: color-mix(in srgb, #d9443a 10%, var(--card)); }
 .tester-msg.err .t-msg-title { color: #b8322a; }
-/* 신청 뒤 차례: 2 테스터 등록하기(구글 테스터 모임) 3 앱 테스트 참여(플레이) 4 설치. 페이지 차례 글 1 신청하기에 이어 2부터 센다.
-   폰 390 에서 '독고드라이브 테스트 참여 →'가 한 줄에 들도록 번호 칸·단추 안쪽 여백을 줄였다 */
-.tester-msg .t-msg-steps { margin: 6px 0 2px; padding: 0; list-style: none; counter-reset: t-step 1; display: grid; gap: 12px; }
-.tester-msg .t-msg-steps > li { counter-increment: t-step; position: relative; padding-left: 32px; display: grid; gap: 6px; }
-.tester-msg .t-msg-steps > li::before { content: counter(t-step); position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 50%; background: var(--app, #0b7a67); color: #fff; font-weight: 900; font-size: 14px; display: grid; place-items: center; }
-.tester-msg .t-go-row { display: grid; gap: 6px; }
-.tester-msg a.t-go { display: block; padding: 12px 6px; border-radius: 12px; background: var(--app, #0b7a67); color: #fff; font-weight: 800; font-size: 16px; letter-spacing: -0.02em; text-decoration: none; text-align: center; }
-.tester-msg a.t-go::after { content: "\00a0→"; }
-@media (max-width: 380px) { .tester-msg a.t-go { font-size: 14.5px; padding: 12px 4px; } .tester-msg .t-msg-steps > li { padding-left: 30px; } }
-.tester-msg .t-msg-steps small { color: var(--sub); font-size: 13px; font-weight: 600; }
-/* 테스트가 아직 안 열린 앱: 지금 할 일을 먼저 (본문 굵기, 노란 띠) */
-.tester-msg .t-msg-wait { padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, #e0a100 16%, var(--card)); font-weight: 700; }
-.tester-msg .t-msg-sub { color: var(--sub); font-size: 14px; }
 .tester-msg.wait { border-style: dashed; color: var(--sub); }
 .tester-msg.wait .t-msg-body { color: var(--sub); }
-.tester-msg.ok, .tester-msg.info, .tester-msg.err { animation: t-msg-in .35s ease-out; }
-@keyframes t-msg-in { from { transform: scale(.97); opacity: .4; } to { transform: none; opacity: 1; } }
+
+/* 안드로이드 단계 묶음 */
+.t-os {
+  padding: 12px; border-radius: 12px; min-width: 0;
+  background: var(--card); border: 1px solid var(--line);
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px;
+}
+.t-os-steps { margin: 0; padding: 0; list-style: none; counter-reset: t-step; display: grid; gap: 10px; }
+.t-os-steps > li {
+  counter-increment: t-step; position: relative; padding-left: 30px;
+  display: grid; gap: 6px; font-size: 14px; line-height: 1.5;
+}
+.t-os-steps > li::before {
+  content: counter(t-step); position: absolute; left: 0; top: 2px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--text); color: var(--bg);
+  font-weight: 900; font-size: 13px; display: grid; place-items: center;
+}
+.t-os-steps small { color: var(--sub); font-size: 13px; line-height: 1.45; }
+.t-go-row { display: grid; gap: 6px; }
+
+/* 안드로이드 버튼 */
+.tester-msg a.t-go {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 46px; padding: 9px 10px; border-radius: 11px;
+  background: var(--app, #0b7a67); color: #fff !important;
+  font-weight: 800; font-size: 15.5px; line-height: 1.3;
+  letter-spacing: -0.02em; text-decoration: none; text-align: center;
+}
+.tester-msg a.t-go:hover { filter: brightness(1.06); }
+.tester-msg a.t-go:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.tester-msg a.t-go.t-go-play-dokgo { background: #08705f; }
+.tester-msg a.t-go.t-go-play-tent { background: #b8470f; }
+.tester-msg a.t-go.t-go-apk,
+.tester-msg a.t-go.t-go-out { background: #08705f; }
+.tester-msg a.t-go.bi-go-out { display: none; }
+html.bi-dev-android.bi-dev-inapp .tester-msg a.t-go.bi-go-apk { display: none; }
+html.bi-dev-android.bi-dev-inapp .tester-msg a.t-go.bi-go-out { display: flex; }
+
+/* 독고드라이브 설치 파일 박스 (신청 성공 상자 안에 바로 표시) */
+.t-apk-box {
+  padding: 12px; border-radius: 11px;
+  background: color-mix(in srgb, #08705f 9%, var(--bg));
+  border: 1px solid color-mix(in srgb, #08705f 30%, var(--line));
+  display: grid; gap: 6px;
+}
+.t-apk-box small { font-size: 13px; color: var(--sub); line-height: 1.45; }
+.t-apk-meta { font-weight: 700; color: var(--text) !important; }
+
+/* 구글 검토 중 노란 띠 */
+.tester-msg .t-msg-wait {
+  margin: 0; padding: 9px 11px; border-radius: 10px;
+  background: color-mix(in srgb, #e0a100 16%, var(--card));
+  font-size: 13.5px; font-weight: 700; color: var(--text);
+}
+
+.tester-msg.ok, .tester-msg.info, .tester-msg.err { animation: t-msg-in .3s ease-out; }
+@keyframes t-msg-in { from { transform: scale(.98); opacity: .4; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .tester-msg { animation: none !important; } }
+
 @media (prefers-color-scheme: dark) {
   .tester-msg.ok .t-msg-title { color: #5fd8a2; }
   .tester-msg.info .t-msg-title { color: #8cb8f2; }
   .tester-msg.err .t-msg-title { color: #ff8a80; }
+  .dl-guide-ios {
+    background: color-mix(in srgb, #2b82f6 20%, var(--card));
+    border-color: color-mix(in srgb, #5ea0ff 55%, var(--line));
+  }
+  .dl-ios-box {
+    background: color-mix(in srgb, #2b82f6 12%, var(--card));
+    border-color: color-mix(in srgb, #5ea0ff 42%, var(--line));
+  }
 }
-@media (prefers-color-scheme: dark) { .card.tester { --app-fg: color-mix(in srgb, var(--app, #12b59a) 55%, #fff); } }
-.tester .t-kicker { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--app, #12b59a) 14%, var(--card)); color: var(--app-fg); font-size: 13px; font-weight: 800; }
-.tester .t-why { margin: 0 0 12px; padding-left: 20px; font-size: 15px; line-height: 1.6; }
-.tester .t-note { margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
-.tester .t-note > b:first-child { display: inline-block; margin-right: 6px; color: var(--app-fg); }
-.tester .tester-form { margin-top: 14px; }
-.tester .t-steps { margin: 16px 0 0; padding-left: 20px; color: var(--sub); font-size: 14px; line-height: 1.6; }
-.tester .t-steps a { color: var(--app-fg); font-weight: 700; }
-/* 맨 위 '설치하기' 밑 작은 글 링크 (받기 버튼이 아니라 신청 칸으로 내려가기만) */
-.tester-jump { display: block; width: fit-content; margin-top: 10px; font-size: 15px; font-weight: 700; color: inherit; text-underline-offset: 3px; }
-/* 앱별 안드로이드 칸 안의 테스터 신청 (12-28 항목 230·231: 따로 있던 '안드로이드 테스터 모집' 카드를 앱마다 안드로이드 칸으로 합침) */
-.dl-a.t-in { --app-fg: color-mix(in srgb, var(--app, #12b59a) 90%, #000); scroll-margin-top: 80px; }
-#tester.dl-cards { scroll-margin-top: 80px; }
-@media (prefers-color-scheme: dark) { .dl-a.t-in { --app-fg: color-mix(in srgb, var(--app, #12b59a) 55%, #fff); } }
-.dl-a .t-steps { margin: 0 0 14px; padding-left: 22px; font-size: 15px; line-height: 1.6; display: grid; gap: 4px; }
-.dl-a .t-steps a { color: var(--app-fg); font-weight: 800; }
-.dl-a .t-steps small { color: var(--sub); font-size: 13px; }
-.dl-a .tester-form { margin: 0 0 4px; }
-/* 독고드라이브: 플레이 테스트가 열리기 전까지만 쓰는 설치 파일은 맨 아래 접힌 칸으로 작게 */
-.dl-apk { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); }
-.dl-apk summary { cursor: pointer; font-size: 14px; font-weight: 700; color: var(--sub); padding: 6px 0; }
-.dl-apk[open] summary { margin-bottom: 10px; }
-.dl-apk .dl-btn { font-size: 16px; min-height: 50px; }
-/* 아이폰에서도 '갤럭시 쓰시는 분 →'·/tent/android/ → '#tester' 로 들어오면 안드로이드 신청 칸을 보여 준다(부모님 폰 주소를 대신 넣는 경우, 교차 검토 12-28) */
-html.bi-dev-ios .dl-a.t-in:target .dl-full, html.bi-dev-ios #tester.dl-cards:target .dl-a .dl-full { display: block; }
-html.bi-dev-ios .dl-a.t-in:target .dl-other, html.bi-dev-ios #tester.dl-cards:target .dl-a .dl-other { display: none; }
+
+/* 전용 설치 페이지(/dockko, /tent, /dockko/iphone, /dockko/android, /tent/iphone, /tent/android, /iphone, /android) 공통 래퍼 */
+.dl-solo-main { max-width: 860px; margin: 0 auto; padding: 24px 16px 44px; }
+.dl-solo-main h1 { margin: 0 0 12px; font-size: clamp(24px, 6.2vw, 32px); line-height: 1.25; letter-spacing: -0.03em; }
+.dl-solo-more { margin: 18px 0 0; text-align: center; font-size: 14px; color: var(--sub); }
+.dl-solo-more a { color: inherit; font-weight: 700; }
+
+#tester.dl-cards, #tester.dl-card, #tester.dl-and-box { scroll-margin-top: 80px; }
+
+@media (max-width: 420px) {
+  .dl-card { padding: 14px; }
+  .dl-ios-box, .dl-and-box { padding: 13px; }
+  .tester-msg { padding: 11px; }
+  .t-os { padding: 11px; }
+  .tester-msg a.t-go, .dl-ios-btn { font-size: 15px; padding: 9px 8px; }
+}
