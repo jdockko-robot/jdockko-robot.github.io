@@ -40,7 +40,7 @@
     if (v && v.versionCode) return "버전 " + (v.versionName ? v.versionName + " (" + v.versionCode + ")" : v.versionCode) + (v.size ? " · " + v.size : "");
     var a = window.ANDROID_APPS && window.ANDROID_APPS[key];
     if (a && a.version) return "버전 " + a.version + (a.size ? " · " + a.size : "");
-    return "안드로이드 설치 파일";
+    return "Android(갤럭시) 설치 파일";
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -137,7 +137,7 @@
         var had = {}, seen = seenRead();
         Object.keys(seen).forEach(function (k) { if (typeof seen[k] === "string") seen[k].split(",").forEach(function (a) { had[a] = true; }); });
         if (want.length && want.every(function (a) { return had[a]; }))
-          say("info", "여기서 이미 신청했어요", "다시 신청하지 않아도 돼요. 아래 안드로이드 단계를 이어서 눌러 주세요.", nextSteps(want), true);
+          say("info", "여기서 이미 신청했어요", "다시 신청하지 않아도 돼요. 아래 Android(갤럭시) 단계를 이어서 눌러 주세요.", nextSteps(want), true);
       })();
 
       f.addEventListener("submit", function (e) {
@@ -149,7 +149,7 @@
         var apps = app === "both" ? ["dokgo", "tent"] : app ? [app] : [];
         if (!GMAIL.test(email) || email.split("@")[0].indexOf("..") >= 0) { f.email.focus(); return say("err", "Gmail 주소를 확인해 주세요", "…@gmail.com 으로 끝나는 주소를 넣고 다시 ‘신청하기’를 눌러 주세요."); }
         if (!apps.length) return say("err", "앱을 골라 주세요", "앱을 고르고 다시 ‘신청하기’를 눌러 주세요.");
-        if (!f.agree.checked) return say("err", "동의 칸에 체크해 주세요", "안드로이드 테스터 신청용 개인정보 수집에 동의해야 신청할 수 있어요. 체크하고 다시 ‘신청하기’를 눌러 주세요.");
+        if (!f.agree.checked) return say("err", "동의 칸에 체크해 주세요", "Android(갤럭시) 테스터 신청용 개인정보 수집에 동의해야 신청할 수 있어요. 체크하고 다시 ‘신청하기’를 눌러 주세요.");
         if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
         busy(true); say("wait", "보내는 중…", "잠깐만 기다려 주세요.");
         var hp = f.ut_hp ? f.ut_hp.value : "";
@@ -172,8 +172,8 @@
               if (h) { seen[h] = before.concat(apps.filter(function (a) { return before.indexOf(a) < 0; })).sort().join(","); seenWrite(seen); }
               var names = apps.map(function (a) { return NAMES[a]; }).join(" · ");
               f.email.value = "";
-              if (already) say("info", "이미 신청돼 있어요 (" + masked(email) + ")", names + " 안드로이드 신청을 이미 받았어요. 아래 단계로 설치하세요.", nextSteps(apps));
-              else say("ok", "✓ 신청됐어요 (" + masked(email) + ")", names + " 안드로이드 신청 완료! 아래 단계로 설치하세요.", nextSteps(apps));
+              if (already) say("info", "이미 신청돼 있어요 (" + masked(email) + ")", names + " Android(갤럭시) 신청을 이미 받았어요. 아래 단계로 설치하세요.", nextSteps(apps));
+              else say("ok", "✓ 신청됐어요 (" + masked(email) + ")", names + " Android(갤럭시) 신청 완료! 아래 단계로 설치하세요.", nextSteps(apps));
             });
         }).catch(function (err) {
           say("err", "신청하지 못했어요", (err && err.name === "AbortError" ? "답이 오지 않아요. " : "") + "인터넷 연결을 확인하고 다시 ‘신청하기’를 눌러 주세요. 적은 주소는 그대로 두었어요.");
