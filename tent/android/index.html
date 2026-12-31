@@ -7,13 +7,13 @@
 <!-- 기존 주소 /tent/android/ 유지(404 방지): 동일한 한 카드 흐름(iOS(아이폰) 바로 받기 + Android(갤럭시) Gmail 신청)을 보여 준다. -->
 <script src="/assets/android-apps.js"></script>
 <script src="/assets/beta-install.js?v=4"></script>
-<script src="/assets/tester-signup.js?v=14" defer></script>
+<script src="/assets/tester-signup.js?v=15" defer></script>
 <meta name="robots" content="noindex">
 <meta property="og:title" content="텐트아래 설치">
 <meta property="og:description" content="iOS(아이폰)는 이메일 없이 바로 설치, Android(갤럭시)는 Gmail 신청 후 설치 버튼이 나와요. 초대 코드는 필요 없어요.">
 <meta property="og:image" content="https://jdockko-robot.github.io/assets/undertent-icon.png">
 <link rel="icon" href="/assets/undertent-icon.png">
-<link rel="stylesheet" href="/assets/beta-install.css?v=16">
+<link rel="stylesheet" href="/assets/beta-install.css?v=17">
 <style>
   :root { --bg:#f6f8f7; --card:#fff; --text:#111816; --sub:#5b6763; --line:#e3e8e6; }
   @media (prefers-color-scheme: dark) { :root { --bg:#0f1715; --card:#18221f; --text:#eef3f1; --sub:#9aa8a3; --line:#26332f; } }
@@ -48,6 +48,10 @@
         <form class="tester-form" method="post" action="javascript:void(0)" novalidate>
           <label class="t-mail">Gmail 주소 (Android(갤럭시))<input type="email" name="email" placeholder="example@gmail.com" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="80" required></label>
           <input type="radio" name="app" value="tent" checked hidden>
+          <div class="t-also-block">
+            <label class="t-also"><input type="checkbox" name="also"><span>독고드라이브(내비게이션)도 같이 베타 테스트하기</span></label>
+            <p class="t-also-note">이미 같은 테스터 그룹이라 한 번만 가입하면 둘 다 열려요</p>
+          </div>
           <label class="t-agree"><input type="checkbox" name="agree" required><span>Android(갤럭시) 테스터 신청용 Gmail 주소를 테스트 초대에만 쓰고, 정식 출시 뒤(늦어도 1년 뒤) 지우는 데 동의해요. <a href="/undertent/privacy.html">개인정보처리방침</a></span></label>
           <label class="t-trap" aria-hidden="true">비워 두세요<input type="text" name="ut_hp" tabindex="-1" autocomplete="off"></label>
           <button type="submit">신청하기</button>
