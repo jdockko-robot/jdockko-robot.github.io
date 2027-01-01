@@ -8,11 +8,11 @@
     "updated": "2027-01-01"
   },
   "undertent": {
-    "versionCode": 40,
+    "versionCode": 41,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "동의 화면 '모두 동의해요' 분리, 없는 인스타그램 단추 제거, 퇴실 날 길 안내, 가는 길 충전소",
+    "note": "공식 테스터 참여: 홈 화면에 뜨는 창에서 Gmail 주소로 바로 신청",
     "updated": "2027-01-01"
   }
 }
