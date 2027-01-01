@@ -8,11 +8,11 @@
     "updated": "2026-12-29"
   },
   "undertent": {
-    "versionCode": 39,
+    "versionCode": 40,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "캠핑장 입실 마감 시각과 운영 요일 안내도 보여요",
-    "updated": "2026-12-31"
+    "note": "동의 화면 '모두 동의해요' 분리, 없는 인스타그램 단추 제거, 퇴실 날 길 안내, 가는 길 충전소",
+    "updated": "2027-01-01"
   }
 }
