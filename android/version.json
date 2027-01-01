@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 176,
+    "versionCode": 177,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "소리·음성 인식 개선, 공식 테스터 신청, 위치 약관 변경 알림 (2월 5일부터)",
+    "note": "안내 화면 새 모양, 갤럭시 점검 수정(작은 창 거리·뒤로 가기·주차 칩·휴게소 충전기), 작은 창 분기점·터널 그림, 기록 달력·한 달 돌아보",
     "updated": "2027-01-01"
   },
   "undertent": {
