@@ -1,11 +1,11 @@
 {
   "krnavi": {
-    "versionCode": 175,
+    "versionCode": 176,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "마이크로 말한 목적지 인식 개선, 헷갈리는 IC 안내 반복 고침",
-    "updated": "2026-12-29"
+    "note": "소리·음성 인식 개선, 공식 테스터 신청, 위치 약관 변경 알림 (2월 5일부터)",
+    "updated": "2027-01-01"
   },
   "undertent": {
     "versionCode": 40,
