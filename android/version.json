@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 177,
+    "versionCode": 178,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "안내 화면 새 모양, 갤럭시 점검 수정(작은 창 거리·뒤로 가기·주차 칩·휴게소 충전기), 작은 창 분기점·터널 그림, 기록 달력·한 달 돌아보",
+    "note": "'테스터 되기'를 아직 안 누르셨다면 눌러 달라는 안내 (하루 한 번 이하)",
     "updated": "2027-01-01"
   },
   "undertent": {
