@@ -8,11 +8,11 @@
     "updated": "2027-01-01"
   },
   "undertent": {
-    "versionCode": 41,
+    "versionCode": 42,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "공식 테스터 참여: 홈 화면에 뜨는 창에서 Gmail 주소로 바로 신청",
+    "note": "'테스터 되기'를 아직 안 누르셨다면 바로 누를 수 있는 안내 창, 글자 크기를 바꿔도 보던 화면 유지",
     "updated": "2027-01-01"
   }
 }
