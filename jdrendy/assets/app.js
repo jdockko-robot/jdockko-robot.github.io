@@ -3,6 +3,8 @@
  *   사용 링크 = partners_url(쿠팡 파트너스 단축 링크) 있으면 그것, 없으면 coupang_url.
  *   blocked 가 적혀 있고 partners_url 이 없으면 구매 버튼을 숨긴다(가격 급등 보류 등).
  * links.json 의 partners_url 만 채워 커밋하면 이 스크립트가 자동으로 버튼을 켠다.
+ * 쿠팡 링크가 없는 상품도 메인에서 숨기지 않는다(2027-01-01) — 우측 버튼 자리만
+ * 작은 상태 배지(쿠팡 미확인 / 준비중 / 보류)로 바뀌고 사진·브랜드·상품명·29CM 가격은 그대로 보인다.
  */
 (function () {
   'use strict';
@@ -43,6 +45,12 @@
     return it.coupang_url || null;
   }
 
+  function qOffLabel(it) {
+    if (it.blocked) return '보류';
+    if (it.match_type === '쿠팡없음') return '쿠팡 미확인';
+    return '준비중';
+  }
+
   function ctaHtml(it, url) {
     var h = '';
     if (url) {
@@ -66,12 +74,14 @@
       var it = byId[el.getAttribute('data-item-id')];
       if (!it) return;
       var url = resolveUrl(it);
-      el.setAttribute('data-has-url', url ? '1' : '');
+      el.setAttribute('data-has-url', url ? '1' : '0');
       var cta = el.querySelector('[data-cta]');
       if (cta) cta.innerHTML = ctaHtml(it, url);
       if (el.classList.contains('qrow')) {
         var a = el.querySelector('.qbtn');
+        var off = el.querySelector('.qoff');
         if (url) {
+          if (off) off.parentNode.removeChild(off);
           if (!a) {
             a = document.createElement('a');
             a.className = 'qbtn';
@@ -82,8 +92,14 @@
           }
           a.href = url;
           a.hidden = false;
-        } else if (a) {
-          a.parentNode.removeChild(a);
+        } else {
+          if (a) a.parentNode.removeChild(a);
+          if (!off) {
+            off = document.createElement('span');
+            off.className = 'qoff';
+            el.appendChild(off);
+          }
+          off.textContent = qOffLabel(it);
         }
       }
     });
@@ -151,8 +167,7 @@
     if (url) {
       right = '<a class="qbtn" href="' + esc(url) + '" target="_blank" rel="sponsored nofollow noopener">보기 →</a>';
     } else {
-      var label = it.blocked ? '보류' : (it.match_type === '쿠팡없음' ? '쿠팡 미확인' : '준비중');
-      right = '<span class="qoff">' + esc(label) + '</span>';
+      right = '<span class="qoff">' + esc(qOffLabel(it)) + '</span>';
     }
     var thumb = it.thumb
       ? '<img class="thumb" src="' + esc(ROOT + it.thumb) + '" alt="' + esc(it.brand + ' ' + it.name) + '"' +
@@ -169,15 +184,8 @@
 
   function applyIndex() {
     var term = norm(q ? q.value : '');
-    // 링크가 있는 아이템만 메인 카드에 노출
-    document.querySelectorAll('.qrow').forEach(function (row) {
-      row.hidden = row.getAttribute('data-has-url') !== '1';
-    });
-    document.querySelectorAll('.post-card').forEach(function (card) {
-      var any = card.querySelector('.qrow:not([hidden])') !== null;
-      var nl = card.querySelector('.no-links');
-      if (nl) nl.hidden = any;
-    });
+    // 쿠팡 링크가 없어도 모든 상품을 메인 카드에 그대로 노출한다.
+    document.querySelectorAll('.qrow').forEach(function (row) { row.hidden = false; });
     if (!term) {
       if (results) results.hidden = true;
       if (daysBox) daysBox.hidden = false;
