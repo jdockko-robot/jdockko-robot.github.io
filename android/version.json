@@ -8,11 +8,11 @@
     "updated": "2026-12-29"
   },
   "undertent": {
-    "versionCode": 38,
+    "versionCode": 39,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/undertent-android.apk",
     "size": "32MB",
-    "note": "캠핑장 화면 로딩 멈춤 고침, 자리 없는 날 취소 자리 알림받기, 14박부터 장박 신청",
-    "updated": "2026-12-30"
+    "note": "캠핑장 입실 마감 시각과 운영 요일 안내도 보여요",
+    "updated": "2026-12-31"
   }
 }
