@@ -56,33 +56,59 @@
         return a;
       }
 
+      function pageChoice() {
+        return (f.querySelector("input[name=app]:checked") || {}).value || "";
+      }
+      // 체크를 끄면 이 페이지 앱만. 켜면 두 앱. value=both 인 옛 페이지는 지금처럼 둘 다.
+      function selectedApps() {
+        var app = pageChoice();
+        var also = f.querySelector("input[name=also]");
+        if (app === "both") return ["dokgo", "tent"];
+        if (app !== "dokgo" && app !== "tent") return [];
+        if (also && also.checked) return ["dokgo", "tent"];
+        return [app];
+      }
+      function apkBox(a) {
+        var apk = el("div", "t-apk-box");
+        var bApk = go(NAMES[a] + " 설치 파일 받기", APK_URL[a], "t-go-apk bi-go-apk");
+        bApk.removeAttribute("target");
+        apk.appendChild(bApk);
+        var outHref = (window.BI_OPEN_OUT_URL && window.BI_OPEN_OUT_URL(APK_PAGE[a])) || APK_PAGE[a];
+        var bOut = go("인터넷 앱으로 열기 (설치 파일 받기)", outHref, "t-go-out bi-go-out");
+        bOut.setAttribute("data-open-out", APK_PAGE[a]);
+        bOut.removeAttribute("target");
+        apk.appendChild(bOut);
+        var meta = el("small", "t-apk-meta", apkMeta(a) + " · Wi-Fi 권장");
+        meta.setAttribute("data-apk-info", APK_KEY[a]);
+        apk.appendChild(meta);
+        apk.appendChild(el("small", null, "받은 파일 ‘열기’ → ‘이 출처 허용’ 켜기 → ‘설치’."));
+        return apk;
+      }
+      // 독고드라이브 단추에는 ‘바로 열려요’를 쓰지 않는다. 텐트아래 보조 단추만 오너 문장.
+      function playLabel(a, role) {
+        if (role === "other" && a === "tent") return "같은 계정으로 바로 열려요 → 텐트아래도 설치하기";
+        if (role === "other" && a === "dokgo") return "독고드라이브도 설치하기";
+        return NAMES[a] + " 테스터 되기";
+      }
+      function appendAppBlock(parent, a, role) {
+        parent.appendChild(go(playLabel(a, role), PLAY[a], "t-go-" + (role === "other" ? "secondary" : "primary") + " t-go-play-" + a));
+        if (PENDING[a]) {
+          parent.appendChild(el("small", "t-review-note", "검토 중인 앱은 구글 검토가 끝나면 열려요."));
+          parent.appendChild(el("p", "t-msg-body t-msg-wait", NAMES[a] + "는 구글 검토 중이라 플레이 테스트는 아직 안 열려요. " + (FILE_APPS[a] ? "아래 설치 파일로 먼저 받고, 테스터 등록도 미리 해 두세요." : "테스터 등록만 미리 해 두고 검토가 끝나면 다시 와 주세요.")));
+        }
+        if (FILE_APPS[a] && APK_URL[a]) parent.appendChild(apkBox(a));
+      }
+
       // 신청 성공·이미 신청 상자 안: 안드로이드 설치 단계만 표시한다. (아이폰 버튼은 카드의 아이폰 상자에 늘 따로 있음)
+      // 이 페이지 앱의 플레이 링크를 가장 크게 맨 위에 두고, 다른 앱은 체크와 상관없이 작은 단추로 항상 보여 준다.
       // 글에서 '그룹'은 구글 화면의 단추 이름 ‘그룹 가입’을 가리킬 때만 한 번 쓴다.
       function nextSteps(apps) {
         var and = el("div", "t-os t-os-android");
-
-        // 아직 플레이 테스트가 안 열린 앱: 안내 + FILE_APPS 설치 파일 받기 버튼 바로 표시
-        apps.forEach(function (a) {
-          if (PENDING[a]) {
-            and.appendChild(el("p", "t-msg-body t-msg-wait", NAMES[a] + "는 구글 검토 중이라 플레이 테스트는 아직 안 열려요. " + (FILE_APPS[a] ? "아래 설치 파일로 먼저 받고, 테스터 등록도 미리 해 두세요." : "테스터 등록만 미리 해 두고 검토가 끝나면 다시 와 주세요.")));
-          }
-          if (FILE_APPS[a] && APK_URL[a]) {
-            var apk = el("div", "t-apk-box");
-            var bApk = go(NAMES[a] + " 설치 파일 받기", APK_URL[a], "t-go-apk bi-go-apk");
-            bApk.removeAttribute("target");
-            apk.appendChild(bApk);
-            var outHref = (window.BI_OPEN_OUT_URL && window.BI_OPEN_OUT_URL(APK_PAGE[a])) || APK_PAGE[a];
-            var bOut = go("인터넷 앱으로 열기 (설치 파일 받기)", outHref, "t-go-out bi-go-out");
-            bOut.setAttribute("data-open-out", APK_PAGE[a]);
-            bOut.removeAttribute("target");
-            apk.appendChild(bOut);
-            var meta = el("small", "t-apk-meta", apkMeta(a) + " · Wi-Fi 권장");
-            meta.setAttribute("data-apk-info", APK_KEY[a]);
-            apk.appendChild(meta);
-            apk.appendChild(el("small", null, "받은 파일 ‘열기’ → ‘이 출처 허용’ 켜기 → ‘설치’."));
-            and.appendChild(apk);
-          }
-        });
+        var mine = pageChoice();
+        var primary = (mine === "dokgo" || mine === "tent") ? mine : (apps.indexOf("dokgo") >= 0 ? "dokgo" : apps[0]);
+        var other = primary === "dokgo" ? "tent" : primary === "tent" ? "dokgo" : null;
+        if (primary) appendAppBlock(and, primary, "page");
+        if (other) appendAppBlock(and, other, "other");
 
         var ol = el("ol", "t-os-steps");
         var one = el("li");
@@ -91,13 +117,8 @@
         one.appendChild(el("small", null, "‘권한이 없습니다’가 보이면 크롬에서 구글에 먼저 로그인하세요."));
         ol.appendChild(one);
 
-        var two = el("li"), row = el("div", "t-go-row");
-        apps.forEach(function (a) { row.appendChild(go(NAMES[a] + " 테스트 참여", PLAY[a], "t-go-play-" + a)); });
-        two.appendChild(row);
-        two.appendChild(el("span", null, "열린 화면에서 ‘테스터 되기’를 누르세요."));
-        if (apps.some(function (a) { return PENDING[a]; })) {
-          two.appendChild(el("small", null, "검토 중인 앱은 구글 검토가 끝나면 열려요."));
-        }
+        var two = el("li");
+        two.appendChild(el("span", null, "위 버튼으로 연 화면에서 ‘테스터 되기’를 누르세요."));
         ol.appendChild(two);
 
         var three = el("li");
@@ -132,8 +153,7 @@
       // 이 브라우저에서 이미 신청한 적이 있으면(localStorage 해시 값의 앱 이름만 확인, 주소 없음)
       // 처음부터 안드로이드 설치 단계 상자를 이메일 아래에 다시 보여 준다.
       (function () {
-        var mine = (f.querySelector("input[name=app]:checked") || {}).value;
-        var want = mine === "both" ? ["dokgo", "tent"] : mine ? [mine] : [];
+        var want = selectedApps();
         var had = {}, seen = seenRead();
         Object.keys(seen).forEach(function (k) { if (typeof seen[k] === "string") seen[k].split(",").forEach(function (a) { had[a] = true; }); });
         if (want.length && want.every(function (a) { return had[a]; }))
@@ -145,8 +165,7 @@
         if (btn.disabled) return;
         var email = f.email.value.trim().toLowerCase();
         if (!email && /\b(ok|info)\b/.test(msg.className)) return;
-        var app = (f.querySelector("input[name=app]:checked") || {}).value;
-        var apps = app === "both" ? ["dokgo", "tent"] : app ? [app] : [];
+        var apps = selectedApps();
         if (!GMAIL.test(email) || email.split("@")[0].indexOf("..") >= 0) { f.email.focus(); return say("err", "Gmail 주소를 확인해 주세요", "…@gmail.com 으로 끝나는 주소를 넣고 다시 ‘신청하기’를 눌러 주세요."); }
         if (!apps.length) return say("err", "앱을 골라 주세요", "앱을 고르고 다시 ‘신청하기’를 눌러 주세요.");
         if (!f.agree.checked) return say("err", "동의 칸에 체크해 주세요", "Android(갤럭시) 테스터 신청용 개인정보 수집에 동의해야 신청할 수 있어요. 체크하고 다시 ‘신청하기’를 눌러 주세요.");

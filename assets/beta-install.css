@@ -202,6 +202,15 @@ html.bi-dev-android .hero-dl-light .hero-dl-ios { background: var(--card); borde
   width: 100%; box-sizing: border-box;
 }
 .tester-form input[type=email]:focus { outline: none; border-color: var(--app, #0b7a67); }
+.tester-form .t-also-block { display: grid; gap: 4px; }
+.tester-form .t-also {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 14.5px; font-weight: 800; line-height: 1.45; color: var(--text);
+}
+.tester-form .t-also input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--app, #0b7a67); }
+.tester-form .t-also-note {
+  margin: 0 0 0 30px; font-size: 13px; line-height: 1.45; font-weight: 600; color: var(--sub);
+}
 .tester-form .t-agree {
   display: flex; gap: 10px; align-items: flex-start;
   font-size: 13.5px; line-height: 1.5; color: var(--sub);
@@ -267,8 +276,17 @@ html.bi-dev-android .hero-dl-light .hero-dl-ios { background: var(--card); borde
 }
 .tester-msg a.t-go:hover { filter: brightness(1.06); }
 .tester-msg a.t-go:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.tester-msg a.t-go.t-go-primary { min-height: 58px; padding: 12px 12px; font-size: 18px; font-weight: 900; }
 .tester-msg a.t-go.t-go-play-dokgo { background: #08705f; }
 .tester-msg a.t-go.t-go-play-tent { background: #b8470f; }
+.tester-msg a.t-go.t-go-secondary {
+  min-height: 40px; padding: 8px 10px; font-size: 13.5px; font-weight: 700;
+  background: var(--card); color: var(--text) !important;
+  border: 1.5px solid var(--line);
+}
+.tester-msg a.t-go.t-go-secondary.t-go-play-dokgo,
+.tester-msg a.t-go.t-go-secondary.t-go-play-tent { background: var(--card); }
+.tester-msg .t-review-note { color: var(--sub); font-size: 13px; line-height: 1.45; }
 .tester-msg a.t-go.t-go-apk,
 .tester-msg a.t-go.t-go-out { background: #08705f; }
 .tester-msg a.t-go.bi-go-out { display: none; }
