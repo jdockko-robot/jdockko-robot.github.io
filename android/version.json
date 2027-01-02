@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 179,
+    "versionCode": 180,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "가는 길에 없으면 근처에서 추천, 찾은 곳 10곳까지 보기, 읽기 쉬운 위치 동의 화면",
+    "note": "회전 화살표를 둥근 삼각 모양으로, 가는 길에 없으면 근처에서 추천",
     "updated": "2027-01-02"
   },
   "undertent": {
