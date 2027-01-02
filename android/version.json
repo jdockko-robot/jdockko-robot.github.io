@@ -1,10 +1,10 @@
 {
   "krnavi": {
-    "versionCode": 180,
+    "versionCode": 181,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
-    "size": "47MB",
-    "note": "회전 화살표를 둥근 삼각 모양으로, 가는 길에 없으면 근처에서 추천",
+    "size": "49MB",
+    "note": "위치 약관·처리방침 변경 알림(1월 9일부터), 구간 단속 평균 속도 크게, 말로 경유지와 목적지 한 번에",
     "updated": "2027-01-02"
   },
   "undertent": {
