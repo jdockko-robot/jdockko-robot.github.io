@@ -1,11 +1,11 @@
 {
   "krnavi": {
-    "versionCode": 178,
+    "versionCode": 179,
     "versionName": "1.0",
     "apk": "https://github.com/jdockko-robot/jdockko-robot.github.io/releases/download/android/krnavi-android.apk",
     "size": "47MB",
-    "note": "'테스터 되기'를 아직 안 누르셨다면 눌러 달라는 안내 (하루 한 번 이하)",
-    "updated": "2027-01-01"
+    "note": "가는 길에 없으면 근처에서 추천, 찾은 곳 10곳까지 보기, 읽기 쉬운 위치 동의 화면",
+    "updated": "2027-01-02"
   },
   "undertent": {
     "versionCode": 42,
